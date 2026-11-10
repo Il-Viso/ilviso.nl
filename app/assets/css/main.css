@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/*
+ * Il Viso theme — colors taken from the old ilviso.nl (One.com) site:
+ *   #0089d0 brand blue (accents, menu hover)   → viso-600
+ *   #b3e6ff light blue (section backgrounds)   → viso-200
+ *   #80c4e8 mid blue                           → viso-300
+ *   #5a4833 brown (link hover, active menu)    → accent-900
+ *   #3c3c3c / #2b2b2b text / headings          → Tailwind `neutral` (700 / 800)
+ * Other shades are generated in OKLCH on the same hue (Tailwind sky curve).
+ * Mapped to Nuxt UI aliases in app/app.config.ts.
+ */
+/*
+ * Fonts (from the old site), self-hosted in public/fonts — SIL OFL 1.1, licenses alongside.
+ * Source: Fontsource 5.3.0, latin subset only (covers Dutch).
+ * ponytail: latin only; add latin-ext files if non-western-European characters are needed.
+ */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/roboto-latin-400-normal.woff2') format('woff2'), url('/fonts/roboto-latin-400-normal.woff') format('woff');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/roboto-latin-400-italic.woff2') format('woff2'), url('/fonts/roboto-latin-400-italic.woff') format('woff');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/roboto-latin-500-normal.woff2') format('woff2'), url('/fonts/roboto-latin-500-normal.woff') format('woff');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/roboto-latin-600-normal.woff2') format('woff2'), url('/fonts/roboto-latin-600-normal.woff') format('woff');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/roboto-latin-700-normal.woff2') format('woff2'), url('/fonts/roboto-latin-700-normal.woff') format('woff');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/roboto-latin-700-italic.woff2') format('woff2'), url('/fonts/roboto-latin-700-italic.woff') format('woff');
+}
+@font-face {
+  font-family: 'Oooh Baby';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/oooh-baby-latin-400-normal.woff2') format('woff2'), url('/fonts/oooh-baby-latin-400-normal.woff') format('woff');
+}
+
+@theme {
+  --font-sans: 'Roboto', ui-sans-serif, system-ui, sans-serif;
+  --font-script: 'Oooh Baby', cursive;
+}
+
+/* Old site: h1/h2 in Oooh Baby (regular weight only — no faux bold). Unlayered so it beats prose utilities. */
+:where(h1, h2) {
+  font-family: var(--font-script);
+  font-weight: 400;
+}
+
+@theme static {
+  --color-viso-50: oklch(97.7% 0.011 242.5);
+  --color-viso-100: oklch(95.1% 0.022 242.5);
+  --color-viso-200: #b3e6ff;
+  --color-viso-300: #80c4e8;
+  --color-viso-400: oklch(74.6% 0.137 242.5);
+  --color-viso-500: oklch(68.5% 0.145 242.5);
+  --color-viso-600: #0089d0;
+  --color-viso-700: oklch(50% 0.115 242.5);
+  --color-viso-800: oklch(44.3% 0.094 242.5);
+  --color-viso-900: oklch(39.1% 0.077 242.5);
+  --color-viso-950: oklch(29.3% 0.054 242.5);
+
+  --color-accent-50: oklch(97.7% 0.003 70.6);
+  --color-accent-100: oklch(95.1% 0.006 70.6);
+  --color-accent-200: oklch(90.1% 0.014 70.6);
+  --color-accent-300: oklch(82.8% 0.027 70.6);
+  --color-accent-400: oklch(74.6% 0.039 70.6);
+  --color-accent-500: oklch(68.5% 0.041 70.6);
+  --color-accent-600: oklch(58.8% 0.038 70.6);
+  --color-accent-700: oklch(50% 0.032 70.6);
+  --color-accent-800: oklch(44.3% 0.027 70.6);
+  --color-accent-900: #5a4833;
+  --color-accent-950: oklch(29.3% 0.015 70.6);
+}
+
+/*
+ * Light mode: Nuxt UI defaults to shade 500 for primary/secondary.
+ * Brand blue #0089d0 is only 3.8:1 on white (fails WCAG AA for text/buttons),
+ * so light primary uses viso-700 (5.9:1). Dark mode keeps Nuxt UI's 400 default.
+ */
+:root {
+  --ui-primary: var(--ui-color-primary-700);
+  --ui-secondary: var(--ui-color-secondary-900);
+}
+
+/* Restate dark defaults: :root and .dark have equal specificity, so the rule above would otherwise win. */
+.dark {
+  --ui-primary: var(--ui-color-primary-400);
+  --ui-secondary: var(--ui-color-secondary-400);
+}
