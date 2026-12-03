@@ -1,0 +1,29 @@
+name: Schoonheidssalon Il Viso
+telephone: +31 6 2454 8960
+email: info@ilviso.nl
+address:
+  streetAddress: Hunzebos 21
+  postalCode: 1447 TW
+  addressLocality: Purmerend
+  addressCountry: NL
+sameAs:
+  - https://facebook.com/ilvisopurmerend/
+  - https://instagram.com/brendaemelli/
+  - https://twitter.com/viso_il
+  - https://linkedin.com/company/il-viso
+openingHours:
+  - dayOfWeek: Monday
+    opens: '13:00'
+    closes: '18:00'
+  - dayOfWeek: Wednesday
+    opens: '09:30'
+    closes: '18:00'
+  - dayOfWeek: Thursday
+    opens: '13:00'
+    closes: '21:00'
+  - dayOfWeek: Friday
+    opens: '09:30'
+    closes: '18:00'
+  - dayOfWeek: Saturday
+    opens: '13:00'
+    closes: '17:00'

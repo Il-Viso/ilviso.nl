@@ -35,14 +35,20 @@ Only one `nuxt dev` can run per project (lock file). If the user's dev server al
 
 ```
 app/
-  app.vue                 root: <UApp :locale="nl"> wrapper
-  app.config.ts           Nuxt UI color aliases (primary = viso, secondary = accent)
-  assets/css/main.css     Tailwind + Nuxt UI imports, @font-face, Il Viso theme
-  pages/[...slug].vue     catch-all: renders any page from content/, sets SEO meta
+  app.vue                 root: <UApp :locale="nl"> + AppHeader / NuxtPage / AppFooter
+  app.config.ts           Nuxt UI color aliases (primary = viso, secondary = accent), prose h3 size
+  assets/css/main.css     Tailwind + Nuxt UI imports, @font-face, Il Viso theme, --ui-header-height
+  components/
+    AppHeader.vue         sticky UHeader: logo, menu (Behandelingen ▾ / Tarieven / Over Il Viso / Contact), phone. New treatment hubs go in the dropdown, keep the top level small
+    AppFooter.vue         UFooter: contact, Behandelingen (collapsible on mobile), Il Viso pages, social icons. 1 column on mobile, 2 from md, 4 from lg
+    content/              MDC components for Markdown (see Content)
+  utils/navigation.ts     hubPages: the treatment hub links shared by header dropdown and footer
+  pages/[...slug].vue     catch-all: renders any page from content/, sets SEO meta, breadcrumb (Home > Alle behandelingen > page, plus BreadcrumbList JSON-LD)
 content/
   index.md                homepage (/); every .md here becomes a route
 public/
   fonts/                  self-hosted woff2/woff + OFL licenses
+  images/                 content images (from the old site), served via <NuxtImg>
 content.config.ts         Nuxt Content collection `content` (source: **)
 nuxt.config.ts            modules, css, site config (url, name, defaultLocale)
 vueform.config.ts         Vueform theme + Dutch locale
@@ -50,7 +56,8 @@ vueform.config.ts         Vueform theme + Dutch locale
 
 - Pages are Markdown in `content/`, queried with `queryCollection('content').path(route.path)` in `[...slug].vue`. Unknown paths throw a 404.
 - Frontmatter `title`/`description` → `useSeoMeta` in `[...slug].vue`.
-- No custom components yet (`app/components/` was removed with the starter demos).
+- Header, menu and footer are Vue components (not content). Page content is Markdown only.
+- `[...slug].vue` has no `UContainer`: each content component sets its own width so the hero can be full-bleed.
 
 ## Tooling rules
 
@@ -67,7 +74,7 @@ vueform.config.ts         Vueform theme + Dutch locale
 - Use **Nuxt UI components** (`UApp`, `UMain`, `UContainer`, `UButton`, `UAlert`, …) and Tailwind utility classes. No custom CSS frameworks, no hand-rolled components when a Nuxt UI one exists.
 - `app/assets/css/main.css` must keep `@import "tailwindcss";` and `@import "@nuxt/ui";`; it's registered via `css` in `nuxt.config.ts`.
 - `app/app.vue` must wrap the app in `<UApp>` (needed for toasts, tooltips, overlays).
-- Use theme tokens (`var(--ui-bg)`, `text-highlighted`, `bg-default`, …), never hard-coded colors like `#fff`. The site follows system light/dark mode (`@nuxtjs/color-mode`); hard-coded colors break dark mode.
+- Use theme tokens (`var(--ui-bg)`, `text-highlighted`, `bg-default`, …), never hard-coded colors like `#fff`. The site is **light mode only** (`ui.colorMode: false` in `nuxt.config.ts`); don't add `dark:` classes.
 - Icons: Lucide, bundled locally via `@iconify-json/lucide` (`i-lucide-<name>`).
 
 ### Theme "Il Viso"
@@ -80,7 +87,7 @@ Colors from the old ilviso.nl site, defined in `main.css` (`@theme static`), map
 | `accent` (brown) | `secondary` | `accent-900` `#5a4833` |
 | `neutral` | `neutral` | Tailwind default (≈ old `#3c3c3c` / `#2b2b2b`) |
 
-- Light-mode `--ui-primary` is `viso-700`, not the brand `viso-600`: `#0089d0` is 3.8:1 on white (fails WCAG AA). Use `viso-600`/`viso-200` for backgrounds and accents, not for small text on white. A `.dark` block restates Nuxt UI's 400-shade defaults; keep it.
+- Light-mode `--ui-primary` is `viso-700`, not the brand `viso-600`: `#0089d0` is 3.8:1 on white (fails WCAG AA). Use `viso-600`/`viso-200` for backgrounds and accents, not for small text on white.
 - Use `primary`/`secondary` (`color="primary"`, `text-primary`) rather than `viso-*`, unless a specific shade is needed.
 
 ### Fonts
@@ -95,6 +102,30 @@ Colors from the old ilviso.nl site, defined in `main.css` (`@theme static`), map
 - Markdown in `content/` is styled automatically by Nuxt UI prose components.
 - Use Nuxt UI components in Markdown via MDC: `::u-alert{color="success" title="…"}`.
 - Every page needs frontmatter `title` and `description` (Dutch).
+- Site components in `app/components/content/` (each sets its own `UContainer`; see `content/index.md` for examples):
+
+  | MDC | Props | Slot |
+  | --- | --- | --- |
+  | `::hero-banner` | `image`, `title` (the page `h1`), `button: {label, to}`, `usps: [{icon, label}]` | intro text (desktop: text on the photo behind a white fade; below `lg`: photo on top, text below) |
+  | `::page-title` | `tag: h1\|h2` (default `h2`), `subtitle` | heading text (script font + soft blue highlighter stroke that hugs each line, all screen sizes). Pages without a hero use `tag="h1"` |
+  | `::rich-text` | `image`, `alt`, `imagePosition: left\|right` (default right), `buttons: [{label, to}]` (first solid, rest outline), `lead` (boolean: text a size larger) | Markdown; centered when there's no image. `##` = script-font subheading. Nested MDC needs `:::` |
+  | `::image-grid` | `items: [{image, title, subtitle, to, align: left\|right}]` | — |
+  | `::icon-tiles` | `title` (`h2`), `items: [{icon, title, to}]` (`icon` = `i-lucide-…`) | — |
+  | `::step-tiles` | `title` (`h2`), `items: [{title, text}]` (numbered automatically) | — (column + arrows down below `lg`, one row + arrows right from `lg`; never partly wrapped) |
+  | `::review-tiles` | `title` (`h2`), `link` (Google Maps) | — (top 3 from `content/reviews.yml`, new reviews go on top; hidden when empty) |
+  | `::cta-banner` | `title` (`h2`), `button: {label, to}` | subtitle (full-bleed blue band, put it last on a page; white main button + "Bel …" button with the number from `business.yml`) |
+  | `::price-list` | `title` (`h2`), `groups: [{title, items: [{name, price}]}]` (`price` = number in euro) | — (groups in 2 columns from `md`) |
+  | `::video-embed` | `title` (a11y label), `src` (file in `public/videos/`) or `youtube` (video id) | — (YouTube is a click-to-load no-cookie facade from `@nuxt/scripts`) |
+  | `::contact-section` | — | — (contact details + opening hours from `content/business.yml`, click-to-load Google Maps, contact form) |
+
+  Image grid is a CSS-columns masonry: tiles keep the image's own aspect ratio, so crop the image to the tile shape you want.
+  Each tile is one `h3` (`subtitle` is a smaller `<span>` inside it) and one schema.org `Service` (name = subtitle + title, `@id` = `<to>#service-<slug>`, provider = `#identity`). nuxt-schema-org dedupes nodes by `#fragment` only: keep fragments unique.
+- `app/components/content/` is only picked up when the dev server starts. A newly created folder needs a dev server restart.
+- Schema.org (JSON-LD, `nuxt-schema-org` from `@nuxtjs/seo`): `WebSite` + `WebPage` are automatic. The business identity (`BeautySalon`: address, phone, opening hours, socials) comes from `content/business.yml` (data collection `business`), rendered in `app.vue`. Per page: frontmatter `schemaType` (WebPage/AboutPage/ContactPage/CollectionPage) in `[...slug].vue`. All of it is editable as forms in Nuxt Studio, because the fields are typed in `content.config.ts`.
+  - Don't name a frontmatter field `schemaOrg`: nuxt-schema-org has a build hook on that key. Its own `defineSchemaOrgSchema()` is `record<string, any>`, which Studio can't show as a form.
+  - The page collection is `**/*.md`, so YAML/JSON files in `content/` are not pages.
+- Google reviews are copied by hand into `content/reviews.yml` (data collection `reviews`, editable in Studio): no API key, no scraping. Copy text verbatim, never translate, no owner replies. Never add made-up reviews.
+- `<NuxtImg sizes>`: always prefix with a breakpoint (`sm:100vw lg:50vw`). A bare `100vw` maps to a 1px screen in `@nuxt/image` 2.x and gives a 1–2px image.
 
 ## Language
 
@@ -115,6 +146,7 @@ Colors from the old ilviso.nl site, defined in `main.css` (`@theme static`), map
 
 - **OG images are off**: no renderer installed (`npx nuxt-og-image enable takumi` to enable). The warning in the dev log is expected.
 - **ESLint crashes**: `typescript-eslint` doesn't support TypeScript 7 (`typescript ^7.0.2`). Fix is pinning `"typescript": "^6"`; ask the user before changing.
+- **Contact form has no mail backend**: `ContactForm.client.vue` opens the visitor's mail app (`mailto:`) with the message filled in. A real backend (server route + SMTP/mail API) needs a provider choice first.
 - Vite may warn that Vueform optional deps (`wnumb`, `nouislider`, `trix`, `lodash`, `axios`) can't be resolved. Only needed for slider / rich-text / file-upload elements; install them when those are used.
 
 ## Conventions

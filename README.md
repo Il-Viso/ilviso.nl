@@ -92,7 +92,7 @@ Frontmatter `title` and `description` are used for the page title and SEO meta.
 | [`@nuxt/content`](https://content.nuxt.com) | Markdown-based pages from `content/` |
 | [`@nuxtjs/mdc`](https://github.com/nuxt-modules/mdc) | Markdown components syntax (`::component`) — used by Content |
 | [`nuxt-studio`](https://nuxt.studio) | Visual content editor for `content/` |
-| [`@nuxt/ui`](https://ui.nuxt.com) | UI component library (`U*` components), built on Reka UI + Tailwind CSS v4. Also installs `@nuxt/icon` and `@nuxtjs/color-mode` (light/dark) |
+| [`@nuxt/ui`](https://ui.nuxt.com) | UI component library (`U*` components), built on Reka UI + Tailwind CSS v4. Also installs `@nuxt/icon`; its `@nuxtjs/color-mode` is disabled (`ui.colorMode: false`, light only) |
 | [`@nuxt/fonts`](https://fonts.nuxt.com) | Web font loading/optimisation |
 | [`@nuxt/image`](https://image.nuxt.com) | Optimised images (`<NuxtImg>`, `<NuxtPicture>`) |
 | [`@nuxt/scripts`](https://scripts.nuxt.com) | Performant loading of third-party scripts (analytics, embeds) |

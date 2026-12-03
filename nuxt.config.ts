@@ -16,6 +16,7 @@ export default defineNuxtConfig({
     '@vueform/nuxt',
   ],
   css: ['~/assets/css/main.css'],
+  ui: { colorMode: false }, // light only: no @nuxtjs/color-mode, no .dark class
   site: { url: 'https://ilviso.nl', name: 'Il Viso', defaultLocale: 'nl' },
   devtools: { enabled: true },
   compatibilityDate: '2024-04-03',
