@@ -13,6 +13,8 @@ const props = defineProps<{
 // Plain nodes, not defineService(): that gives every service the same @id and copies this page's description into each.
 // nuxt-schema-org dedupes by the #fragment only, so the fragment must be unique per service.
 const site = useSiteConfig()
+// Intrinsic [width, height] per image (modules/image-sizes.ts): sets the tile's aspect ratio before the lazy image loads
+const sizes = useAppConfig().imageSizes as Record<string, [number, number]> | undefined
 const abs = (path: string) => new URL(path, site.url).href
 useSchemaOrg(props.items.map(item => ({
   '@type': 'Service',
@@ -40,6 +42,8 @@ useSchemaOrg(props.items.map(item => ({
           <NuxtImg
             :src="item.image"
             alt=""
+            :width="sizes?.[item.image]?.[0]"
+            :height="sizes?.[item.image]?.[1]"
             sizes="sm:100vw lg:50vw xl:400px"
             format="webp"
             loading="lazy"

@@ -49,6 +49,7 @@ content/
 public/
   fonts/                  self-hosted woff2/woff + OFL licenses
   images/                 content images (from the old site), served via <NuxtImg>
+modules/image-sizes.ts    local module: image width/height map for image-grid (read at build)
 content.config.ts         Nuxt Content collection `content` (source: **)
 nuxt.config.ts            modules, css, site config (url, name, defaultLocale)
 ```
@@ -118,6 +119,7 @@ Colors from the old ilviso.nl site, defined in `main.css` (`@theme static`), map
   | `::contact-section` | — | — (contact details + opening hours from `content/business.yml`, click-to-load Google Maps, contact form) |
 
   Image grid is a CSS-columns masonry: tiles keep the image's own aspect ratio, so crop the image to the tile shape you want.
+  Tile `width`/`height` come from `modules/image-sizes.ts`, which reads every `public/images` file's size at build (JPEG/PNG/WebP, `appConfig.imageSizes`). New image in dev → restart the dev server.
   Each tile is one `h3` (`subtitle` is a smaller `<span>` inside it) and one schema.org `Service` (name = subtitle + title, `@id` = `<to>#service-<slug>`, provider = `#identity`). nuxt-schema-org dedupes nodes by `#fragment` only: keep fragments unique.
 - `app/components/content/` is only picked up when the dev server starts. A newly created folder needs a dev server restart.
 - Schema.org (JSON-LD, `nuxt-schema-org` from `@nuxtjs/seo`): `WebSite` + `WebPage` are automatic. The business identity (`BeautySalon`: address, phone, opening hours, socials) comes from `content/business.yml` (data collection `business`), rendered in `app.vue`. Per page: frontmatter `schemaType` (WebPage/AboutPage/ContactPage/CollectionPage) in `[...slug].vue`. All of it is editable as forms in Nuxt Studio, because the fields are typed in `content.config.ts`.
