@@ -17,6 +17,7 @@ buttons:
   - label: Tarieven
     to: /tarieven
 image: /images/behandelingen/medcos-ipl-ontharen.jpg
+priority: true
 ---
 Het voordeel van IPL ontharen is dat meerdere haren tegelijk behandeld kunnen worden. Hierdoor is IPL ontharen een relatief kort proces en kunnen grote gebieden makkelijker behandeld worden. Bovendien wordt IPL ontharen als (relatief) pijnloos ervaren. Met de unieke MedCos IPL (ontharing)methode behoren scheren, harsen, epileren en ontharingscrèmes definitief tot het verleden!
 

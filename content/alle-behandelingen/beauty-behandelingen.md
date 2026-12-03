@@ -17,6 +17,7 @@ buttons:
   - label: Tarieven
     to: /tarieven
 image: /images/behandelingen/klassieke-behandelingen.jpg
+priority: true
 ---
 Een goed verzorgd uiterlijk straalt gezondheid en vitaliteit uit. Je zit beter in je vel en dat geeft zelfvertrouwen. Een verzorgd uiterlijk is een persoonlijk visitekaartje in de communicatie met andere mensen.
 

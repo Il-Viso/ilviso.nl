@@ -38,8 +38,6 @@
     "@tiptap/starter-kit": "^3.33.0",
     "@tiptap/suggestion": "^3.33.0",
     "@tiptap/vue-3": "^3.33.0",
-    "@vueform/nuxt": "1.31.0",
-    "@vueform/vueform": "^1.13.13",
     "better-sqlite3": "^13.0.3",
     "eslint": "^10.14.0",
     "nuxt": "^4.6.4",

@@ -15,10 +15,10 @@ defineProps<{
     <NuxtImg
       :src="image"
       alt=""
-      width="1920"
+      sizes="sm:100vw md:100vw lg:100vw xl:100vw 2xl:100vw"
       densities="x1"
       format="webp"
-      preload
+      :preload="{ fetchPriority: 'high' }"
       fetchpriority="high"
       class="block w-full h-72 sm:h-96 object-cover object-[68%_45%] lg:absolute lg:inset-0 lg:-z-20 lg:h-full lg:object-center"
     />

@@ -17,6 +17,7 @@ buttons:
   - label: Tarieven
     to: /tarieven
 image: /images/behandelingen/microskinpolish.jpg
+priority: true
 ---
 De MedCos MicroSkinPolish bestaat uit drie krachtige, veilige en bewezen behandelmethodieken in één apparaat. Samen vormen ze een complete 3-in-1 behandeling voor huidverbetering en huidverjonging.
 

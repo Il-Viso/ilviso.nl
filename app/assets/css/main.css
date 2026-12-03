@@ -120,17 +120,3 @@
     --ui-header-height: 6rem;
   }
 }
-
-/*
- * Vueform (contact form, app/components/ContactForm.client.vue) in the Il Viso theme.
- * Vueform declares its variables on every element (`*`), unlayered, so they are overridden here
- * per element under .contact-form, not on :root and not with (layered) Tailwind utilities.
- */
-.contact-form,
-.contact-form * {
-  --vf-primary: var(--ui-primary);
-  --vf-color-on-primary: var(--ui-bg);
-  --vf-ring-color: color-mix(in oklab, var(--ui-primary) 40%, transparent);
-  --vf-radius-input: 0.375rem;
-  --vf-radius-btn: 9999px;
-}

@@ -17,6 +17,7 @@ buttons:
   - label: Tarieven
     to: /tarieven
 image: /images/behandelingen/l3-soft-laser.jpg
+priority: true
 ---
 De L3 Soft Laser is de laatste generatie apparatuur die zuiver licht met één specifieke golflengte (laser) gebruikt om de cellen in uw huid te stimuleren. Door deze laser op de huidcellen in te laten werken wordt de stofwisseling van de cel opnieuw geactiveerd.
 

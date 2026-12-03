@@ -17,6 +17,7 @@ buttons:
     to: /tarieven
 alt: Laser ontharen Purmerend, definitief ontharen
 image: /images/behandelingen/laser-ontharing-behandeling.webp
+priority: true
 ---
 ## MedCos IPL-SHR: voor effectieve huidbehandelingen en definitieve ontharing
 

@@ -17,6 +17,7 @@ buttons:
   - label: Tarieven
     to: /tarieven
 image: /images/behandelingen/carat-professional-peeling.jpg
+priority: true
 ---
 Deze peeling behandeling is een doorbraak op het gebied van anti-aging en leidt tot significante verbetering in huidverjonging. Carat Professional Peeling vernieuwt uw huid volledig in 10 dagen!
 

@@ -51,7 +51,6 @@ public/
   images/                 content images (from the old site), served via <NuxtImg>
 content.config.ts         Nuxt Content collection `content` (source: **)
 nuxt.config.ts            modules, css, site config (url, name, defaultLocale)
-vueform.config.ts         Vueform theme + Dutch locale
 ```
 
 - Pages are Markdown in `content/`, queried with `queryCollection('content').path(route.path)` in `[...slug].vue`. Unknown paths throw a 404.
@@ -108,7 +107,7 @@ Colors from the old ilviso.nl site, defined in `main.css` (`@theme static`), map
   | --- | --- | --- |
   | `::hero-banner` | `image`, `title` (the page `h1`), `button: {label, to}`, `usps: [{icon, label}]` | intro text (desktop: text on the photo behind a white fade; below `lg`: photo on top, text below) |
   | `::page-title` | `tag: h1\|h2` (default `h2`), `subtitle` | heading text (script font + soft blue highlighter stroke that hugs each line, all screen sizes). Pages without a hero use `tag="h1"` |
-  | `::rich-text` | `image`, `alt`, `imagePosition: left\|right` (default right), `buttons: [{label, to}]` (first solid, rest outline), `lead` (boolean: text a size larger) | Markdown; centered when there's no image. `##` = script-font subheading. Nested MDC needs `:::` |
+  | `::rich-text` | `image`, `alt`, `imagePosition: left\|right` (default right), `buttons: [{label, to}]` (first solid, rest outline), `lead` (boolean: text a size larger), `priority` (boolean: image loads right away with high priority; set it on the first rich-text when it's the top block under the page title, never more than one per page) | Markdown; centered when there's no image. `##` = script-font subheading. Nested MDC needs `:::` |
   | `::image-grid` | `items: [{image, title, subtitle, to, align: left\|right}]` | — |
   | `::icon-tiles` | `title` (`h2`), `items: [{icon, title, to}]` (`icon` = `i-lucide-…`) | — |
   | `::step-tiles` | `title` (`h2`), `items: [{title, text}]` (numbered automatically) | — (column + arrows down below `lg`, one row + arrows right from `lg`; never partly wrapped) |
@@ -133,12 +132,14 @@ Colors from the old ilviso.nl site, defined in `main.css` (`@theme static`), map
 
 - `<html lang="nl">`: `site.defaultLocale: 'nl'` in `nuxt.config.ts` (applied by Nuxt SEO).
 - Nuxt UI component strings: `<UApp :locale="nl">` in `app/app.vue` (`import { nl } from '@nuxt/ui/locale'`).
-- Vueform messages: `locale: 'nl'` in `vueform.config.ts`.
+- Form validation messages: written in Dutch in `ContactForm.vue`.
 
 ## Module quirks (don't undo)
 
 - **`@nuxt/fonts` is listed before `@nuxt/ui`** in `modules` and installed as a direct dependency (1.x). `@nuxt/ui` 4.12 bundles `@nuxt/fonts` 0.14; `nuxt-og-image` (part of `@nuxtjs/seo`) needs ≥1.0 and logs an ERROR otherwise. Keep the order.
-- **Vueform** needs both `@vueform/nuxt` (module) and `@vueform/vueform` (library), plus `vueform.config.ts` in the root. Without the config file the plugin template fails (`NUXT_B1001`).
+- **Forms use Nuxt UI `UForm`**, not a form library. Vueform was removed: its global plugin put ~1.4 MB of JS on every page.
+- **Nuxt Studio is off in production builds** (`$production: { studio: false }`): Studio's login needs a server and GitHub Pages is static, and it prefetched ~300 KiB of editor JS on every page. Re-enable when hosting on a server with Studio auth.
+- **`[...slug].vue` strips the trailing slash** from `route.path` before querying. GitHub Pages redirects `/contact` to `/contact/`; with the slash the payload key misses and the browser downloads the whole content database (sqlite wasm).
 - `@nuxtjs/sitemap` and `@nuxtjs/robots` are also included in `@nuxtjs/seo`; they're listed explicitly too.
 - `site.name` must stay set, or titles render as `… | %siteName`.
 
@@ -146,8 +147,7 @@ Colors from the old ilviso.nl site, defined in `main.css` (`@theme static`), map
 
 - **OG images are off**: no renderer installed (`npx nuxt-og-image enable takumi` to enable). The warning in the dev log is expected.
 - **ESLint crashes**: `typescript-eslint` doesn't support TypeScript 7 (`typescript ^7.0.2`). Fix is pinning `"typescript": "^6"`; ask the user before changing.
-- **Contact form has no mail backend**: `ContactForm.client.vue` opens the visitor's mail app (`mailto:`) with the message filled in. A real backend (server route + SMTP/mail API) needs a provider choice first.
-- Vite may warn that Vueform optional deps (`wnumb`, `nouislider`, `trix`, `lodash`, `axios`) can't be resolved. Only needed for slider / rich-text / file-upload elements; install them when those are used.
+- **Contact form has no mail backend**: `ContactForm.vue` opens the visitor's mail app (`mailto:`) with the message filled in. A real backend (server route + SMTP/mail API) needs a provider choice first.
 
 ## Conventions
 

@@ -1,8 +1,11 @@
 <script setup lang="ts">
 const route = useRoute()
 
-const { data: page } = await useAsyncData('page-' + route.path, () => {
-  return queryCollection('content').path(route.path).first()
+// GitHub Pages redirects /contact to /contact/. Without the trailing slash the key matches the prerendered payload;
+// with it the browser would download the whole content database (sqlite wasm + dump, ~900 KiB) to run the query.
+const path = route.path.replace(/(.)\/+$/, '$1')
+const { data: page } = await useAsyncData('page-' + path, () => {
+  return queryCollection('content').path(path).first()
 })
 
 if (!page.value) {

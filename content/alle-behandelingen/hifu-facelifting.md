@@ -17,6 +17,7 @@ buttons:
   - label: Tarieven
     to: /tarieven
 image: /images/behandelingen/hifu-facelifting.jpg
+priority: true
 ---
 HIFU is de natuurlijke facelift zonder snijden en zonder downtime. De techniek werkt op drie verschillende dieptes in de huid: Epidermis / Dermis en de Fibromusculaire huidlaag. Ook wel de SMAS-laag genoemd, het onderhuidse bindweefsel dat verantwoordelijk is voor de stevigheid van de huid. Dit is ook de huidlaag waarin de chirurg zou snijden tijdens een facelift.
 

@@ -17,6 +17,7 @@ buttons:
   - label: Tarieven
     to: /tarieven
 image: /images/behandelingen/permanente-make-up.jpg
+priority: true
 ---
 ## Wat is permanente make-up?
 

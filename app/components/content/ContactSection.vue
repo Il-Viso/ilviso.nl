@@ -128,13 +128,7 @@ const showMap = ref(false)
       <h2 class="mb-3 text-lg font-sans! font-semibold! text-highlighted">
         Contactformulier
       </h2>
-      <!-- ContactForm is client-only (@vueform/nuxt registers its components on the client); skeleton during SSR -->
-      <ClientOnly>
-        <ContactForm :to="business.email" />
-        <template #fallback>
-          <USkeleton class="h-[28rem] w-full" />
-        </template>
-      </ClientOnly>
+      <ContactForm :to="business.email" />
     </section>
   </UContainer>
 </template>

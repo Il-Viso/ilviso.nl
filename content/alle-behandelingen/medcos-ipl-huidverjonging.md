@@ -17,6 +17,7 @@ buttons:
   - label: Tarieven
     to: /tarieven
 image: /images/behandelingen/medcos-ipl-huidverjonging.jpg
+priority: true
 ---
 Vanaf je 25e begint je huid collageen te verliezen, wat resulteert in rimpels en huidverslapping. De MedCos IPL-SHR stimuleert de aanmaak van collageen en elastine, waardoor je huid zichtbaar jonger en vitaler wordt.
 

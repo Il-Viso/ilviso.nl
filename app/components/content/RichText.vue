@@ -7,6 +7,9 @@ defineProps<{
   buttons?: { label: string, to: string }[]
   // Lead text: a size larger, for an intro paragraph (toggle in Nuxt Studio, `::rich-text{lead}` in Markdown)
   lead?: boolean
+  // Image is visible on load (first block under the page title): load it right away with high priority
+  // instead of lazy, so it isn't late as the page's largest image (LCP). Set on one rich-text per page at most.
+  priority?: boolean
 }>()
 </script>
 
@@ -41,7 +44,9 @@ defineProps<{
       :alt="alt ?? ''"
       sizes="lg:100vw xl:600px"
       format="webp"
-      loading="lazy"
+      :loading="priority ? 'eager' : 'lazy'"
+      :fetchpriority="priority ? 'high' : undefined"
+      :preload="priority ? { fetchPriority: 'high' } : false"
       class="w-full rounded-[0_5rem_3rem_5rem] order-first"
       :class="{ 'lg:order-last': imagePosition !== 'left' }"
     />

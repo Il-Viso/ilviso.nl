@@ -17,6 +17,7 @@ buttons:
   - label: Tarieven
     to: /tarieven
 image: /images/behandelingen/fibromen-steelwratjes.jpg
+priority: true
 ---
 ## Wat zijn steelwratjes?
 

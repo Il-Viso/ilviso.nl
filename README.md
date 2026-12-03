@@ -2,7 +2,7 @@
 
 Website for **Il Viso** — https://ilviso.nl
 
-The site is **Dutch (NL) only** — `site.defaultLocale: 'nl'` sets `<html lang="nl">`; Nuxt UI and Vueform use their Dutch locales.
+The site is **Dutch (NL) only** — `site.defaultLocale: 'nl'` sets `<html lang="nl">`; Nuxt UI uses its Dutch locale.
 
 Built with Nuxt 4, Nuxt Content (Markdown pages) and Nuxt UI (Reka UI + Tailwind CSS v4).
 
@@ -65,7 +65,6 @@ public/                   static files (favicon, ...)
   fonts/                  self-hosted fonts + licenses
 content.config.ts         Nuxt Content collections
 nuxt.config.ts            modules + site config
-vueform.config.ts         Vueform theme + Dutch locale
 ```
 
 ## Theme
@@ -107,7 +106,7 @@ Frontmatter `title` and `description` are used for the page title and SEO meta.
 | ------ | ------- |
 | [`@nuxt/content`](https://content.nuxt.com) | Markdown-based pages from `content/` |
 | [`@nuxtjs/mdc`](https://github.com/nuxt-modules/mdc) | Markdown components syntax (`::component`) — used by Content |
-| [`nuxt-studio`](https://nuxt.studio) | Visual content editor for `content/` |
+| [`nuxt-studio`](https://nuxt.studio) | Visual content editor for `content/` (dev only; off in production builds) |
 | [`@nuxt/ui`](https://ui.nuxt.com) | UI component library (`U*` components), built on Reka UI + Tailwind CSS v4. Also installs `@nuxt/icon`; its `@nuxtjs/color-mode` is disabled (`ui.colorMode: false`, light only) |
 | [`@nuxt/fonts`](https://fonts.nuxt.com) | Web font loading/optimisation |
 | [`@nuxt/image`](https://image.nuxt.com) | Optimised images (`<NuxtImg>`, `<NuxtPicture>`) |
@@ -115,7 +114,6 @@ Frontmatter `title` and `description` are used for the page title and SEO meta.
 | [`@nuxtjs/seo`](https://nuxtseo.com) | SEO bundle: sitemap, robots, schema.org, OG images, SEO utils, link checker, site config |
 | [`@nuxtjs/sitemap`](https://nuxtseo.com/sitemap) | `sitemap.xml` (also part of `@nuxtjs/seo`) |
 | [`@nuxtjs/robots`](https://nuxtseo.com/robots) | `robots.txt` and robots meta (also part of `@nuxtjs/seo`) |
-| [`@vueform/nuxt`](https://vueform.com) | Form builder (`<Vueform>`), configured in `vueform.config.ts` |
 | [`@nuxt/eslint`](https://eslint.nuxt.com) | ESLint config (`eslint.config.mjs`) |
 | [`@nuxt/hints`](https://github.com/nuxt/hints) | Dev-time performance/accessibility hints |
 

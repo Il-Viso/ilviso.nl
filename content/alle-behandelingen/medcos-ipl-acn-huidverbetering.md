@@ -17,6 +17,7 @@ buttons:
   - label: Tarieven
     to: /tarieven
 image: /images/behandelingen/acne-behandeling.png
+priority: true
 ---
 Acné is een huidaandoening waar vrijwel iedereen in de puberteit last van krijgt. Maar ook volwassenen kunnen er nog last van hebben. Acne is een chronisch ontstekingsproces van het haarzakje talgkliersysteem dat wordt beïnvloed door o.a. hormonale factoren. Meestal vind je acne in het gelaat, de hals en nek. Bij meer uitgebreide vormen zijn ook de borst, rug en schouders aangedaan.
 

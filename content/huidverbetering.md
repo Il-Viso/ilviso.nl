@@ -17,6 +17,7 @@ buttons:
   - label: Tarieven
     to: /tarieven
 image: /images/behandelingen/acne-behandeling.png
+priority: true
 ---
 Met een huidverbeterende behandeling helpen wij u, ongeacht uw leeftijd, aan een mooie en stralende huid. Il Viso voert een zeer uitgebreid onderzoek van de huid uit, zodat wij u kunnen voorzien van een behandeling die geheel aansluit bij uw huidbehoefte.
 

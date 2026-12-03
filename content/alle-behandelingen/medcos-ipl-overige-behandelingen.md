@@ -17,6 +17,7 @@ buttons:
   - label: Tarieven
     to: /tarieven
 image: /images/behandelingen/huidverjonging-anti-aging.jpg
+priority: true
 ---
 ## Couperose & Spider Naevi
 

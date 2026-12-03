@@ -17,6 +17,7 @@ buttons:
   - label: Tarieven
     to: /tarieven
 image: /images/behandelingen/cold-plasma.jpg
+priority: true
 ---
 **CNC Skincare coldPLASMA. Een revolutie in huidverbetering.**
 

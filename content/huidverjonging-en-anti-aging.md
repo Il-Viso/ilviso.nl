@@ -17,6 +17,7 @@ buttons:
     to: /tarieven
 alt: Huidverjonging en anti-aging
 image: /images/behandelingen/huidverjonging-anti-aging.jpg
+priority: true
 ---
 De kern van huidverjonging of anti-aging is het vertragen van het verouderingsproces. Anti-aging is een combinatie van werken aan de gezondheid, welzijn èn het uiterlijk.
 

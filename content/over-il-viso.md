@@ -17,6 +17,7 @@ buttons:
     to: /alle-behandelingen
 alt: Brenda Emelli in haar schoonheidssalon in Purmerend
 image: /images/brenda-emelli.jpg
+priority: true
 ---
 ### Gediplomeerd schoonheidsspecialiste in Purmerend
 
