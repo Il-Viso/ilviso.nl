@@ -35,6 +35,22 @@ npx nuxt generate   # static build
 npx nuxt preview    # preview the build locally
 ```
 
+## Going live
+
+Until launch the site is **hidden from search engines** (not password protected: anyone with the link can still open it). In `nuxt.config.ts`, `site.indexable: false` makes:
+
+- `robots.txt` → `Disallow: /`
+- every page → `<meta name="robots" content="noindex, nofollow">`
+
+**For production:** remove `indexable: false` (and the `TEMPORARY` comment above it) from `site` in `nuxt.config.ts`, then push to `master`. Check afterwards:
+
+```bash
+curl -s https://ilviso.nl/robots.txt                       # no "Disallow: /", has Sitemap line
+curl -s https://ilviso.nl/ | grep -o '<meta name="robots"[^>]*>'   # index, follow
+```
+
+Then submit `https://ilviso.nl/sitemap.xml` in Google Search Console.
+
 ## Project structure
 
 ```

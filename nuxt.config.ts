@@ -17,7 +17,8 @@ export default defineNuxtConfig({
   ],
   css: ['~/assets/css/main.css'],
   ui: { colorMode: false }, // light only: no @nuxtjs/color-mode, no .dark class
-  site: { url: 'https://ilviso.nl', name: 'Il Viso', defaultLocale: 'nl' },
+  // TEMPORARY until launch: indexable false = robots.txt "Disallow: /" + noindex meta. Remove for production (see README "Going live").
+  site: { url: 'https://ilviso.nl', name: 'Il Viso', defaultLocale: 'nl', indexable: false },
   devtools: { enabled: true },
   compatibilityDate: '2024-04-03',
 })
