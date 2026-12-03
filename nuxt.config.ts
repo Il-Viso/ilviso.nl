@@ -17,6 +17,9 @@ export default defineNuxtConfig({
   ],
   css: ['~/assets/css/main.css'],
   ui: { colorMode: false }, // light only: no @nuxtjs/color-mode, no .dark class
+  // Static hosting (GitHub Pages) has no /api/_nuxt_icon route: icons not in the prerendered HTML must be in the
+  // client bundle. Default scan skips .ts, so add it for app/utils/navigation.ts (header dropdown icons).
+  icon: { clientBundle: { scan: { globInclude: ['**/*.{vue,ts,md,yml}'] } } },
   // TEMPORARY until launch: indexable false = robots.txt "Disallow: /" + noindex meta. Remove for production (see README "Going live").
   site: { url: 'https://ilviso.nl', name: 'Il Viso', defaultLocale: 'nl', indexable: false },
   devtools: { enabled: true },
