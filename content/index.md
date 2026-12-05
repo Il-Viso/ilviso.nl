@@ -104,17 +104,7 @@ title: Waar kunnen we je bij helpen?
 ---
 ::
 
-::step-tiles
----
-items:
-  - title: Intake
-    text: We starten met een intakegesprek en huidanalyse om jouw wensen en huidbehoeften in kaart te brengen.
-  - title: Persoonlijk behandelplan
-    text: Je ontvangt een op maat gemaakt plan met passende behandelingen en advies voor thuis.
-  - title: Behandeling & nazorg
-    text: We voeren de behandeling uit en begeleiden je voor het beste en langdurige resultaat.
-title: Zo werkt het
----
+::step-tiles{title="Zo werkt het"}
 ::
 
 ::page-title

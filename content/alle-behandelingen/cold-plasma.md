@@ -19,53 +19,66 @@ Cold Plasma
 
 ::rich-text
 ---
-alt: CNC Skincare coldPLASMA behandeling
 buttons:
   - label: Afspraak maken
     to: /contact
   - label: Tarieven
     to: /tarieven
-image: /images/behandelingen/cold-plasma.jpg
-priority: true
+lead: true
 ---
 **CNC Skincare coldPLASMA. Een revolutie in huidverbetering.**
 
-CNC coldPLASMA is een gloednieuwe technologie voor het stimuleren van de regeneratie van de huid.
+CNC coldPLASMA is een gloednieuwe technologie voor het stimuleren van de regeneratie van de huid. Geef je huid de energie en frisheid terug, voor een snel en effectief resultaat!
+::
 
-## Wat is Plasma?
-
-De meeste onder ons geloven dat materie 3 aggregatietoestanden heeft: vast, vloeibaar of gas. Echter bestaat er nog een aanvullende fysieke toestand die plasma wordt genoemd. Plasma bevat atomen en moleculen van een substantie die in een "opgewonden staat" verkeren. Plasma genereert een ultrahoge energie frequentie, die naar de huid kan worden geleid, zonder met deze in aanraking te komen. Omdat plasma energie produceert die oscilleert met een hogere frequentie dan laserlicht, veroorzaakt het geen enkele interactie met de componenten van de huid, het bloed of het bindweefsel van de huid, zoals het geval is bij lasertherapie.
-
-Volgens de huidige status van onderzoek is coldPLASMA vrij van bijwerkingen.
-Geef je huid de energie en frisheid terug!
-Voor een snel en effectief resultaat!
-
-## Behandelingsopties in de cosmetica
-
-- Seborreïsche huid die vatbaar is voor acne: antibacterieel effect, sterke kiemvermindering, ontstekingsremmend.
-- Oxygenatie in het weefsel: collageen en elastine-bevordering, celmigratie.
-- Verfijning van de huidtextuur: verwijdering van vuildeeltjes en residuen.
-- Bevordering van de penetratie van actieve ingrediënten.
-- Snelle resultaten bij behandelingen van mycosen en schimmelinfecties van de huid en nagels: kiemdodende werking.
-
-Plasma wordt al vele jaren succesvol toegepast in het medische veld, bijvoorbeeld om de genezing van wonden te versnellen en herpesinfecties te minimaliseren.
-
-## Wat kan ik met de behandeling bereiken?
-
-Door de coldPLASMA behandeling zijn de volgende resultaten te behalen:
-
-- Huidverjonging
-- Vermindering van onzuiverheden
-- Wondgenezing
-- Vermindering van Couperose
-- Vervaging van pigmentvlekken
-- Vermindering van Cellulite
-- Het bestrijden van kalknagels
-- Behandeling van Herpes infecties
-- Reinigen van de huid
+::trust-bar
 ::
 
 ::video-embed{title="Video over de CNC coldPLASMA behandeling" youtube="dNQEZZHPfng" description="Uitleg van fabrikant CNC over cosmetisch coldPLASMA: wat plasma is en hoe het de huid behandelt (Engelstalig)." uploadDate="2017-09-12" lang="en"}
+::
+
+::faq{title="Veelgestelde vragen over Cold Plasma" image="/images/behandelingen/cold-plasma.jpg" alt="CNC Skincare coldPLASMA behandeling"}
+  :::faq-item{question="Wat is plasma?" open}
+  De meesten van ons denken dat materie drie toestanden heeft: vast, vloeibaar of gas. Er bestaat echter nog een vierde toestand: plasma. Plasma bevat atomen en moleculen in een "opgewonden staat" en genereert een ultrahoge energiefrequentie, die naar de huid kan worden geleid zonder de huid aan te raken. Omdat die energie met een hogere frequentie trilt dan laserlicht, heeft ze geen interactie met de huid, het bloed of het bindweefsel, zoals bij lasertherapie wel het geval is.
+  :::
+
+  :::faq-item{question="Wat kun je met een Cold Plasma behandeling bereiken?"}
+  - Huidverjonging
+  - Vermindering van onzuiverheden
+  - Wondgenezing
+  - Vermindering van couperose
+  - Vervaging van pigmentvlekken
+  - Vermindering van cellulite
+  - Het bestrijden van kalknagels
+  - Behandeling van herpesinfecties
+  - Reinigen van de huid
+  :::
+
+  :::faq-item{question="Helpt Cold Plasma tegen acne?"}
+  Ja. Met plasma-energie wordt de huid diep gereinigd, de talgproductie gereguleerd en worden acnebacteriën bestreden. Het vermindert actieve acne en onzuiverheden, verkleint poriën en stimuleert de huidvernieuwing voor een gladde, egale huid. Plasma pakt zowel actieve acne als acnelittekens aan, zonder medicatie.
+  :::
+
+  :::faq-item{question="Welke cosmetische behandelingen zijn mogelijk met Cold Plasma?"}
+  - Seborroïsche huid die vatbaar is voor acne: antibacterieel, sterke kiemvermindering, ontstekingsremmend.
+  - Zuurstof in het weefsel: bevordert collageen en elastine en celmigratie.
+  - Verfijning van de huidtextuur: verwijdering van vuildeeltjes en residuen.
+  - Betere opname van actieve ingrediënten.
+  - Snelle resultaten bij mycosen en schimmelinfecties van huid en nagels: kiemdodende werking.
+  :::
+
+  :::faq-item{question="Is Cold Plasma veilig?"}
+  Volgens de huidige stand van het onderzoek is coldPLASMA vrij van bijwerkingen. Plasma wordt al vele jaren succesvol toegepast in de medische wereld, bijvoorbeeld om de genezing van wonden te versnellen en herpesinfecties te verminderen.
+  :::
+
+  :::faq-item{question="Wat kost een Cold Plasma behandeling?"}
+  Bekijk de actuele prijs van een Cold Plasma behandeling op de [tarievenpagina](/tarieven).
+  :::
+::
+
+::step-tiles{title="Zo verloopt je eerste bezoek"}
+::
+
+::review-tiles{link="https://maps.app.goo.gl/JDwv4ZHNze9hx5Gx5" title="Wat klanten zeggen"}
 ::
 
 ::cta-banner

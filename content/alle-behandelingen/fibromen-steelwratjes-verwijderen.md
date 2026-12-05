@@ -18,38 +18,55 @@ Huidoneffenheden verwijderen
 
 ::rich-text
 ---
-alt: Huidoneffenheden en steelwratjes verwijderen
 buttons:
   - label: Afspraak maken
     to: /contact
   - label: Tarieven
     to: /tarieven
-image: /images/behandelingen/fibromen-steelwratjes.jpg
-priority: true
+lead: true
 ---
-## Wat zijn steelwratjes?
+Steelwratjes (fibromen) zijn onschuldig, maar kunnen ontsierend zijn of irriteren. Bij Il Viso laat je ze verwijderen met elektrocoagulatie, en bij de meeste mensen volstaat één behandeling.
+::
 
-Steelwratjes zijn goedaardige bindweefseltumoren die een voorkeur hebben voor het gezicht (de oogleden), de hals, de oksels en de liezen. Ze zien eruit als slappe bobbeltjes op uw huid, soms letterlijk op een steeltje.
+::trust-bar
+::
 
-## Verwijderen van steelwratjes / fibromen
+::faq{title="Veelgestelde vragen over steelwratjes" image="/images/behandelingen/fibromen-steelwratjes.jpg" alt="Huidoneffenheden en steelwratjes verwijderen"}
+  :::faq-item{question="Wat zijn steelwratjes?" open}
+  Steelwratjes zijn goedaardige bindweefselgezwelletjes die een voorkeur hebben voor het gezicht (de oogleden), de hals, de oksels en de liezen. Ze zien eruit als slappe bobbeltjes op de huid, soms letterlijk op een steeltje. Meestal hebben ze dezelfde kleur als je huid of zijn ze lichtbruin. De medische naam is fibromen.
+  :::
 
-Meestal hebben steelwratjes dezelfde kleur als uw huid of zijn ze lichtbruin. Steelwratjes komen veel voor, bij zowel mannen als vrouwen, af en toe zelfs met tientallen tegelijk. Ondanks de naam behoren steelwratjes niet tot de wrattenfamilie. Ze worden namelijk niet veroorzaakt door een virus – zoals echte wratjes – maar ontstaan spontaan. De medische naam voor steelwratjes is fibromen.
+  :::faq-item{question="Zijn steelwratjes echte wratten?"}
+  Nee. Ondanks de naam horen steelwratjes niet bij de wrattenfamilie. Ze worden niet veroorzaakt door een virus, zoals echte wratten, maar ontstaan spontaan. Ze komen veel voor, bij zowel mannen als vrouwen, soms met tientallen tegelijk.
+  :::
 
-## Hoe ontstaan steelwratjes?
+  :::faq-item{question="Hoe ontstaan steelwratjes?"}
+  Hoe steelwratjes precies ontstaan is nog onduidelijk. Factoren die een rol spelen:
 
-Hoe steelwratjes of fibromen precies ontstaan is nog onduidelijk.
+  - Genetische aanleg
+  - Leeftijd: ze komen alleen voor bij volwassenen
+  - Overgewicht en hormonen: veel vrouwen krijgen ze na de menopauze
+  - Schuren tegen kleding
+  - Contact met sieraden
+  :::
 
-- Genetische aanleg
-- Leeftijd – ze komen alleen voor bij volwassenen
-- Overgewicht / Hormonen – veel vrouwen krijgen ze na de menopauze
-- Schuren tegen kleding
-- Contact met sieraden
+  :::faq-item{question="Waarom steelwratjes laten verwijderen?"}
+  Steelwratjes vormen geen gevaar voor de gezondheid, maar veel mensen laten ze toch verwijderen. Vooral als ze op duidelijk zichtbare plaatsen zitten of met meerdere bij elkaar, kunnen ze ontsierend zijn. Bovendien kunnen ze irriteren, vooral in de liezen en oksels.
+  :::
 
-## Behandeling
+  :::faq-item{question="Hoe worden steelwratjes verwijderd?"}
+  Bij Il Viso worden steelwratjes verwijderd met elektrocoagulatie. Bij de meeste mensen volstaat één behandeling. Ben je gevoelig voor steelwratjes, dan kan het nodig zijn de behandeling later te herhalen.
+  :::
 
-Hoewel steelwratjes geen gevaar vormen voor de gezondheid, laten veel mensen ze toch verwijderen. Vooral als ze op duidelijk zichtbare plaatsen zitten of als het er meerdere bij elkaar zijn, kunnen fibromen heel ontsierend zijn. Bovendien kunnen ze irriteren, vooral in de liezen en in de oksels.
+  :::faq-item{question="Wat kost het verwijderen van steelwratjes?"}
+  Bekijk de actuele prijs voor het verwijderen van steelwratjes op de [tarievenpagina](/tarieven).
+  :::
+::
 
-U kunt ze bij Il Viso weg laten halen door middel van elektrocoagulatie. Wanneer mensen gevoelig zijn voor steelwratjes kan het nodig zijn dat de behandeling meerdere keren moet worden uitgevoerd, maar bij de meeste mensen volstaat een enkele behandeling.
+::step-tiles{title="Zo verloopt je eerste bezoek"}
+::
+
+::review-tiles{link="https://maps.app.goo.gl/JDwv4ZHNze9hx5Gx5" title="Wat klanten zeggen"}
 ::
 
 ::cta-banner

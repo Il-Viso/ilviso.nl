@@ -18,29 +18,50 @@ L3 Soft Laser
 
 ::rich-text
 ---
-alt: L3 Soft Laser behandeling van het gelaat
 buttons:
   - label: Afspraak maken
     to: /contact
   - label: Tarieven
     to: /tarieven
-image: /images/behandelingen/l3-soft-laser.jpg
-priority: true
+lead: true
 ---
-De L3 Soft Laser is de laatste generatie apparatuur die zuiver licht met één specifieke golflengte (laser) gebruikt om de cellen in uw huid te stimuleren. Door deze laser op de huidcellen in te laten werken wordt de stofwisseling van de cel opnieuw geactiveerd.
+De L3 Soft Laser is de laatste generatie apparatuur voor huidverjonging: liften en verstevigen met zuiver laserlicht, met al na de eerste behandeling een direct zichtbaar resultaat.
+::
 
-Het levert al na de eerste behandeling een direct zichtbaar resultaat op. Wij raden aan de behandeling in kuurverband te doen wat zorgt voor een lang aanhoudend resultaat.
+::trust-bar
+::
 
-De L3 Laser, ook wel ‘koude laser’ genoemd, is ook bijzonder geschikt als voor- en nabehandeling van cosmetische ingrepen.
+::faq{title="Veelgestelde vragen over de L3 Soft Laser" image="/images/behandelingen/l3-soft-laser.jpg" alt="L3 Soft Laser behandeling van het gelaat"}
+  :::faq-item{question="Wat is de L3 Soft Laser?" open}
+  De L3 Soft Laser gebruikt zuiver licht met één specifieke golflengte (laser) om de cellen in je huid te stimuleren. Door de laser op de huidcellen te laten inwerken, wordt de stofwisseling van de cel opnieuw geactiveerd. De L3 Laser wordt ook wel 'koude laser' genoemd.
+  :::
 
-Wilt u:
+  :::faq-item{question="Wat doet een L3 Soft Laser behandeling?"}
+  Een L3 Laser behandeling is zeer aan te raden als je:
 
-- uw huid verstevigen
-- liften
-- oogcontouren verstrakken
-- vochtwallen onder de ogen verminderen
+  - je huid wilt verstevigen
+  - wilt liften
+  - je oogcontouren wilt verstrakken
+  - vochtwallen onder de ogen wilt verminderen
+  :::
 
-Dan is een L3 Laser behandeling zeer aan te raden. De L3 Laser levert direct bijzondere resultaten op.
+  :::faq-item{question="Wanneer zie je resultaat?"}
+  De L3 Laser levert al na de eerste behandeling een direct zichtbaar resultaat op. We raden aan de behandeling in kuurverband te doen: dat zorgt voor een lang aanhoudend resultaat.
+  :::
+
+  :::faq-item{question="Kan de L3 Laser voor of na een cosmetische ingreep?"}
+  Ja. De L3 Laser is bijzonder geschikt als voor- en nabehandeling van cosmetische ingrepen. De koude laser is ook onderdeel van de [liftingbehandeling](/alle-behandelingen/beauty-behandelingen) bij Il Viso.
+  :::
+
+  :::faq-item{question="Wat kost een L3 Soft Laser behandeling?"}
+  Bekijk de actuele prijs van een L3 Soft Laser behandeling op de [tarievenpagina](/tarieven).
+  :::
+::
+
+::step-tiles{title="Zo verloopt je eerste bezoek"}
+::
+
+::review-tiles{link="https://maps.app.goo.gl/JDwv4ZHNze9hx5Gx5" title="Wat klanten zeggen"}
 ::
 
 ::cta-banner

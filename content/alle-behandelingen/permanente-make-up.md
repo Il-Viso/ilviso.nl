@@ -18,30 +18,49 @@ Permanente make-up
 
 ::rich-text
 ---
-alt: Permanente make-up behandeling
 buttons:
   - label: Afspraak maken
     to: /contact
   - label: Tarieven
     to: /tarieven
-image: /images/behandelingen/permanente-make-up.jpg
-priority: true
+lead: true
 ---
-## Wat is permanente make-up?
+Altijd fris en verzorgd, op een natuurlijke manier. Permanente make-up verfraait je wenkbrauwen, ogen en lippen, zodat je je niet elke dag hoeft op te maken. Il Viso werkt al sinds begin jaren '90 met permanente make-up.
+::
 
-Permanente make-up is een behandeling waarbij pigment onder het huidoppervlak wordt ingebracht. Tot op zekere hoogte is permanente make-up te vergelijken met een tatoeage, echter bij permanente make-up wordt het pigment minder diep in de huid aangebracht. Permanente make-up dient ter verfraaiing van wenkbrauwen, ogen en lippen.
+::trust-bar
+::
 
-## Voor wie is permanente make-up geschikt?
+::faq{title="Veelgestelde vragen over permanente make-up" image="/images/behandelingen/permanente-make-up.jpg" alt="Permanente make-up behandeling"}
+  :::faq-item{question="Wat is permanente make-up?" open}
+  Permanente make-up is een behandeling waarbij pigment onder het huidoppervlak wordt ingebracht. Tot op zekere hoogte is het te vergelijken met een tatoeage, maar bij permanente make-up wordt het pigment minder diep in de huid aangebracht. Permanente make-up dient ter verfraaiing van wenkbrauwen, ogen en lippen.
+  :::
 
-Iedereen die zichzelf te weinig tijd gunt of te weinig tijd heeft om zich iedere dag op te maken, ervaart de voordelen van permanente make-up. Ook in situaties waar gewone make-up niet blijft zitten (denk bijvoorbeeld aan contact met water, transpiratie bij sporten etc.) is permanente make-up de oplossing. Permanente make-up is ook ideaal voor mensen die allergisch zijn voor make-up, mensen die lijden aan haarverlies of voor mensen die contactlenzen dragen.
+  :::faq-item{question="Voor wie is permanente make-up geschikt?"}
+  Voor iedereen die zichzelf te weinig tijd gunt of heeft om zich elke dag op te maken. Ook als gewone make-up niet blijft zitten, bijvoorbeeld bij contact met water of transpiratie tijdens het sporten, is permanente make-up de oplossing. Het is ook ideaal als je allergisch bent voor make-up, last hebt van haarverlies of contactlenzen draagt.
+  :::
 
-Permanente make-up blijft een aantal jaren mooi, daarna vervaagt het langzaam. Er zijn mensen die al meer dan tien jaar geleden zijn gepigmenteerd waarbij de permanente make-up nog steeds duidelijk aanwezig is. Hoe lang permanente make-up mooi blijft verschilt sterk per persoon. Vervaagde permanente make-up is eenvoudig bij te werken zodat u er weer jaren plezier van heeft.
+  :::faq-item{question="Hoe lang blijft permanente make-up mooi?"}
+  Permanente make-up blijft een aantal jaren mooi en vervaagt daarna langzaam. Hoe lang verschilt sterk per persoon: er zijn mensen bij wie de permanente make-up na meer dan tien jaar nog duidelijk zichtbaar is. Vervaagde permanente make-up is eenvoudig bij te werken, zodat je er weer jaren plezier van hebt.
+  :::
 
-## Behandeling
+  :::faq-item{question="Hoe verloopt de behandeling?"}
+  Eerst bespreken we in een kennismakingsgesprek je wensen en de mogelijkheden. Voor we beginnen, wordt met de te gebruiken kleur zo goed mogelijk voorgetekend. Samen overleggen we het model en de kleur van het pigment, zodat je een idee krijgt hoe het eindresultaat eruit komt te zien.
+  :::
 
-Voordat de permanente make-up wordt aangebracht, wordt in een kennismakingsgesprek eerst gekeken naar uw wensen en de mogelijkheden. Voor we met de behandeling beginnen wordt met de te gebruiken kleur zo goed mogelijk voorgetekend. Samen met u overleggen we het model en de kleur van het pigment. Zo krijgt u een idee hoe de uiteindelijke permanente make-up er uit zal komen te zien.
+  :::faq-item{question="Is permanente make-up pijnlijk?"}
+  Helemaal pijnloos is de behandeling niet, maar dat verschilt per persoon. Dankzij de nieuwste computergestuurde apparatuur blijven onaangename prikkels tot een minimum beperkt.
+  :::
 
-Geheel pijnloos is de behandeling niet, maar uiteraard verschilt dit per persoon. Dankzij de nieuwste computergestuurde apparatuur kunnen onaangename prikkels tot een minimum beperkt worden.
+  :::faq-item{question="Wat kost permanente make-up?"}
+  De prijs hangt af van het gebied: wenkbrauwen, eyeliner of lippen. Bekijk de actuele prijzen op de [tarievenpagina](/tarieven).
+  :::
+::
+
+::step-tiles{title="Zo verloopt je eerste bezoek"}
+::
+
+::review-tiles{link="https://maps.app.goo.gl/JDwv4ZHNze9hx5Gx5" title="Wat klanten zeggen"}
 ::
 
 ::cta-banner

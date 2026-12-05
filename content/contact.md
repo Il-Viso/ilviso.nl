@@ -4,6 +4,7 @@ description: Maak een afspraak bij Il Viso, Hunzebos 21 in Purmerend. Bel 06 245
 schemaType: ContactPage
 seo:
   title: "Afspraak maken bij schoonheidssalon in Purmerend"
+  image: /images/contact-kaart.jpg
   keywords:
     - afspraak schoonheidssalon Purmerend
     - contact Il Viso

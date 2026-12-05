@@ -4,10 +4,14 @@ defineProps<{
   link?: string
 }>()
 
-// Hand-copied Google reviews from content/reviews.yml (editable in Nuxt Studio); the top 3 in the file are shown
-const { data: reviews } = await useAsyncData('reviews', async () => {
-  const file = await queryCollection('reviews').first()
-  return file?.reviews.slice(0, 3) ?? []
+// Hand-copied Google reviews from content/reviews.yml (editable in Nuxt Studio). 3 are shown: first the ones tagged
+// with this page (`treatments`), then the rest in file order.
+const path = useRoute().path.replace(/(.)\/+$/, '$1')
+const { data: all } = await useAsyncData('reviews', async () => (await queryCollection('reviews').first())?.reviews ?? [])
+const reviews = computed(() => {
+  const list = all.value ?? []
+  const forPage = list.filter(r => r.treatments?.includes(path))
+  return [...forPage, ...list.filter(r => !forPage.includes(r))].slice(0, 3)
 })
 </script>
 

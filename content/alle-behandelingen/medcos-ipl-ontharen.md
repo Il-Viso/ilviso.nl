@@ -1,5 +1,5 @@
 ---
-title: Medcos IPL ontharen
+title: IPL ontharen
 description: Ontharen met de unieke MedCos IPL methode in Purmerend. Relatief pijnloos, 80 tot 90% haarreductie en geschikt voor elk deel van het lichaam.
 schemaType: WebPage
 seo:
@@ -7,39 +7,64 @@ seo:
   image: /images/behandelingen/medcos-ipl-ontharen.jpg
   keywords:
     - IPL ontharen Purmerend
-    - laser ontharen Purmerend
-    - definitief ontharen
+    - MedCos IPL-SHR ontharen
+    - pijnloos ontharen
     - SHR ontharing
 ---
 
 ::page-title{subtitle="De MedCos IPL methode" tag="h1"}
-Medcos IPL ontharen
+MedCos IPL ontharen
 ::
 
 ::rich-text
 ---
-alt: Ontharen met Medcos IPL
 buttons:
   - label: Afspraak maken
     to: /contact
   - label: Tarieven
     to: /tarieven
-image: /images/behandelingen/medcos-ipl-ontharen.jpg
-priority: true
+lead: true
 ---
-Het voordeel van IPL ontharen is dat meerdere haren tegelijk behandeld kunnen worden. Hierdoor is IPL ontharen een relatief kort proces en kunnen grote gebieden makkelijker behandeld worden. Bovendien wordt IPL ontharen als (relatief) pijnloos ervaren. Met de unieke MedCos IPL (ontharing)methode behoren scheren, harsen, epileren en ontharingscrèmes definitief tot het verleden!
+Met de unieke MedCos IPL-ontharingsmethode behoren scheren, harsen, epileren en ontharingscrèmes definitief tot het verleden! Op elk deel van je lichaam kan ongewenste haargroei snel worden behandeld, met een haarreductie van 80 tot 90%.
+::
 
-De MedCos IPL wordt geplaatst op het huidoppervlak en met opeenvolgende flitsen wordt het gewenste huidgebied behandeld. Op het moment van de lichtflits, die slechts een paar milliseconden duurt, kan men een prikkeling voelen. Gewoonlijk stelt men, zelfs bij een uiterst gevoelige huid, geen bijzondere reactie vast, maar soms kan de huid na de behandeling tijdelijk rood worden. Dit verdwijnt binnen enkele uren.
+::trust-bar
+::
 
-## Behandeling
+::faq{title="Veelgestelde vragen over IPL ontharen" image="/images/behandelingen/medcos-ipl-ontharen.jpg" alt="Ontharen met MedCos IPL"}
+  :::faq-item{question="Wat is het voordeel van IPL ontharen?" open}
+  Met IPL worden meerdere haren tegelijk behandeld. Daardoor is IPL ontharen een relatief kort proces en kunnen grote gebieden, zoals benen of rug, makkelijk worden behandeld. Bovendien wordt IPL ontharen als (relatief) pijnloos ervaren.
+  :::
 
-Op elk deel van uw lichaam kan nu, met als resultaat een haarreductie van 80 tot 90%, ongewenste haargroei snel behandeld worden. Door de haargroeicycli zijn gemiddeld 8 behandelingen nodig voor een bevredigend eindresultaat, waarbij tussen de behandelingen een periode ligt tussen de 6 en 12 weken. Om het resultaat van de kuur optimaal te houden adviseren wij ieder jaar één onderhoudsbehandeling.
+  :::faq-item{question="Hoe werkt een IPL-ontharingsbehandeling?"}
+  De MedCos IPL wordt op de huid geplaatst en met opeenvolgende flitsen wordt het gewenste gebied behandeld. Het pigment in het haar zet het licht om in warmte, die de haarwortel uitschakelt.
+  :::
 
-## Gemiddelde behandeltijd (per behandeling)
+  :::faq-item{question="Wat voel je tijdens de lichtflits?"}
+  Op het moment van de lichtflits, die maar een paar milliseconden duurt, kun je een prikkeling voelen. De meeste klanten ervaren alleen een licht prikkelend gevoel.
+  :::
 
-- bikinilijn: 5-10 minuten
-- oksels: 5-10 minuten
-- volledige rug: 20-30 minuten
+  :::faq-item{question="Wordt de huid rood na IPL ontharen?"}
+  Meestal is er, zelfs bij een heel gevoelige huid, geen bijzondere reactie. Soms is de huid na de behandeling tijdelijk rood; dat verdwijnt binnen enkele uren.
+  :::
+
+  :::faq-item{question="Hoeveel IPL-behandelingen zijn nodig?"}
+  Door de haargroeicycli zijn gemiddeld 8 behandelingen nodig voor een mooi eindresultaat, met 6 tot 12 weken tussen de behandelingen. Om het resultaat van de kuur optimaal te houden, adviseren we ieder jaar één onderhoudsbehandeling.
+  :::
+
+  :::faq-item{question="Wat kost IPL ontharen?"}
+  De prijs hangt af van het lichaamsdeel dat je laat behandelen. Bekijk de actuele prijzen per zone op de [tarievenpagina](/tarieven).
+  :::
+::
+
+::step-tiles{title="Zo verloopt je eerste bezoek"}
+::
+
+::review-tiles{link="https://maps.app.goo.gl/JDwv4ZHNze9hx5Gx5" title="Wat klanten zeggen"}
+::
+
+::see-also{to="/permanente-ontharing" title="Permanente ontharing: veelgestelde vragen"}
+Hoe werkt definitief ontharen, is het pijnlijk en kan iedereen behandeld worden? Alle antwoorden en behandeltijden per lichaamsdeel.
 ::
 
 ::cta-banner

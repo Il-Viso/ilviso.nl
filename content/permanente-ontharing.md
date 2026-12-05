@@ -3,12 +3,12 @@ title: Permanente ontharing
 description: Klaar met scheren, epileren of harsen? De IPL-SHR methode maakt permanente ontharing eenvoudig en snel. Geschikt voor elk lichaamsdeel en vrijwel pijnloos.
 schemaType: WebPage
 seo:
-  title: "Permanente ontharing Purmerend met IPL-SHR"
+  title: Permanente ontharing Purmerend met IPL-SHR
   image: /images/laser-ontharing.jpg
   keywords:
     - permanente ontharing Purmerend
     - laser ontharen Purmerend
-    - IPL ontharen
+    - ontharen zonder scheren
     - definitief ontharen
 ---
 
@@ -23,72 +23,64 @@ buttons:
     to: /contact
   - label: Tarieven
     to: /tarieven
-alt: Laser ontharen Purmerend, definitief ontharen
-image: /images/behandelingen/laser-ontharing-behandeling.webp
-priority: true
+lead: true
 ---
-## MedCos IPL-SHR: voor effectieve huidbehandelingen en definitieve ontharing
-
-De MedCos IPL-SHR biedt innovatieve en veelzijdige oplossingen voor huid- en ontharingsproblemen. Of je nu last hebt van ongewenste haargroei, acné, pigmentatie, couperose of huidveroudering, deze behandelmethode is veilig, vrijwel pijnloos en levert indrukwekkende resultaten.
-
-## Definitief ontharen met MedCos IPL-SHR
-
-Ben je klaar met scheren, epileren of harsen? De IPL-SHR methode maakt definitief ontharen eenvoudig en snel. Geschikt voor elk lichaamsdeel en vrijwel pijnloos, vernietigt deze techniek de haarzakjes door middel van lichtpulsen, zodat haren niet meer terug groeien.
-
-## Voordelen van laser ontharing
-
-- Nooit meer scheren of stoppels.
-- Haarreductie tot wel 90% na gemiddeld 8 behandelingen.
-- Sneller dan traditionele systemen (bijv. benen in 20 minuten).
-
-## Hoe werkt permanente ontharing?
-
-De laser van de IPL wordt omgezet in warmte, die de haarzakjes vernietigt. Omdat haargroei in fasen plaatsvindt, zijn meerdere sessies nodig voor een optimaal resultaat. Eén onderhoudsbehandeling per jaar houdt het effect langdurig.
-
-## Behandeling
-
-Op elk deel van uw lichaam kan nu, met als resultaat een haarreductie van 80 tot 90%, ongewenste haargroei snel behandeld worden. Door de haargroeicycli zijn gemiddeld 8 behandelingen nodig voor een bevredigend eindresultaat, waarbij tussen de behandelingen een periode ligt tussen de 6 en 12 weken. Om het resultaat van de kuur optimaal te houden adviseren wij ieder jaar één onderhoudsbehandeling.
-
-## Gemiddelde behandeltijd (per behandeling)
-
-- bikinilijn ontharen: 5 - 10 minuten
-- oksels ontharen: 5 - 10 minuten
-- volledige rug ontharen: 20 - 30 minuten
+Ben je klaar met scheren, epileren of harsen? De MedCos IPL-SHR methode maakt definitief ontharen eenvoudig en snel. Geschikt voor elk lichaamsdeel en vrijwel pijnloos: de lichtpulsen vernietigen de haarzakjes, zodat haren niet meer terug groeien.
 ::
 
-::page-title
-Veelgestelde vragen over permanente laser ontharing
+::trust-bar
 ::
 
-::rich-text
----
-buttons:
-  - label: Afspraak maken
-    to: /contact
-alt: Definitieve laser ontharing met Medcos IPL in Purmerend
-image: /images/behandelingen/laser-ontharing-oksel.webp
----
-**Ik krijg regelmatig vragen over laser ontharing. Hoe dit in zijn werk gaat en of het bijvoorbeeld pijnlijk is. De meest gestelde vragen heb ik verzameld en uitgebreid beantwoord.**
+::faq{title="Veelgestelde vragen over permanente laser ontharing" image="/images/behandelingen/laser-ontharing-behandeling.webp" alt="Laser ontharen Purmerend, definitief ontharen"}
+  :::faq-item{question="Hoe werkt permanente ontharing met IPL?" open}
+  Haar bevat pigment (melanine) dat licht absorbeert en omzet in warmte. Het pigment geleidt die warmte naar de haarwortel, die daardoor wordt vernietigd. Daar kan geen nieuwe haar meer uit groeien. Omdat haar in fasen groeit, zijn meerdere sessies nodig voor een optimaal resultaat.
+  :::
 
-### Hoe werkt permanente ontharing met IPL?
+  :::faq-item{question="Wat zijn de voordelen van laser ontharing?"}
+  - Nooit meer scheren of stoppels.
+  - Haarreductie tot wel 90% na gemiddeld 8 behandelingen.
+  - Geschikt voor elk deel van het lichaam.
+  - Sneller dan traditionele systemen.
+  - Vrijwel pijnloos.
+  :::
 
-Haar bevat pigment (melanine) dat de eigenschap heeft om licht te absorberen en deze om te zetten in warmte. Het pigment geleidt deze warmte naar de haarwortel waar deze vernietigd wordt en er geen nieuwe haar meer uit kan/zal groeien.
+  :::faq-item{question="Wat is MedCos IPL-SHR?"}
+  De MedCos IPL-SHR is het apparaat waarmee Il Viso ontharingsbehandelingen uitvoert. Het biedt veelzijdige oplossingen voor huid- en ontharingsproblemen: naast ongewenste haargroei ook acné, pigmentatie, couperose en huidveroudering. De behandelmethode is veilig, vrijwel pijnloos en levert indrukwekkende resultaten.
+  :::
 
-### Hoe lang duurt de behandeling?
+  :::faq-item{question="Hoeveel behandelingen zijn nodig?"}
+  Omdat haar in fasen groeit, zijn gemiddeld 8 behandelingen nodig, met 6 tot 12 weken ertussen. Het resultaat is een haarreductie van 80 tot 90%. Om dat resultaat te behouden, adviseren we één onderhoudsbehandeling per jaar.
+  :::
 
-De duur van de behandeling verschilt per gebied. Dankzij het grote behandeloppervlak is de behandeltijd per zone relatief kort. Hieronder vind je een indicatie van de gemiddelde behandeltijd per locatie, exclusief de ontvangst en intake van de cliënt:
+  :::faq-item{question="Hoe lang duurt de behandeling?"}
+  Dat verschilt per gebied. Dankzij het grote behandeloppervlak is de behandeltijd per zone relatief kort. Een indicatie per behandeling, exclusief ontvangst en intake:
 
-- Bovenlip: 1 minuut per behandeling
-- Oksels: 5 minuten per behandeling
-- Bikinilijn: 5 minuten per behandeling
-- Benen: 30 minuten per behandeling
-- Volledige rug: 25 minuten per behandeling
+  - Bovenlip: 1 minuut
+  - Oksels: 5 minuten
+  - Bikinilijn: 5 minuten
+  - Volledige rug: 25 minuten
+  - Benen: 30 minuten
+  :::
 
-### Kan iedereen behandeld worden met Medcos IPL?
+  :::faq-item{question="Kan iedereen behandeld worden met MedCos IPL?"}
+  Ongewenste haargroei kan overal op het lichaam worden behandeld. Ideaal is een lichte huid met donkere haren. Blonde, rode en grijze haren bevatten nauwelijks pigment en zijn daarom vaak niet te behandelen. Mensen met een donker getinte huid (huidtype VI) of een zongebruinde huid kunnen niet worden behandeld, omdat de huid dan te veel pigment bevat.
+  :::
 
-Ongewenste haargroei kan overal op het lichaam worden behandeld. Ideaal is het als de huid licht van kleur is en de haren donker. Blonde, rode en grijze haren bevatten nauwelijks pigment en zijn derhalve vaak niet te behandelen. Mensen met een donker getinte huid (huidtype VI) of met een zongebruinde huid kunnen niet behandeld worden wegens het te hoge pigment in de huid.
+  :::faq-item{question="Is laser ontharen pijnlijk?"}
+  Als de lichtflits op de huid wordt afgegeven, kun je een prikkeling of tikje voelen, vergelijkbaar met een elastiekje dat tegen de huid slaat. Dat is voor iedereen goed te doen.
+  :::
 
-### Is laser ontharen pijnlijk?
+  :::faq-item{question="Wat kost permanente ontharing?"}
+  De prijs hangt af van het lichaamsdeel dat je laat behandelen. Bekijk de actuele prijzen per zone op de [tarievenpagina](/tarieven).
+  :::
+::
 
-Als de lichtflits op de huid afgegeven wordt kan men een prikkeling/tikje voelen, vergelijkbaar met een elastiekje dat tegen de huid slaat, alleen is dat voor iedereen goed te doen.
+::step-tiles{title="Zo verloopt je eerste bezoek"}
+::
+
+::review-tiles{link="https://maps.app.goo.gl/JDwv4ZHNze9hx5Gx5" title="Wat klanten zeggen"}
+::
+
+::see-also{title="Zo werkt de MedCos IPL methode" to="/alle-behandelingen/medcos-ipl-ontharen"}
+Meerdere haren tegelijk, korte behandelingen en wat je tijdens de lichtflits voelt: meer over het apparaat waarmee we ontharen.
 ::

@@ -1,11 +1,17 @@
 <script setup lang="ts">
-defineProps<{
+import type { BusinessCollectionItem } from '@nuxt/content'
+
+const props = defineProps<{
   title?: string
-  items: {
+  // Without items: the shared "first visit" steps from content/business.yml (visitSteps)
+  items?: {
     title: string
     text?: string
   }[]
 }>()
+
+const { data: business } = useNuxtData<BusinessCollectionItem>('business')
+const steps = computed(() => props.items ?? business.value?.visitSteps ?? [])
 </script>
 
 <template>
@@ -19,7 +25,7 @@ defineProps<{
     <!-- ponytail: no flex-wrap on purpose. Column (arrows down) below lg, one row (arrows right) from lg: all tiles wrap or none do. -->
     <ol class="flex flex-col lg:flex-row items-stretch gap-3">
       <template
-        v-for="(item, i) in items"
+        v-for="(item, i) in steps"
         :key="item.title"
       >
         <li

@@ -101,13 +101,16 @@ Colors from the old ilviso.nl site, defined in `main.css` (`@theme static`), map
 
 - Markdown in `content/` is styled automatically by Nuxt UI prose components.
 - Use Nuxt UI components in Markdown via MDC: `::u-alert{color="success" title="…"}`.
-- Every page needs frontmatter `title` and `description` (Dutch).
+- Every page needs frontmatter `title` and `description` (Dutch). `title` is also the breadcrumb label: keep it short (e.g. "IPL ontharen"); the `h1` can be longer. Brand spelling: "MedCos IPL-SHR".
+- Treatment page layout: `page-title` → intro `rich-text{lead}` with buttons → `trust-bar` → (`video-embed`) → `faq` with photo → (`before-after`) → `step-tiles` "Zo verloopt je eerste bezoek" → `review-tiles` → (`see-also`) → `cta-banner`.
+- Treatment pages: use question subheadings (`## Hoe lang duurt …?`) or a `::faq` section, with the answer directly below (aim for 40–60 words); Google can show them in "Mensen vragen ook". Only facts from the salon (site, price list, its own posts), no invented claims. No prices in FAQ answers: a "Wat kost …?" question only links to `/tarieven` (prices live in one place).
 - Per page `seo` block in frontmatter (typed in `content.config.ts`, a form in Nuxt Studio), used by `[...slug].vue`:
   - `seo.title`: `<title>` / `og:title`, max ~50 chars (`| Il Viso` is appended). Falls back to `title`.
   - `seo.description`: optional override; otherwise `description` is used. Keep descriptions 120–155 chars.
   - `seo.image`: share image (`og:image`), cropped to 1200×630 JPEG via `@nuxt/image` and prerendered. Use a source ≥ 1200 px wide; falls back to `image` in `business.yml`.
   - `seo.keywords`: list → `<meta name="keywords">`. Google ignores this tag; it documents each page's target search terms.
   - Site-wide `og:site_name`, `og:locale` (`nl_NL`) and `og:type` are set in `app.vue`.
+  - `public/images/contact-kaart.jpg` (contact share image) is a composed image: PDOK/Kadaster map (CC BY 4.0, attribution in the image) + marker + address + logo. Not Google Maps: its terms don't allow saved map images. Redo it if the address or logo changes.
 - Site components in `app/components/content/` (each sets its own `UContainer`; see `content/index.md` for examples):
 
   | MDC | Props | Slot |
@@ -117,11 +120,15 @@ Colors from the old ilviso.nl site, defined in `main.css` (`@theme static`), map
   | `::rich-text` | `image`, `alt`, `imagePosition: left\|right` (default right), `buttons: [{label, to}]` (first solid, rest outline), `lead` (boolean: text a size larger), `priority` (boolean: image loads right away with high priority; set it on the first rich-text when it's the top block under the page title, never more than one per page) | Markdown; centered when there's no image. `##` = script-font subheading. Nested MDC needs `:::` |
   | `::image-grid` | `items: [{image, title, subtitle, to, align: left\|right}]` | — |
   | `::icon-tiles` | `title` (`h2`), `items: [{icon, title, to}]` (`icon` = `i-lucide-…`) | — |
-  | `::step-tiles` | `title` (`h2`), `items: [{title, text}]` (numbered automatically) | — (column + arrows down below `lg`, one row + arrows right from `lg`; never partly wrapped) |
-  | `::review-tiles` | `title` (`h2`), `link` (Google Maps) | — (top 3 from `content/reviews.yml`, new reviews go on top; hidden when empty) |
+  | `::step-tiles` | `title` (`h2`), `items: [{title, text}]` (numbered automatically; without `items` the shared steps from `visitSteps` in `business.yml`, used on home and every treatment page) | — (column + arrows down below `lg`, one row + arrows right from `lg`; never partly wrapped) |
+  | `::review-tiles` | `title` (`h2`), `link` (Google Maps) | — (3 from `content/reviews.yml`: first reviews whose `treatments` list this page's path, then the rest in file order; hidden when empty) |
   | `::cta-banner` | `title` (`h2`), `button: {label, to}` | subtitle (full-bleed blue band, put it last on a page; white main button + "Bel …" button with the number from `business.yml`) |
   | `::price-list` | `title` (`h2`), `groups: [{title, items: [{name, price}]}]` (`price` = number in euro) | — (groups in 2 columns from `md`) |
   | `::video-embed` | `title` (a11y label), `src` (file in `public/videos/`) or `youtube` (video id); for Google video results: `uploadDate` (YYYY-MM-DD, first published), `description`, `poster` (still image, needed with `src`), `lang` (if not Dutch) | — (YouTube is a click-to-load no-cookie facade from `@nuxt/scripts`; a schema.org `VideoObject` is added only when `uploadDate` is set) |
+  | `::faq` | `title` (`h2`, script font), `image`, `alt`, `imagePosition: left\|right` (default right; photo beside the questions from `lg`, sticky; below them on mobile) | `:::faq-item{question="…?"}` blocks (add `open` to the first); the answer is Markdown inside the item. Below the questions a "Staat je vraag er niet tussen?" card: call, WhatsApp (when `whatsapp` is set in `business.yml`; message names the page `title`) and Afspraak maken. One card with all questions; native `<details>` with the question as `h3`, so every answer is in the HTML and Google can use it for "Mensen vragen ook". Not UAccordion: it renders the question in a `div` |
+  | `::trust-bar` | — | — (row of trust points from `trust` in `content/business.yml`; under the intro of treatment pages) |
+  | `::before-after` | `title` (`h2`), `items: [{image, alt, caption}]` (one image per result, usually a combined before/after photo; images in `public/images/resultaten/`) | — (only real client photos with permission, unedited) |
+  | `::see-also` | `to`, `title`, `label` (default "Lees ook"), `icon` (default arrow) | short text on why to read the other page (link card to a closely related page; use it between pages that target similar search terms, e.g. permanente ontharing ↔ IPL ontharen) |
   | `::contact-section` | — | — (contact details + opening hours from `content/business.yml`, click-to-load Google Maps, contact form) |
 
   Image grid is a CSS-columns masonry: tiles keep the image's own aspect ratio, so crop the image to the tile shape you want.

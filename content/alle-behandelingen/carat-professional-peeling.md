@@ -19,28 +19,50 @@ Carat Professional Peeling
 
 ::rich-text
 ---
-alt: Carat Professional Peeling behandeling
 buttons:
   - label: Afspraak maken
     to: /contact
   - label: Tarieven
     to: /tarieven
-image: /images/behandelingen/carat-professional-peeling.jpg
-priority: true
+lead: true
 ---
-Deze peeling behandeling is een doorbraak op het gebied van anti-aging en leidt tot significante verbetering in huidverjonging. Carat Professional Peeling vernieuwt uw huid volledig in 10 dagen!
+Deze peelingbehandeling is een doorbraak op het gebied van anti-aging en leidt tot een duidelijke verbetering in huidverjonging. Carat Professional Peeling vernieuwt je huid volledig in 10 dagen!
+::
 
-Deze combi-peel zorgt ervoor dat de huid zich in een periode van een week tot 10 dagen volledig vernieuwt. Door deze snelle vernieuwing kunnen fijne rimpeltjes, pigmentvlekjes, een grove structuur en zonschade ook snel verbeteren.
+::trust-bar
+::
 
-De Carat Professional Peeling behandeling kan de huid weer strakker, gladder en jonger maken onafhankelijk van leeftijd, huidskleur of huidtype.
+::faq{title="Veelgestelde vragen over de Carat Professional Peeling" image="/images/behandelingen/carat-professional-peeling.jpg" alt="Carat Professional Peeling behandeling"}
+  :::faq-item{question="Hoe werkt de Carat Professional Peeling?" open}
+  Deze combi-peel zorgt ervoor dat de huid zich in een periode van een week tot 10 dagen volledig vernieuwt. Dode cellagen worden verwijderd en maken plaats voor gezonde nieuwe cellen, die de huid haar helderheid en stevigheid teruggeven. Door die snelle vernieuwing kunnen fijne rimpeltjes, pigmentvlekjes, een grove structuur en zonschade snel verbeteren.
+  :::
 
-## Unieke peelingstoffen verzekeren een 100% veilige behandeling
+  :::faq-item{question="Voor welke huidproblemen is de peeling geschikt?"}
+  - Rimpels
+  - Grove huidstructuur, ook acnelittekens
+  - Pigmentvlekken
+  - Zonbeschadigde huid
+  - Afname van elasticiteit
+  - Vale (rokers)huid
+  :::
 
-Het gebruik van diverse unieke peelingstoffen tijdens de behandeling stelt de getrainde specialist(e) in staat het peelingproces volledig te controleren en de peeling 100% veilig uit te voeren. Dode cellagen worden verwijderd en maken plaats voor gezonde nieuwe cellen die de huid weer zijn helderheid en stevigheid teruggeven.
+  :::faq-item{question="Voor wie is de Carat Professional Peeling geschikt?"}
+  De Carat Professional Peeling kan de huid weer strakker, gladder en jonger maken, onafhankelijk van leeftijd, huidskleur of huidtype. Bij Il Viso stemmen we de peeling af op jouw huidtype en huidbehoefte.
+  :::
 
-## Geschikt voor diverse indicaties
+  :::faq-item{question="Is een peeling veilig?"}
+  Ja. Tijdens de behandeling worden diverse unieke peelingstoffen gebruikt. Daardoor kan de getrainde specialist het peelingproces volledig controleren en de peeling veilig uitvoeren.
+  :::
 
-Rimpels, grove structuur (ook acne littekens), pigmentvlekken, zonbeschadigde huid, elasticiteitafname, vale (rokers) huid.
+  :::faq-item{question="Wat kost een peeling?"}
+  Bekijk de actuele prijzen van onze peelings op de [tarievenpagina](/tarieven).
+  :::
+::
+
+::step-tiles{title="Zo verloopt je eerste bezoek"}
+::
+
+::review-tiles{link="https://maps.app.goo.gl/JDwv4ZHNze9hx5Gx5" title="Wat klanten zeggen"}
 ::
 
 ::cta-banner

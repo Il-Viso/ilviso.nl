@@ -67,8 +67,21 @@ export default defineContentConfig({
           label: 'Coördinaten',
           description: 'Voor Google Maps. In Google Maps: rechtsklik op de salon en klik op de getallen om ze te kopiëren (eerste = latitude, tweede = longitude).',
         }),
+        founder: property(z.string().optional()).editor({ label: 'Eigenaar', description: 'Voor zoekmachines: naam van de oprichter/eigenaar.' }),
         telephone: z.string(),
+        // WhatsApp number (international, e.g. +31 6 2454 8960). Empty = no WhatsApp buttons on the site.
+        whatsapp: property(z.string().optional()).editor({ label: 'WhatsApp-nummer', description: 'Leeg laten als je geen WhatsApp-berichten wilt ontvangen.' }),
         email: z.string().email(),
+        // ::trust-bar on treatment pages
+        trust: property(z.array(z.object({
+          icon: property(z.string()).editor({ input: 'icon' }),
+          label: z.string(),
+        })).optional()).editor({ label: 'Vertrouwenspunten', description: 'Korte punten onder de intro van behandelpagina\'s, bijv. "Aangesloten bij ANBOS".' }),
+        // ::step-tiles without items (homepage "Zo werkt het", treatment pages "Zo verloopt je eerste bezoek")
+        visitSteps: property(z.array(z.object({
+          title: z.string(),
+          text: z.string().optional(),
+        })).optional()).editor({ label: 'Stappen eerste bezoek', description: 'Hoe een eerste afspraak verloopt. Staat op de homepage en op elke behandelpagina.' }),
         address: z.object({
           streetAddress: z.string(),
           postalCode: z.string(),
@@ -92,6 +105,11 @@ export default defineContentConfig({
           name: z.string(),
           rating: z.number().int().min(1).max(5),
           text: property(z.string()).editor({ input: 'textarea' }),
+          // Pages this review is about: shown first there, e.g. /alle-behandelingen/medcos-ipl-ontharen
+          treatments: property(z.array(z.string()).optional()).editor({
+            label: 'Behandelpagina\'s',
+            description: 'Pagina\'s waar deze review bovenaan komt, bijv. /alle-behandelingen/hifu-facelifting. Leeg = algemene review.',
+          }),
         }))).editor({
           label: 'Reviews',
           description: 'Kopieer de review van Google Maps letterlijk (niet vertalen). De bovenste 3 komen op de site: zet nieuwe reviews bovenaan.',

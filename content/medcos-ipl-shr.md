@@ -1,43 +1,50 @@
 ---
-title: Medcos IPL SHR
-description: "Behandelingen met MedCos IPL SHR in Purmerend: definitief ontharen, huidverbetering, acné, couperose en pigmentatie. Bekijk de video over de behandeling."
+title: MedCos IPL-SHR
+description: 'Behandelingen met MedCos IPL-SHR in Purmerend: definitief ontharen, huidverbetering, acné, couperose en pigmentatie. Bekijk de video over de behandeling.'
 schemaType: WebPage
 seo:
-  title: "MedCos IPL SHR behandelingen in Purmerend"
+  title: MedCos IPL-SHR behandelingen in Purmerend
   image: /images/behandelingen/medcos-ipl-ontharen.jpg
   keywords:
-    - MedCos IPL SHR
+    - MedCos IPL-SHR
     - IPL behandeling Purmerend
     - laser ontharen Purmerend
     - IPL huidverbetering
 ---
 
 ::page-title{tag="h1"}
-Medcos IPL SHR
+MedCos IPL-SHR
 ::
 
-::video-embed{src="/videos/medcos-ipl-shr.mp4" poster="/videos/medcos-ipl-shr.jpg" title="Video over behandelingen met MedCos IPL SHR" description="Zo werkt een behandeling met MedCos IPL SHR: ontharen van oksels en benen met het IPL-apparaat." uploadDate="2026-12-03"}
+::video-embed
+---
+description: 'Zo werkt een behandeling met MedCos IPL-SHR: ontharen van oksels en benen met het IPL-apparaat.'
+poster: /videos/medcos-ipl-shr.jpg
+src: /videos/medcos-ipl-shr.mp4
+title: Video over behandelingen met MedCos IPL-SHR
+upload-date: '2026-12-03'
+---
 ::
 
 ::icon-tiles
 ---
 items:
   - icon: i-lucide-zap
-    title: Medcos IPL SHR ontharen
+    title: MedCos IPL-SHR ontharen
     to: /alle-behandelingen/medcos-ipl-ontharen
   - icon: i-lucide-sparkles
-    title: Medcos IPL SHR huidverbetering
+    title: MedCos IPL-SHR huidverbetering
     to: /alle-behandelingen/medcos-ipl-huidverjonging
   - icon: i-lucide-scan-face
-    title: Medcos IPL SHR acné behandeling
+    title: MedCos IPL-SHR acné behandeling
     to: /alle-behandelingen/medcos-ipl-acn-huidverbetering
   - icon: i-lucide-droplet
-    title: Medcos IPL SHR couperose
+    title: MedCos IPL-SHR couperose
     to: /alle-behandelingen/medcos-ipl-overige-behandelingen
   - icon: i-lucide-sun
-    title: Medcos IPL SHR pigmentatie
+    title: MedCos IPL-SHR pigmentatie
     to: /alle-behandelingen/medcos-ipl-overige-behandelingen
-title: Behandelingen met MEDCOS IPL SHR
+title: Behandelingen met MedCos IPL-SHR
 ---
 ::
 
