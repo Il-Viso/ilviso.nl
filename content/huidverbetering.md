@@ -47,9 +47,28 @@ Tijdens het persoonlijke consultgesprek ontvangt u een advies over de huidbehand
 **Behandelingen huidverbetering:**
 
 - [Microdermabrasie](/alle-behandelingen/microdermabrasie)
-- [MEDCOS IPL](/alle-behandelingen/medcos-ipl-acn-huidverbetering)
+- [MedCos IPL-SHR](/alle-behandelingen/medcos-ipl-acn-huidverbetering)
 - [Cold Plasma](/alle-behandelingen/cold-plasma)
 - [Verwijderen steelwratjes / fibromen / ouderdomsvlekken](/alle-behandelingen/fibromen-steelwratjes-verwijderen)
 - [L3 Soft Laser](/alle-behandelingen/l3-soft-laser-therapie)
 :::
+::
+
+::trust-bar
+::
+
+::step-tiles{title="Zo verloopt je eerste bezoek"}
+::
+
+::review-tiles{link="https://maps.app.goo.gl/JDwv4ZHNze9hx5Gx5" title="Wat klanten zeggen"}
+::
+
+::cta-banner
+---
+button:
+  label: Maak een afspraak
+  to: /contact
+title: Maak een afspraak
+---
+Samen werken we aan een mooiere en gezondere huid
 ::

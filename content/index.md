@@ -66,7 +66,7 @@ items:
     subtitle: Huidverbetering met
     image: /images/microdermabrasie.jpg
     to: /alle-behandelingen/microdermabrasie
-  - title: Laser ontharing MEDCOS IPL SHR
+  - title: Laser ontharing MedCos IPL-SHR
     subtitle: Pijnloos en permanent glad
     image: /images/laser-ontharing.jpg
     to: /permanente-ontharing

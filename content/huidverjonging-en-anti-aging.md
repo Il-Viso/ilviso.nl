@@ -41,8 +41,27 @@ Huidveroudering is een natuurlijk proces dat al rond uw 25e jaar begint. Door le
 
   - [HIFU facelifting (nieuw!)](/alle-behandelingen/hifu-facelifting)
   - [Microdermabrasie](/alle-behandelingen/microdermabrasie)
-  - [MEDCOS IPL](/alle-behandelingen/medcos-ipl-huidverjonging)
+  - [MedCos IPL-SHR](/alle-behandelingen/medcos-ipl-huidverjonging)
   - [Cold Plasma](/alle-behandelingen/cold-plasma)
   - [Peeling](/alle-behandelingen/carat-professional-peeling)
   :::
+::
+
+::trust-bar
+::
+
+::step-tiles{title="Zo verloopt je eerste bezoek"}
+::
+
+::review-tiles{link="https://maps.app.goo.gl/JDwv4ZHNze9hx5Gx5" title="Wat klanten zeggen"}
+::
+
+::cta-banner
+---
+button:
+  label: Maak een afspraak
+  to: /contact
+title: Maak een afspraak
+---
+Samen werken we aan een mooiere en gezondere huid
 ::
