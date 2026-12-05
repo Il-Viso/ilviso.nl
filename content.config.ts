@@ -22,6 +22,29 @@ export default defineContentConfig({
       source: 'business.yml',
       schema: z.object({
         name: z.string(),
+        // schema.org / Google business details (app/app.vue). Google lists these as recommended for a local business.
+        description: property(z.string()).editor({
+          label: 'Omschrijving',
+          description: 'Voor zoekmachines: 1 à 2 zinnen over de salon.',
+          input: 'textarea',
+        }),
+        priceRange: property(z.string().max(100)).editor({
+          label: 'Prijsklasse',
+          description: 'Voor zoekmachines, bijv. €29 – €430 (laagste en hoogste tarief) of €€.',
+        }),
+        logo: property(z.string()).editor({ label: 'Logo', input: 'media' }),
+        image: property(z.string()).editor({
+          label: 'Foto van de salon',
+          description: 'Voor zoekmachines. Liefst liggend en minstens 1200 px breed.',
+          input: 'media',
+        }),
+        geo: property(z.object({
+          latitude: z.number().min(-90).max(90),
+          longitude: z.number().min(-180).max(180),
+        }).optional()).editor({
+          label: 'Coördinaten',
+          description: 'Voor Google Maps. In Google Maps: rechtsklik op de salon en klik op de getallen om ze te kopiëren (eerste = latitude, tweede = longitude).',
+        }),
         telephone: z.string(),
         email: z.string().email(),
         address: z.object({

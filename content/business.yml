@@ -1,4 +1,9 @@
 name: Schoonheidssalon Il Viso
+description: Schoonheidssalon in Purmerend, gespecialiseerd in anti-aging, huidverbetering, klassieke behandelingen, permanente ontharing en permanente make-up.
+priceRange: €29 – €430
+logo: /logo.png
+image: /images/schoonheidsspecialist-purmerend.webp
+# TODO geo (Google recommends it): add `geo:` with `latitude:` and `longitude:` from Google Maps, or fill it in Nuxt Studio
 telephone: +31 6 2454 8960
 email: info@ilviso.nl
 address:

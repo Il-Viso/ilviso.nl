@@ -20,7 +20,7 @@ export default defineNuxtConfig({
   // client bundle. Default scan skips .ts, so add it for app/utils/navigation.ts (header dropdown icons).
   icon: { clientBundle: { scan: { globInclude: ['**/*.{vue,ts,md,yml}'] } } },
   // TEMPORARY until launch: indexable false = robots.txt "Disallow: /" + noindex meta. Remove for production (see README "Going live").
-  site: { url: 'https://ilviso.nl', name: 'Il Viso', defaultLocale: 'nl', indexable: false },
+  site: { url: 'https://ilviso.nl', name: 'Il Viso', defaultLocale: 'nl', currentLocale: 'nl', indexable: false },
   // Studio in production needs a server for its login; GitHub Pages is static, so it can't work there and only
   // added ~300 KiB (gzip) of prefetched editor JS to every page. Local `nuxt dev` Studio is unaffected.
   // Re-enable when hosting on a server with Studio auth set up.

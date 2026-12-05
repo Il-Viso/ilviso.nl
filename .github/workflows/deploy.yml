@@ -38,6 +38,8 @@ jobs:
       - run: npx nuxt build --preset github_pages
         env:
           NUXT_APP_BASE_URL: ${{ steps.pages.outputs.base_path }}/
+          # Canonical, sitemap and schema.org URLs on the host it's deployed to (https://ilviso.nl with the custom domain)
+          NUXT_SITE_URL: ${{ steps.pages.outputs.origin }}
 
       - uses: actions/upload-pages-artifact@v5
         with:

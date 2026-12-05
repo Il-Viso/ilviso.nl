@@ -12,17 +12,17 @@ const props = defineProps<{
 // One schema.org Service per tile, provided by the BeautySalon identity (app.vue).
 // Plain nodes, not defineService(): that gives every service the same @id and copies this page's description into each.
 // nuxt-schema-org dedupes by the #fragment only, so the fragment must be unique per service.
-const site = useSiteConfig()
 // Intrinsic [width, height] per image (modules/image-sizes.ts): sets the tile's aspect ratio before the lazy image loads
 const sizes = useAppConfig().imageSizes as Record<string, [number, number]> | undefined
-const abs = (path: string) => new URL(path, site.url).href
+const abs = useAbsoluteUrl()
+const home = abs('/').replace(/\/?$/, '/')
 useSchemaOrg(props.items.map(item => ({
   '@type': 'Service',
   '@id': `${abs(item.to)}#service-${item.to.split('/').pop()}`,
   'name': [item.subtitle, item.title].filter(Boolean).join(' '),
   'url': abs(item.to),
   'image': abs(item.image),
-  'provider': { '@id': abs('/#identity') },
+  'provider': { '@id': `${home}#identity` },
 })))
 </script>
 

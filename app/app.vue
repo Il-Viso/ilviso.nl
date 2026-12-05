@@ -5,18 +5,30 @@ import { nl } from '@nuxt/ui/locale'
 // WebSite and WebPage nodes are added automatically by nuxt-schema-org.
 const { data: business } = await useAsyncData('business', () => queryCollection('business').first())
 if (business.value) {
-  const { name, telephone, email, address, sameAs, openingHours } = business.value
+  const { name, description, priceRange, logo, image, geo, telephone, email, address, sameAs, openingHours } = business.value
+  const abs = useAbsoluteUrl()
+  const home = abs('/').replace(/\/?$/, '/')
   useSchemaOrg([
-    defineLocalBusiness({
-      '@type': 'BeautySalon' as 'HealthAndBeautyBusiness', // valid schema.org subtype, missing from the typings
+    // ponytail: a plain node, not defineLocalBusiness(): that resolver moves `logo` off a LocalBusiness into a second,
+    // incomplete Organization node (#organization). Same @id, so WebSite/WebPage still link to it.
+    {
+      '@type': 'BeautySalon',
+      '@id': `${home}#identity`,
+      'url': home,
       name,
+      description,
+      priceRange,
+      'logo': abs(logo),
+      'image': abs(image),
       telephone,
       email,
-      address,
+      'address': { '@type': 'PostalAddress', ...address },
+      'geo': geo ? { '@type': 'GeoCoordinates', ...geo } : undefined,
+      'contactPoint': { '@type': 'ContactPoint', 'contactType': 'customer service', telephone, email, 'availableLanguage': 'nl' },
       sameAs,
-      logo: '/logo.png',
-      openingHoursSpecification: openingHours,
-    }),
+      'openingHoursSpecification': openingHours.map(h => ({ '@type': 'OpeningHoursSpecification', ...h })),
+    },
+    defineWebSite({ description }),
   ])
 }
 </script>

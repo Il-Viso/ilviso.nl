@@ -28,9 +28,12 @@ const crumbs = computed(() => {
   const parent = route.path.startsWith('/alle-behandelingen/') ? [{ label: 'Alle behandelingen', to: '/alle-behandelingen' }] : []
   return [{ label: 'Home', icon: 'i-lucide-house', to: '/' }, ...parent, { label: page.value!.title }]
 })
-useSchemaOrg([defineBreadcrumb({
-  itemListElement: crumbs.value.map(c => ({ name: c.label, item: c.to })),
-})])
+// Not on the homepage: an empty BreadcrumbList is invalid
+if (crumbs.value.length) {
+  useSchemaOrg([defineBreadcrumb({
+    itemListElement: crumbs.value.map(c => ({ name: c.label, item: c.to })),
+  })])
+}
 </script>
 
 <template>
