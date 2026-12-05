@@ -37,7 +37,17 @@ useSeoMeta({
 })
 
 // Merges into the WebPage node nuxt-schema-org adds (its name/description come from the SEO meta above)
-useSchemaOrg([defineWebPage({ '@type': page.value.schemaType })])
+// primaryImageOfPage: Google may show it as the thumbnail next to the result.
+// Contact and about pages are about the salon itself: link them to the BeautySalon identity (app.vue), so Google
+// connects them with its address, opening hours and map.
+const identity = { '@id': `${abs('/').replace(/\/?$/, '/')}#identity` }
+const aboutSalon = ['ContactPage', 'AboutPage'].includes(page.value.schemaType)
+useSchemaOrg([defineWebPage({
+  '@type': page.value.schemaType,
+  'primaryImageOfPage': shareSource ? abs(shareSource) : undefined,
+  'about': aboutSalon ? identity : undefined,
+  'mainEntity': aboutSalon ? identity : undefined,
+})])
 
 // Home > (Alle behandelingen >) page. The last crumb is the current page, so it has no link.
 // ponytail: derived from the URL; a deeper hierarchy would need a parent field in the frontmatter.

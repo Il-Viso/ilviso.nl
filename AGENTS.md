@@ -121,7 +121,7 @@ Colors from the old ilviso.nl site, defined in `main.css` (`@theme static`), map
   | `::review-tiles` | `title` (`h2`), `link` (Google Maps) | — (top 3 from `content/reviews.yml`, new reviews go on top; hidden when empty) |
   | `::cta-banner` | `title` (`h2`), `button: {label, to}` | subtitle (full-bleed blue band, put it last on a page; white main button + "Bel …" button with the number from `business.yml`) |
   | `::price-list` | `title` (`h2`), `groups: [{title, items: [{name, price}]}]` (`price` = number in euro) | — (groups in 2 columns from `md`) |
-  | `::video-embed` | `title` (a11y label), `src` (file in `public/videos/`) or `youtube` (video id) | — (YouTube is a click-to-load no-cookie facade from `@nuxt/scripts`) |
+  | `::video-embed` | `title` (a11y label), `src` (file in `public/videos/`) or `youtube` (video id); for Google video results: `uploadDate` (YYYY-MM-DD, first published), `description`, `poster` (still image, needed with `src`), `lang` (if not Dutch) | — (YouTube is a click-to-load no-cookie facade from `@nuxt/scripts`; a schema.org `VideoObject` is added only when `uploadDate` is set) |
   | `::contact-section` | — | — (contact details + opening hours from `content/business.yml`, click-to-load Google Maps, contact form) |
 
   Image grid is a CSS-columns masonry: tiles keep the image's own aspect ratio, so crop the image to the tile shape you want.
@@ -133,6 +133,8 @@ Colors from the old ilviso.nl site, defined in `main.css` (`@theme static`), map
   - The page collection is `**/*.md`, so YAML/JSON files in `content/` are not pages.
   - The identity is a plain node, not `defineLocalBusiness()`: that resolver moves `logo` into a second, incomplete `#organization` node. Hand-written nodes build absolute `@id`s/URLs with `useAbsoluteUrl()` (`app/utils/absolute-url.ts`, site url + app base) so they match the generated ones.
   - `BreadcrumbList` is only added below the homepage (an empty one is invalid).
+  - Each `WebPage` gets `primaryImageOfPage` (= `seo.image`, else the salon photo). `ContactPage`/`AboutPage` also get `about` + `mainEntity` → `#identity`.
+  - Frontmatter values containing `: ` must be quoted, or YAML silently mangles the whole frontmatter.
   - The deploy workflow sets `NUXT_SITE_URL` to the Pages origin, so canonical/sitemap/schema URLs point at the host the build is served from.
 - Google reviews are copied by hand into `content/reviews.yml` (data collection `reviews`, editable in Studio): no API key, no scraping. Copy text verbatim, never translate, no owner replies. Never add made-up reviews.
 - `<NuxtImg sizes>`: always prefix with a breakpoint (`sm:100vw lg:50vw`). A bare `100vw` maps to a 1px screen in `@nuxt/image` 2.x and gives a 1–2px image.

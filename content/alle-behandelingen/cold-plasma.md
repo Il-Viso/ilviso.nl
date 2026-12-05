@@ -65,7 +65,7 @@ Door de coldPLASMA behandeling zijn de volgende resultaten te behalen:
 - Reinigen van de huid
 ::
 
-::video-embed{title="Video over de CNC coldPLASMA behandeling" youtube="dNQEZZHPfng"}
+::video-embed{title="Video over de CNC coldPLASMA behandeling" youtube="dNQEZZHPfng" description="Uitleg van fabrikant CNC over cosmetisch coldPLASMA: wat plasma is en hoe het de huid behandelt (Engelstalig)." uploadDate="2017-09-12" lang="en"}
 ::
 
 ::cta-banner
