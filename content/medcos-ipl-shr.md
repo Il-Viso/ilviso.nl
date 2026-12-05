@@ -2,6 +2,14 @@
 title: Medcos IPL SHR
 description: Behandelingen met MedCos IPL SHR in Purmerend: definitief ontharen, huidverbetering, acné, couperose en pigmentatie. Bekijk de video over de behandeling.
 schemaType: WebPage
+seo:
+  title: "MedCos IPL SHR behandelingen in Purmerend"
+  image: /images/behandelingen/medcos-ipl-ontharen.jpg
+  keywords:
+    - MedCos IPL SHR
+    - IPL behandeling Purmerend
+    - laser ontharen Purmerend
+    - IPL huidverbetering
 ---
 
 ::page-title{tag="h1"}

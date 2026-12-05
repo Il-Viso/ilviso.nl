@@ -2,6 +2,14 @@
 title: Fibromen / steelwratjes verwijderen
 description: Steelwratjes (fibromen) laten verwijderen in Purmerend. Il Viso verwijdert huidoneffenheden veilig met elektrocoagulatie, meestal in één behandeling.
 schemaType: WebPage
+seo:
+  title: "Steelwratjes (fibromen) verwijderen Purmerend"
+  image: /images/behandelingen/fibromen-steelwratjes.jpg
+  keywords:
+    - steelwratjes verwijderen Purmerend
+    - fibromen verwijderen
+    - huidoneffenheden verwijderen
+    - elektrocoagulatie
 ---
 
 ::page-title{subtitle="Verwijderen steelwratjes / fibromen" tag="h1"}

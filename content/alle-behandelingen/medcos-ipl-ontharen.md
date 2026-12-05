@@ -2,6 +2,14 @@
 title: Medcos IPL ontharen
 description: Ontharen met de unieke MedCos IPL methode in Purmerend. Relatief pijnloos, 80 tot 90% haarreductie en geschikt voor elk deel van het lichaam.
 schemaType: WebPage
+seo:
+  title: "IPL ontharen Purmerend met MedCos SHR"
+  image: /images/behandelingen/medcos-ipl-ontharen.jpg
+  keywords:
+    - IPL ontharen Purmerend
+    - laser ontharen Purmerend
+    - definitief ontharen
+    - SHR ontharing
 ---
 
 ::page-title{subtitle="De MedCos IPL methode" tag="h1"}

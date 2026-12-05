@@ -1,7 +1,16 @@
 ---
 title: Klassieke behandelingen
-description: Klassieke schoonheidsbehandelingen in Purmerend om je huid in topconditie te houden. Van reinigings- en basisbehandeling tot lifting behandeling bij Il Viso.
+description: "Klassieke gezichtsbehandelingen in Purmerend voor een huid in topconditie: van reinigings- en basisbehandeling tot liftingbehandeling bij Il Viso."
 schemaType: WebPage
+seo:
+  title: "Klassieke gezichtsbehandelingen Purmerend"
+  image: /images/behandelingen/klassieke-behandelingen.jpg
+  keywords:
+    - gezichtsbehandeling Purmerend
+    - klassieke gezichtsbehandeling
+    - reinigingsbehandeling
+    - liftingbehandeling
+    - schoonheidsbehandeling
 ---
 
 ::page-title{subtitle="Schoonheidsbehandelingen om de huid in topconditie te houden" tag="h1"}

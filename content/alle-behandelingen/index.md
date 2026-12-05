@@ -1,7 +1,15 @@
 ---
 title: Alle behandelingen
-description: Alle behandelingen van schoonheidsspecialist Il Viso in Purmerend: anti-aging, klassieke behandelingen, HIFU, permanente make-up, microdermabrasie, ontharing en acné.
+description: "Alle behandelingen van Il Viso in Purmerend: anti-aging, HIFU, permanente make-up, microdermabrasie, IPL ontharing, acné en klassieke behandelingen."
 schemaType: CollectionPage
+seo:
+  title: "Alle behandelingen schoonheidssalon Purmerend"
+  image: /images/huidverjonging.jpg
+  keywords:
+    - schoonheidsbehandelingen Purmerend
+    - behandelingen schoonheidssalon
+    - gezichtsbehandeling Purmerend
+    - huidbehandeling Purmerend
 ---
 
 ::page-title{tag="h1"}

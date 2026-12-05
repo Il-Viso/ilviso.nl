@@ -2,6 +2,14 @@
 title: Medcos IPL huidverjonging
 description: Huidverjonging met Medcos IPL-SHR in Purmerend. Stimuleert de aanmaak van collageen en elastine voor een zichtbaar jongere, gladdere en vitalere huid.
 schemaType: WebPage
+seo:
+  title: "MedCos IPL huidverjonging Purmerend"
+  image: /images/behandelingen/huidverjonging-anti-aging.jpg
+  keywords:
+    - IPL huidverjonging Purmerend
+    - MedCos IPL-SHR
+    - collageen aanmaak
+    - rimpels verminderen
 ---
 
 ::page-title{tag="h1"}

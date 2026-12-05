@@ -2,6 +2,14 @@
 title: L3 Soft Laser therapie
 description: Huidverjonging met de L3 Soft Laser (koude laser) in Purmerend. Liften en verstevigen met direct zichtbaar resultaat na de eerste behandeling.
 schemaType: WebPage
+seo:
+  title: "L3 Soft Laser huidverjonging Purmerend"
+  image: /images/behandelingen/l3-soft-laser.jpg
+  keywords:
+    - L3 Soft Laser
+    - koude laser huidverjonging
+    - soft laser Purmerend
+    - lifting zonder operatie
 ---
 
 ::page-title{subtitle="Huidverjonging met de nieuwste techniek voor liften en verstevigen" tag="h1"}

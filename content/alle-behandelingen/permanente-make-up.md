@@ -1,7 +1,15 @@
 ---
 title: Permanente make-up
-description: Permanente make-up in Purmerend voor wenkbrauwen, ogen en lippen. Altijd fris en verzorgd op een natuurlijke manier, met de nieuwste computergestuurde apparatuur.
+description: Permanente make-up in Purmerend voor wenkbrauwen, ogen en lippen. Altijd verzorgd en natuurlijk, met moderne computergestuurde apparatuur.
 schemaType: WebPage
+seo:
+  title: "Permanente make-up Purmerend: wenkbrauwen & lippen"
+  image: /images/behandelingen/permanente-make-up.jpg
+  keywords:
+    - permanente make-up Purmerend
+    - permanente make-up wenkbrauwen
+    - permanente make-up ogen
+    - permanente make-up lippen
 ---
 
 ::page-title{subtitle="Altijd fris en verzorgd op een natuurlijke manier" tag="h1"}

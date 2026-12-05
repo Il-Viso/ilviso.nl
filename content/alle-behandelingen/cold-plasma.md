@@ -1,7 +1,16 @@
 ---
 title: Cold Plasma
-description: CNC coldPLASMA bij Il Viso in Purmerend. Een revolutie in huidverbetering bij acne, couperose, pigmentvlekken en huidveroudering. Snel en effectief resultaat.
+description: "CNC coldPLASMA in Purmerend: een snelle, effectieve huidverbetering bij acné, couperose, pigmentvlekken en huidveroudering. Bij Il Viso."
 schemaType: WebPage
+seo:
+  title: "Cold Plasma behandeling Purmerend"
+  image: /images/behandelingen/cold-plasma.jpg
+  keywords:
+    - cold plasma Purmerend
+    - coldPLASMA behandeling
+    - acné behandeling
+    - couperose behandeling
+    - pigmentvlekken behandelen
 ---
 
 ::page-title{tag="h1"}

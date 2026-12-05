@@ -102,6 +102,12 @@ Colors from the old ilviso.nl site, defined in `main.css` (`@theme static`), map
 - Markdown in `content/` is styled automatically by Nuxt UI prose components.
 - Use Nuxt UI components in Markdown via MDC: `::u-alert{color="success" title="…"}`.
 - Every page needs frontmatter `title` and `description` (Dutch).
+- Per page `seo` block in frontmatter (typed in `content.config.ts`, a form in Nuxt Studio), used by `[...slug].vue`:
+  - `seo.title`: `<title>` / `og:title`, max ~50 chars (`| Il Viso` is appended). Falls back to `title`.
+  - `seo.description`: optional override; otherwise `description` is used. Keep descriptions 120–155 chars.
+  - `seo.image`: share image (`og:image`), cropped to 1200×630 JPEG via `@nuxt/image` and prerendered. Use a source ≥ 1200 px wide; falls back to `image` in `business.yml`.
+  - `seo.keywords`: list → `<meta name="keywords">`. Google ignores this tag; it documents each page's target search terms.
+  - Site-wide `og:site_name`, `og:locale` (`nl_NL`) and `og:type` are set in `app.vue`.
 - Site components in `app/components/content/` (each sets its own `UContainer`; see `content/index.md` for examples):
 
   | MDC | Props | Slot |

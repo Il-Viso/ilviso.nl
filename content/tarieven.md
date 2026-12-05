@@ -1,7 +1,14 @@
 ---
 title: Tarieven
-description: Tarieven van Il Viso in Purmerend voor MedCos IPL SHR (huidverjonging, acné, permanente ontharing), HIFU facelift, peeling, permanente make-up en gezichtsbehandelingen.
+description: "Tarieven van Il Viso in Purmerend: MedCos IPL SHR (ontharing, acné, huidverjonging), HIFU facelift, peeling, permanente make-up en gezichtsbehandelingen."
 schemaType: WebPage
+seo:
+  title: "Tarieven schoonheidssalon Purmerend"
+  keywords:
+    - tarieven schoonheidssalon Purmerend
+    - prijs HIFU facelift
+    - prijs IPL ontharen
+    - kosten permanente make-up
 ---
 
 ::page-title{tag="h1"}

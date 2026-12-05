@@ -2,6 +2,14 @@
 title: Permanente ontharing
 description: Klaar met scheren, epileren of harsen? De IPL-SHR methode maakt permanente ontharing eenvoudig en snel. Geschikt voor elk lichaamsdeel en vrijwel pijnloos.
 schemaType: WebPage
+seo:
+  title: "Permanente ontharing Purmerend met IPL-SHR"
+  image: /images/laser-ontharing.jpg
+  keywords:
+    - permanente ontharing Purmerend
+    - laser ontharen Purmerend
+    - IPL ontharen
+    - definitief ontharen
 ---
 
 ::page-title{subtitle="Pijnloos en definitief glad" tag="h1"}

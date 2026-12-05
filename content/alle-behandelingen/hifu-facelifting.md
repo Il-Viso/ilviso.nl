@@ -1,7 +1,16 @@
 ---
 title: HIFU facelifting
-description: Facelift met HIFU ultherapie in Purmerend. Een natuurlijke facelift zonder snijden en zonder downtime, met direct zichtbaar resultaat.
+description: "HIFU facelift in Purmerend: een natuurlijke lift met ultherapie, zonder snijden en zonder downtime, met direct zichtbaar resultaat."
 schemaType: WebPage
+seo:
+  title: "HIFU facelift zonder operatie in Purmerend"
+  image: /images/behandelingen/hifu-facelifting.jpg
+  keywords:
+    - HIFU Purmerend
+    - HIFU facelift
+    - facelift zonder operatie
+    - ultherapie
+    - huidverslapping behandelen
 ---
 
 ::page-title{subtitle="Facelift met H.I.F.U. ultherapie" tag="h1"}

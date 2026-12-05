@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import type { BusinessCollectionItem } from '@nuxt/content'
+
 const route = useRoute()
 
 // GitHub Pages redirects /contact to /contact/. Without the trailing slash the key matches the prerendered payload;
@@ -12,10 +14,26 @@ if (!page.value) {
   throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
 }
 
-// `seo` = the optional SEO title/description fields in Nuxt Studio's page settings
+// `seo` = the SEO fields in the page frontmatter (Nuxt Studio: page settings > SEO), see content.config.ts
+const { data: business } = useNuxtData<BusinessCollectionItem>('business')
+const abs = useAbsoluteUrl()
+const seo = page.value.seo
+const title = seo?.title || page.value.title
+const description = seo?.description || page.value.description
+// Share image: cropped to 1200×630 JPEG, the size Facebook/LinkedIn/WhatsApp expect. Smaller sources aren't enlarged
+// (so no og:image:width/height); under 600 px wide Facebook shows a small thumbnail instead of a large card.
+// @nuxt/image prerenders the generated URL, so it works on static hosting. The URL already has the app base.
+const shareSource = seo?.image || business.value?.image
+const shareImage = shareSource && new URL(useImage()(shareSource, { width: 1200, height: 630, format: 'jpg' }), abs('/')).href
 useSeoMeta({
-  title: page.value.seo?.title || page.value.title,
-  description: page.value.seo?.description || page.value.description,
+  title,
+  description,
+  keywords: seo?.keywords?.join(', '),
+  ogTitle: title,
+  ogDescription: description,
+  ogImage: shareImage,
+  ogImageAlt: title,
+  twitterCard: 'summary_large_image',
 })
 
 // Merges into the WebPage node nuxt-schema-org adds (its name/description come from the SEO meta above)

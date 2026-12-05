@@ -1,7 +1,16 @@
 ---
 title: Huidverbetering
-description: Huidverbeterende behandelingen in Purmerend bij acné, couperose, pigmentvlekken en een doffe, droge of vette huid. Persoonlijk advies na een uitgebreide huidanalyse.
+description: Huidverbetering in Purmerend bij acné, couperose, pigmentvlekken en een doffe, droge of vette huid. Persoonlijk advies na een uitgebreide huidanalyse.
 schemaType: WebPage
+seo:
+  title: "Huidverbetering en acné behandeling Purmerend"
+  image: /images/behandelingen/acne-behandeling.png
+  keywords:
+    - huidverbetering Purmerend
+    - acné behandeling Purmerend
+    - couperose
+    - pigmentvlekken
+    - huidanalyse
 ---
 
 ::page-title{subtitle="Een mooie stralende en verbeterde huid" tag="h1"}

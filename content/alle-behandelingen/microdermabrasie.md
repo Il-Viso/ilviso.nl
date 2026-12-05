@@ -2,6 +2,15 @@
 title: Microdermabrasie
 description: MedCos MicroSkinPolish in Purmerend. Microdermabrasie, low level laser en polishing in één 3-in-1 behandeling voor huidverbetering en huidverjonging.
 schemaType: WebPage
+seo:
+  title: "Microdermabrasie Purmerend: MicroSkinPolish"
+  image: /images/microdermabrasie.jpg
+  keywords:
+    - microdermabrasie Purmerend
+    - MicroSkinPolish
+    - MedCos microdermabrasie
+    - huidverbetering
+    - huidverjonging
 ---
 
 ::page-title{subtitle="MicroSkinPolish huidverbetering" tag="h1"}

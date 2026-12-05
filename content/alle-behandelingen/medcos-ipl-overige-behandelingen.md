@@ -2,6 +2,14 @@
 title: Medcos IPL couperose / pigmentatie
 description: Couperose, spider naevi en pigmentvlekken behandelen met MedCos IPL-SHR in Purmerend. Veilig, snel en met zichtbaar resultaat.
 schemaType: WebPage
+seo:
+  title: "Couperose en pigmentvlekken behandelen Purmerend"
+  image: /images/behandelingen/huidverjonging-anti-aging.jpg
+  keywords:
+    - couperose behandelen Purmerend
+    - pigmentvlekken verwijderen
+    - spider naevi
+    - IPL couperose
 ---
 
 ::page-title{subtitle="Couperose, spider naevi en pigmentatie" tag="h1"}

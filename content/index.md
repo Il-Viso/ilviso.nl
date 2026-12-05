@@ -1,7 +1,17 @@
 ---
 title: Schoonheidsspecialist Purmerend
-description: Als schoonheidsspecialist laat ik je huid leven! Expert in anti-aging, huidverbetering, klassieke behandelingen, permanente ontharing en permanente make-up.
+description: Als schoonheidsspecialist in Purmerend laat ik je huid leven! Expert in anti-aging, huidverbetering, ontharing en permanente make-up.
 schemaType: WebPage
+seo:
+  title: "Schoonheidssalon & schoonheidsspecialist Purmerend"
+  image: /images/schoonheidsspecialist-purmerend.webp
+  keywords:
+    - schoonheidsspecialist Purmerend
+    - schoonheidssalon Purmerend
+    - anti-aging Purmerend
+    - huidverbetering
+    - permanente ontharing
+    - permanente make-up
 ---
 
 ::hero-banner

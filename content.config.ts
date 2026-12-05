@@ -14,6 +14,28 @@ export default defineContentConfig({
           label: 'Schema.org paginatype',
           description: 'Voor zoekmachines. Laat op WebPage staan, tenzij dit de over-ons-, contact- of overzichtspagina is.',
         }),
+        // Replaces Nuxt Content's built-in `seo` (title/description) with typed fields, so Studio shows them as a form.
+        // Used by app/pages/[...slug].vue for <title>, meta description/keywords, Open Graph and Twitter tags.
+        seo: property(z.object({
+          title: property(z.string().optional()).editor({
+            label: 'SEO-titel',
+            description: 'Titel in Google en bij delen. Max. ± 50 tekens ("| Il Viso" komt erachter). Leeg = paginatitel.',
+          }),
+          description: property(z.string().optional()).editor({
+            label: 'SEO-omschrijving',
+            description: 'Tekst onder de titel in Google en bij delen. 120–155 tekens. Leeg = de omschrijving van de pagina.',
+            input: 'textarea',
+          }),
+          image: property(z.string().optional()).editor({
+            label: 'Deelafbeelding',
+            description: 'Foto bij delen op WhatsApp, Facebook, LinkedIn. Wordt 1200×630 bijgesneden (midden). Leeg = foto van de salon.',
+            input: 'media',
+          }),
+          keywords: property(z.array(z.string()).optional()).editor({
+            label: 'Zoekwoorden',
+            description: 'Waar deze pagina op gevonden moet worden, bijv. "HIFU Purmerend". 3–6 stuks.',
+          }),
+        }).default({})).editor({ label: 'SEO' }),
       }),
     }),
     // Business details for the schema.org identity on every page (app/app.vue).

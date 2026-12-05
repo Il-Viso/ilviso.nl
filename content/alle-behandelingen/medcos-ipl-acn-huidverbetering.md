@@ -2,6 +2,15 @@
 title: Medcos IPL acné / huidverbetering
 description: Acné behandeling met Medcos IPL-SHR in Purmerend. Het IPL-licht remt bacteriën en kalmeert de huid, waardoor roodheid en ontstekingen verminderen.
 schemaType: WebPage
+seo:
+  title: "Acné behandeling met IPL in Purmerend"
+  image: /images/behandelingen/acne-behandeling.png
+  keywords:
+    - acné behandeling Purmerend
+    - IPL acné
+    - MedCos IPL
+    - puistjes behandelen
+    - huidverbetering
 ---
 
 ::page-title{subtitle="Acné behandeling met IPL" tag="h1"}
