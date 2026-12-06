@@ -1,9 +1,16 @@
 <script setup lang="ts">
 defineProps<{
-  // Section title (h2), e.g. "Resultaten"
+  /** Section title (h2), e.g. "Resultaten" */
   title?: string
-  // One image per result; a before/after pair is usually one combined photo (as posted on Instagram)
-  items: { image: string, alt: string, caption?: string }[]
+  /** One image per result; a before/after pair is usually one combined photo (as posted on Instagram). Only real client photos with permission, unedited. */
+  items: {
+    /** Image in public/images/resultaten/ */
+    image: string
+    /** What the photo shows, e.g. "Couperose op de wang: boven voor, onder na één behandeling" */
+    alt: string
+    /** Short text under the photo */
+    caption?: string
+  }[]
 }>()
 </script>
 

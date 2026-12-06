@@ -1,9 +1,12 @@
 <script setup lang="ts">
 defineProps<{
+  /** Background photo (≥ 1920 px wide); decorative, so no alt text */
   image: string
+  /** Page title (h1) */
   title: string
+  /** Main button, e.g. { label: "Maak een afspraak", to: "/contact" } */
   button?: { label: string, to: string }
-  // Short trust points under the button, e.g. { icon: 'i-lucide-badge-check', label: 'Aangesloten bij ANBOS' }
+  /** Short trust points under the button, e.g. { icon: 'i-lucide-badge-check', label: 'Aangesloten bij ANBOS' } */
   usps?: { icon: string, label: string }[]
 }>()
 </script>

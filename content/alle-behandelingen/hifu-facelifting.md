@@ -1,9 +1,9 @@
 ---
 title: HIFU facelifting
-description: "HIFU facelift in Purmerend: een natuurlijke lift met ultherapie, zonder snijden en zonder downtime, met direct zichtbaar resultaat."
+description: 'HIFU facelift in Purmerend: een natuurlijke lift met ultherapie, zonder snijden en zonder downtime, met direct zichtbaar resultaat.'
 schemaType: WebPage
 seo:
-  title: "HIFU facelift zonder operatie in Purmerend"
+  title: HIFU facelift zonder operatie in Purmerend
   image: /images/behandelingen/hifu-facelifting.jpg
   keywords:
     - HIFU Purmerend
@@ -34,7 +34,7 @@ HIFU biedt na de eerste behandeling direct zichtbaar resultaat, afhankelijk van 
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over HIFU" image="/images/behandelingen/hifu-facelifting.jpg" alt="Het HIFU-handstuk wordt langs de kaaklijn bewogen"}
+::faq{alt="Het HIFU-handstuk wordt langs de kaaklijn bewogen" image="/images/behandelingen/hifu-facelifting.jpg" title="Veelgestelde vragen over HIFU"}
   :::faq-item{question="Wat is HIFU?" open}
   HIFU staat voor High Intensity Focused Ultrasound: gerichte ultrasone energie. De techniek werkt op drie verschillende dieptes in de huid: de epidermis, de dermis en de fibromusculaire huidlaag. Die laatste heet ook wel de SMAS-laag, het onderhuidse bindweefsel dat verantwoordelijk is voor de stevigheid van de huid. Dit is ook de huidlaag waarin de chirurg zou snijden tijdens een facelift.
   :::

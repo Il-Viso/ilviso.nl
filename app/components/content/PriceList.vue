@@ -1,8 +1,12 @@
 <script setup lang="ts">
 defineProps<{
+  /** Section title (h2) */
   title?: string
+  /** Price groups, shown in 2 columns from md */
   groups: {
+    /** Group title, e.g. "Gezichtsbehandelingen" */
     title: string
+    /** Treatments with their price in euro (number, e.g. 65) */
     items: { name: string, price: number }[]
   }[]
 }>()

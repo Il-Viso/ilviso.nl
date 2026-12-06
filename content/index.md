@@ -83,6 +83,9 @@ items:
 ::
 
 ::page-title
+---
+highlight: false
+---
 Persoonlijke huidzorg door Brenda Emelli
 ::
 

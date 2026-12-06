@@ -2,7 +2,9 @@
 import type { BusinessCollectionItem } from '@nuxt/content'
 
 defineProps<{
+  /** Band title (h2), e.g. "Klaar om aan je huid te werken?" */
   title: string
+  /** Main button (white pill); a "Bel …" button with the number from business.yml is added automatically */
   button: { label: string, to: string }
 }>()
 

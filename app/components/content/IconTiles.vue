@@ -1,9 +1,13 @@
 <script setup lang="ts">
 defineProps<{
+  /** Section title (h2) */
   title?: string
+  /** Link tiles with an icon */
   items: {
+    /** Lucide icon, e.g. i-lucide-sparkles */
     icon: string
     title: string
+    /** Page to link to, e.g. /alle-behandelingen/microdermabrasie */
     to: string
   }[]
 }>()

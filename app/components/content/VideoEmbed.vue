@@ -1,15 +1,18 @@
 <script setup lang="ts">
 const props = defineProps<{
-  // Either a local file in public/ (src) or a YouTube video id (youtube)
+  /** Local video file in public/videos/ (or use youtube) */
   src?: string
+  /** YouTube video id (the part after watch?v=), instead of src */
   youtube?: string
+  /** Name of the video, read out by screen readers and used for Google video results */
   title: string
-  // For Google video results (schema.org VideoObject, only added when uploadDate is set):
-  // when the video was first published (YYYY-MM-DD), one sentence about it, and for `src` a still image (poster)
+  /** For Google video results: when the video was first published (YYYY-MM-DD). The schema.org VideoObject is only added when this is set. */
   uploadDate?: string
+  /** For Google video results: one sentence about the video */
   description?: string
+  /** Still image shown before playing (needed with src for Google video results) */
   poster?: string
-  // Spoken language when it isn't Dutch, e.g. "en"
+  /** Spoken language when it isn't Dutch, e.g. "en" */
   lang?: string
 }>()
 

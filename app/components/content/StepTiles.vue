@@ -2,8 +2,9 @@
 import type { BusinessCollectionItem } from '@nuxt/content'
 
 const props = defineProps<{
+  /** Section title (h2), e.g. "Zo verloopt je eerste bezoek" */
   title?: string
-  // Without items: the shared "first visit" steps from content/business.yml (visitSteps)
+  /** Steps, numbered automatically. Leave empty for the shared "first visit" steps (visitSteps in business.yml). */
   items?: {
     title: string
     text?: string

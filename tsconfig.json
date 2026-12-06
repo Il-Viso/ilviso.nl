@@ -1,6 +1,11 @@
 {
   // https://nuxt.com/docs/guide/concepts/typescript
   "files": [],
+  // Read by nuxt-component-meta (Nuxt Studio's component forms), which extends this file instead of .nuxt/tsconfig.app.json.
+  // Without strict, prop JSDoc (descriptions, @defaultValue for Studio toggles) is lost. "files": [] keeps it out of type checks.
+  "compilerOptions": {
+    "strict": true
+  },
   "references": [
     {
       "path": "./.nuxt/tsconfig.app.json"

@@ -1,9 +1,9 @@
 ---
 title: Klassieke behandelingen
-description: "Klassieke gezichtsbehandelingen in Purmerend voor een huid in topconditie: van reinigings- en basisbehandeling tot liftingbehandeling bij Il Viso."
+description: 'Klassieke gezichtsbehandelingen in Purmerend voor een huid in topconditie: van reinigings- en basisbehandeling tot liftingbehandeling bij Il Viso.'
 schemaType: WebPage
 seo:
-  title: "Klassieke gezichtsbehandelingen Purmerend"
+  title: Klassieke gezichtsbehandelingen Purmerend
   image: /images/behandelingen/klassieke-behandelingen.jpg
   keywords:
     - gezichtsbehandeling Purmerend
@@ -32,7 +32,7 @@ Een goed verzorgd uiterlijk straalt gezondheid en vitaliteit uit. Je zit beter i
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over klassieke behandelingen" image="/images/behandelingen/klassieke-behandelingen.jpg" alt="Een gezichtsmasker wordt met een spatel verwijderd"}
+::faq{alt="Een gezichtsmasker wordt met een spatel verwijderd" image="/images/behandelingen/klassieke-behandelingen.jpg" title="Veelgestelde vragen over klassieke behandelingen"}
   :::faq-item{question="Welke klassieke gezichtsbehandelingen zijn er?" open}
   - **Reinigingsbehandeling:** reiniging, dieptereiniging, borstelapparaat, vaposone (waterdamp), verwijderen van onzuiverheden, masker, dagcrème.
   - **Basisbehandeling:** reiniging, epileren, dieptereiniging, borstelapparaat, vaposone (waterdamp), gezichtsmassage, masker, dagcrème.

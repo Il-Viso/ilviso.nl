@@ -1,9 +1,9 @@
 ---
 title: Huidverjonging en anti-aging
-description: "Anti-aging en huidverjonging in Purmerend tegen rimpels, pigmentvlekken en huidveroudering: HIFU, microdermabrasie, IPL, Cold Plasma en peeling."
+description: 'Anti-aging en huidverjonging in Purmerend tegen rimpels, pigmentvlekken en huidveroudering: HIFU, microdermabrasie, IPL, Cold Plasma en peeling.'
 schemaType: WebPage
 seo:
-  title: "Anti-aging en huidverjonging in Purmerend"
+  title: Anti-aging en huidverjonging in Purmerend
   image: /images/behandelingen/huidverjonging-anti-aging.jpg
   keywords:
     - anti-aging Purmerend
@@ -24,9 +24,9 @@ buttons:
     to: /contact
   - label: Tarieven
     to: /tarieven
-alt: "Behandeling van het gezicht met het IPL-handstuk; de cliënte draagt een beschermbril"
-image: /images/behandelingen/huidverjonging-anti-aging.jpg
 priority: true
+alt: Behandeling van het gezicht met het IPL-handstuk; de cliënte draagt een beschermbril
+image: /images/behandelingen/huidverjonging-anti-aging.jpg
 ---
 De kern van huidverjonging of anti-aging is het vertragen van het verouderingsproces. Anti-aging is een combinatie van werken aan de gezondheid, welzijn èn het uiterlijk.
 

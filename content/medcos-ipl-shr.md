@@ -43,7 +43,7 @@ upload-date: '2026-12-03'
 ---
 ::
 
-::page-title
+::page-title{:highlight="false"}
 Behandelingen met MedCos IPL-SHR
 ::
 

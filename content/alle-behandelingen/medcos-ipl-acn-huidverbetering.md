@@ -3,7 +3,7 @@ title: IPL acnébehandeling
 description: Acné behandeling met MedCos IPL-SHR in Purmerend. Het IPL-licht remt bacteriën en kalmeert de huid, waardoor roodheid en ontstekingen verminderen.
 schemaType: WebPage
 seo:
-  title: "Acné behandeling met IPL in Purmerend"
+  title: Acné behandeling met IPL in Purmerend
   image: /images/behandelingen/acne-behandeling.png
   keywords:
     - acné behandeling Purmerend
@@ -32,7 +32,7 @@ Acné is een huidaandoening waar vrijwel iedereen in de puberteit last van krijg
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over IPL acnébehandeling" image="/images/behandelingen/acne-behandeling.png" alt="Illustratie: gave huid naast een huid met acné"}
+::faq{alt="Illustratie: gave huid naast een huid met acné" image="/images/behandelingen/acne-behandeling.png" title="Veelgestelde vragen over IPL acnébehandeling"}
   :::faq-item{question="Wat is de oorzaak van acne?" open}
   Acne is een chronisch ontstekingsproces van het haarzakje en de talgklier, dat onder andere door hormonen wordt beïnvloed. Onder invloed van hormonen worden de talgklieren groter en produceren ze meer huidsmeer. De talg wordt ook dikker en kan moeilijker naar de huid worden afgevoerd, waardoor talgklieren verstopt raken. Bacteriën in de talgklier zetten de talg om in vrije vetzuren, die door de wand van de verstopte talgklier dringen en een ontsteking veroorzaken.
   :::

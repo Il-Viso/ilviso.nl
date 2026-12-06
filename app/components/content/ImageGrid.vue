@@ -1,13 +1,25 @@
 <script setup lang="ts">
 const props = defineProps<{
+  /** Photo tiles linking to a page; each tile keeps its photo's own aspect ratio */
   items: {
+    /** Photo, cropped to the tile shape you want */
     image: string
+    /** Tile title (h3) */
     title: string
+    /** Smaller line above the title, e.g. "MedCos IPL" */
     subtitle?: string
+    /** Page to link to */
     to: string
+    /**
+     * Side of the title and the "Bekijk behandeling" button
+     * @defaultValue left
+     */
     align?: 'left' | 'right'
   }[]
-  // Columns from lg (default 3). 2 suits 4 tiles, e.g. the treatments of one device.
+  /**
+   * Columns from lg. 2 suits 4 tiles, e.g. the treatments of one device.
+   * @defaultValue 3
+   */
   columns?: 2 | 3
 }>()
 

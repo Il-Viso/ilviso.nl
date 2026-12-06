@@ -1,7 +1,8 @@
 <script setup lang="ts">
 defineProps<{
+  /** The question (h3), e.g. "Hoe lang duurt een behandeling?" */
   question: string
-  // Expanded on load (set it on the first question)
+  /** Expanded on load (set it on the first question) */
   open?: boolean
 }>()
 </script>

@@ -1,6 +1,8 @@
 <script setup lang="ts">
 defineProps<{
+  /** Section title (h2), e.g. "Wat klanten zeggen" */
   title?: string
+  /** Link to all reviews (Google Maps) */
   link?: string
 }>()
 

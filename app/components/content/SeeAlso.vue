@@ -1,10 +1,18 @@
 <script setup lang="ts">
 defineProps<{
-  // Page to link to, e.g. /alle-behandelingen/medcos-ipl-ontharen
+  /** Page to link to, e.g. /alle-behandelingen/medcos-ipl-ontharen */
   to: string
+  /** Title of the linked page */
   title: string
-  // Small label above the title
+  /**
+   * Small label above the title
+   * @defaultValue Lees ook
+   */
   label?: string
+  /**
+   * Lucide icon, e.g. i-lucide-sparkles
+   * @defaultValue i-lucide-arrow-right
+   */
   icon?: string
 }>()
 </script>

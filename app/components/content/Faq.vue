@@ -2,11 +2,16 @@
 import type { BusinessCollectionItem } from '@nuxt/content'
 
 defineProps<{
-  // Section title (h2), e.g. "Veelgestelde vragen over IPL huidverjonging"
+  /** Section title (h2), e.g. "Veelgestelde vragen over IPL huidverjonging" */
   title?: string
-  // Optional photo beside the questions (from lg, right by default), like ::rich-text; below the questions on mobile
+  /** Optional photo beside the questions (from lg), like ::rich-text; below the questions on mobile */
   image?: string
+  /** What the photo shows (who/what/action), not search terms */
   alt?: string
+  /**
+   * Side of the photo from lg
+   * @defaultValue right
+   */
   imagePosition?: 'left' | 'right'
 }>()
 
@@ -28,7 +33,10 @@ const whatsapp = computed(() => {
 <template>
   <!-- One card with all :::faq-item questions, separated by lines -->
   <section class="pb-8 lg:pb-12">
-    <PageTitle v-if="title">
+    <PageTitle
+      v-if="title"
+      :highlight="false"
+    >
       {{ title }}
     </PageTitle>
     <UContainer

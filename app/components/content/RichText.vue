@@ -1,14 +1,22 @@
 <script setup lang="ts">
 defineProps<{
+  /** Optional photo beside the text; without it the text is centered */
   image?: string
+  /** What the photo shows (who/what/action), not search terms */
   alt?: string
+  /**
+   * Side of the photo from lg (above the text on mobile)
+   * @defaultValue right
+   */
   imagePosition?: 'left' | 'right'
-  // First button solid, the rest outline (e.g. "Afspraak maken" + "Tarieven")
+  /** Buttons under the text: first solid, the rest outline (e.g. "Afspraak maken" + "Tarieven") */
   buttons?: { label: string, to: string }[]
-  // Lead text: a size larger, for an intro paragraph (toggle in Nuxt Studio, `::rich-text{lead}` in Markdown)
+  /** Lead text: a size larger, for an intro paragraph (`::rich-text{lead}` in Markdown) */
   lead?: boolean
-  // Image is visible on load (first block under the page title): load it right away with high priority
-  // instead of lazy, so it isn't late as the page's largest image (LCP). Set on one rich-text per page at most.
+  /**
+   * Image is visible on load (first block under the page title): load it right away with high priority
+   * instead of lazy, so it isn't late as the page's largest image (LCP). Set on one rich-text per page at most.
+   */
   priority?: boolean
 }>()
 </script>

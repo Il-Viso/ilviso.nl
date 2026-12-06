@@ -3,7 +3,7 @@ title: Over Il Viso
 description: Maak kennis met Brenda Emelli, gediplomeerd schoonheidsspecialiste en eigenaar van Il Viso in Purmerend. Lid van ANBOS, specialist in huidverjonging.
 schemaType: AboutPage
 seo:
-  title: "Over Brenda Emelli, schoonheidsspecialiste"
+  title: Over Brenda Emelli, schoonheidsspecialiste
   image: /images/brenda-emelli.jpg
   keywords:
     - Brenda Emelli
@@ -23,9 +23,9 @@ buttons:
     to: /contact
   - label: Alle behandelingen
     to: /alle-behandelingen
+priority: true
 alt: Brenda Emelli in haar schoonheidssalon in Purmerend
 image: /images/brenda-emelli.jpg
-priority: true
 ---
 ### Gediplomeerd schoonheidsspecialiste in Purmerend
 

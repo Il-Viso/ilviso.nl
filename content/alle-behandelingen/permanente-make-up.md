@@ -3,7 +3,7 @@ title: Permanente make-up
 description: Permanente make-up in Purmerend voor wenkbrauwen, ogen en lippen. Altijd verzorgd en natuurlijk, met moderne computergestuurde apparatuur.
 schemaType: WebPage
 seo:
-  title: "Permanente make-up Purmerend: wenkbrauwen & lippen"
+  title: 'Permanente make-up Purmerend: wenkbrauwen & lippen'
   image: /images/behandelingen/permanente-make-up.jpg
   keywords:
     - permanente make-up Purmerend
@@ -31,7 +31,7 @@ Altijd fris en verzorgd, op een natuurlijke manier. Permanente make-up verfraait
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over permanente make-up" image="/images/behandelingen/permanente-make-up.jpg" alt="Permanente make-up: eyeliner wordt met een fijne naald langs de wimpers aangebracht"}
+::faq{alt="Permanente make-up: eyeliner wordt met een fijne naald langs de wimpers aangebracht" image="/images/behandelingen/permanente-make-up.jpg" title="Veelgestelde vragen over permanente make-up"}
   :::faq-item{question="Wat is permanente make-up?" open}
   Permanente make-up is een behandeling waarbij pigment onder het huidoppervlak wordt ingebracht. Tot op zekere hoogte is het te vergelijken met een tatoeage, maar bij permanente make-up wordt het pigment minder diep in de huid aangebracht. Permanente make-up dient ter verfraaiing van wenkbrauwen, ogen en lippen.
   :::
