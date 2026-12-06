@@ -52,3 +52,6 @@ items:
     align: right
 ---
 ::
+
+::treatment-list{title="Alle behandelingen op een rij"}
+::

@@ -3,7 +3,7 @@ title: Fibromen / steelwratjes verwijderen
 description: Steelwratjes (fibromen) laten verwijderen in Purmerend. Il Viso verwijdert huidoneffenheden veilig met elektrocoagulatie, meestal in één behandeling.
 schemaType: WebPage
 seo:
-  title: "Steelwratjes (fibromen) verwijderen Purmerend"
+  title: Steelwratjes (fibromen) verwijderen Purmerend
   image: /images/behandelingen/fibromen-steelwratjes.jpg
   keywords:
     - steelwratjes verwijderen Purmerend
@@ -31,7 +31,7 @@ Steelwratjes (fibromen) zijn onschuldig, maar kunnen ontsierend zijn of irritere
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over steelwratjes" image="/images/behandelingen/fibromen-steelwratjes.jpg" alt="Close-up van een ooglid met een kleine huidoneffenheid"}
+::faq{alt="Close-up van een ooglid met een kleine huidoneffenheid" image="/images/behandelingen/fibromen-steelwratjes.jpg" title="Veelgestelde vragen over steelwratjes"}
   :::faq-item{question="Wat zijn steelwratjes?" open}
   Steelwratjes zijn goedaardige bindweefselgezwelletjes die een voorkeur hebben voor het gezicht (de oogleden), de hals, de oksels en de liezen. Ze zien eruit als slappe bobbeltjes op de huid, soms letterlijk op een steeltje. Meestal hebben ze dezelfde kleur als je huid of zijn ze lichtbruin. De medische naam is fibromen.
   :::

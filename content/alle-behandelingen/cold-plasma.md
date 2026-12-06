@@ -13,7 +13,7 @@ seo:
     - pigmentvlekken behandelen
 ---
 
-::page-title{tag="h1"}
+::page-title{subtitle="Huidverbetering met CNC Skincare coldPLASMA" tag="h1"}
 Cold Plasma
 ::
 

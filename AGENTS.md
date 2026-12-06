@@ -129,6 +129,7 @@ Colors from the old ilviso.nl site, defined in `main.css` (`@theme static`), map
   | `::trust-bar` | — | — (row of trust points from `trust` in `content/business.yml`; under the intro of treatment pages) |
   | `::before-after` | `title` (`h2`), `items: [{image, alt, caption}]` (one image per result, usually a combined before/after photo; images in `public/images/resultaten/`) | — (only real client photos with permission, unedited) |
   | `::see-also` | `to`, `title`, `label` (default "Lees ook"), `icon` (default arrow) | short text on why to read the other page (link card to a closely related page; use it between pages that target similar search terms, e.g. permanente ontharing ↔ IPL ontharen) |
+  | `::treatment-list` | `title` (`h2`) | — (links to every page in `content/alle-behandelingen/`: label + subtitle from the page's first `::page-title` (fallback frontmatter `title`), sorted by label; queried, so a new treatment page shows up by itself. On `/alle-behandelingen`) |
   | `::contact-section` | — | — (contact details + opening hours from `content/business.yml`, click-to-load Google Maps, contact form) |
 
   Image grid is a CSS-columns masonry: tiles keep the image's own aspect ratio, so crop the image to the tile shape you want.

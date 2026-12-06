@@ -12,7 +12,7 @@ seo:
     - rimpels verminderen
 ---
 
-::page-title{tag="h1"}
+::page-title{subtitle="Meer collageen en elastine voor een jongere huid" tag="h1"}
 MedCos IPL huidverjonging
 ::
 

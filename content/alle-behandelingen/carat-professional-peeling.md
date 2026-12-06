@@ -3,7 +3,7 @@ title: Carat Professional Peeling
 description: Carat Professional Peeling vernieuwt je huid volledig in 10 dagen. Een veilige peeling tegen rimpels, pigmentvlekken, grove structuur en zonschade.
 schemaType: WebPage
 seo:
-  title: "Carat Professional Peeling Purmerend"
+  title: Carat Professional Peeling Purmerend
   image: /images/behandelingen/carat-professional-peeling.jpg
   keywords:
     - Carat peeling
@@ -13,7 +13,7 @@ seo:
     - peeling rimpels
 ---
 
-::page-title{tag="h1"}
+::page-title{subtitle="Een peelingbehandeling voor het verbeteren van de huid in 10 dagen" tag="h1"}
 Carat Professional Peeling
 ::
 
@@ -32,7 +32,7 @@ Deze peelingbehandeling is een doorbraak op het gebied van anti-aging en leidt t
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over de Carat Professional Peeling" image="/images/behandelingen/carat-professional-peeling.jpg" alt="De Carat Professional Peeling wordt met een kwastje op het gezicht aangebracht"}
+::faq{alt="De Carat Professional Peeling wordt met een kwastje op het gezicht aangebracht" image="/images/behandelingen/carat-professional-peeling.jpg" title="Veelgestelde vragen over de Carat Professional Peeling"}
   :::faq-item{question="Hoe werkt de Carat Professional Peeling?" open}
   Deze combi-peel zorgt ervoor dat de huid zich in een periode van een week tot 10 dagen volledig vernieuwt. Dode cellagen worden verwijderd en maken plaats voor gezonde nieuwe cellen, die de huid haar helderheid en stevigheid teruggeven. Door die snelle vernieuwing kunnen fijne rimpeltjes, pigmentvlekjes, een grove structuur en zonschade snel verbeteren.
   :::
