@@ -18,7 +18,7 @@ const steps = computed(() => props.items ?? business.value?.visitSteps ?? [])
   <UContainer class="py-8 lg:py-12">
     <h2
       v-if="title"
-      class="mb-8 text-center text-4xl sm:text-5xl text-primary-600"
+      class="mb-8 text-center text-4xl sm:text-5xl text-primary"
     >
       {{ title }}
     </h2>

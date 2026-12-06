@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { FormError } from '@nuxt/ui'
+import type { FormError, FormErrorEvent } from '@nuxt/ui'
 
 const props = defineProps<{ to: string }>()
 
@@ -18,10 +18,23 @@ function validate(s: Partial<typeof state>): FormError[] {
 
 // ponytail: no mail backend yet; the form opens the visitor's mail app with the message filled in.
 // Upgrade path: a server route (server/api/contact.post.ts) that sends via SMTP / a mail API.
+// Screen readers hear this (role="status"): the page itself doesn't change when the mail app opens
+const status = ref('')
+
 function send() {
+  status.value = 'Je mailprogramma wordt geopend met je bericht erin. Verstuur het daar om het naar Il Viso te sturen.'
   const { naam, telefoon, email, onderwerp, bericht } = state
   const body = `${bericht}\n\n${naam}\nTelefoon: ${telefoon}\nE-mail: ${email}`
   window.location.href = `mailto:${props.to}?subject=${encodeURIComponent(onderwerp || `Contactformulier: ${naam}`)}&body=${encodeURIComponent(body)}`
+}
+
+// WCAG 3.3.1: after a failed submit, focus the first field with an error (its message is linked via aria-describedby)
+function onError(event: FormErrorEvent) {
+  status.value = ''
+  const id = event.errors[0]?.id
+  const el = id ? document.getElementById(id) : null
+  el?.focus()
+  el?.scrollIntoView({ block: 'center' })
 }
 </script>
 
@@ -32,6 +45,7 @@ function send() {
     :validate-on="['blur']"
     class="space-y-4"
     @submit="send"
+    @error="onError"
   >
     <UFormField
       label="Naam"
@@ -101,5 +115,11 @@ function send() {
       block
       class="rounded-full"
     />
+    <p
+      role="status"
+      class="text-sm text-toned empty:hidden"
+    >
+      {{ status }}
+    </p>
   </UForm>
 </template>

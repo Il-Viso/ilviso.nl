@@ -31,7 +31,7 @@ Met de unieke MedCos IPL-ontharingsmethode behoren scheren, harsen, epileren en 
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over IPL ontharen" image="/images/behandelingen/medcos-ipl-ontharen.jpg" alt="Ontharen met MedCos IPL"}
+::faq{title="Veelgestelde vragen over IPL ontharen" image="/images/behandelingen/medcos-ipl-ontharen.jpg" alt="Handstuk van de MedCos IPL-SHR tijdens het ontharen"}
   :::faq-item{question="Wat is het voordeel van IPL ontharen?" open}
   Met IPL worden meerdere haren tegelijk behandeld. Daardoor is IPL ontharen een relatief kort proces en kunnen grote gebieden, zoals benen of rug, makkelijk worden behandeld. Bovendien wordt IPL ontharen als (relatief) pijnloos ervaren.
   :::
@@ -72,7 +72,7 @@ Hoe werkt definitief ontharen, is het pijnlijk en kan iedereen behandeld worden?
 button:
   label: Maak een afspraak
   to: /contact
-title: Maak een afspraak
+title: Klaar om aan je huid te werken?
 ---
 Samen werken we aan een mooiere en gezondere huid
 ::

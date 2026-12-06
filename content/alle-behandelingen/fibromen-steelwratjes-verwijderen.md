@@ -31,7 +31,7 @@ Steelwratjes (fibromen) zijn onschuldig, maar kunnen ontsierend zijn of irritere
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over steelwratjes" image="/images/behandelingen/fibromen-steelwratjes.jpg" alt="Huidoneffenheden en steelwratjes verwijderen"}
+::faq{title="Veelgestelde vragen over steelwratjes" image="/images/behandelingen/fibromen-steelwratjes.jpg" alt="Close-up van een ooglid met een kleine huidoneffenheid"}
   :::faq-item{question="Wat zijn steelwratjes?" open}
   Steelwratjes zijn goedaardige bindweefselgezwelletjes die een voorkeur hebben voor het gezicht (de oogleden), de hals, de oksels en de liezen. Ze zien eruit als slappe bobbeltjes op de huid, soms letterlijk op een steeltje. Meestal hebben ze dezelfde kleur als je huid of zijn ze lichtbruin. De medische naam is fibromen.
   :::
@@ -74,7 +74,7 @@ Steelwratjes (fibromen) zijn onschuldig, maar kunnen ontsierend zijn of irritere
 button:
   label: Maak een afspraak
   to: /contact
-title: Maak een afspraak
+title: Klaar om aan je huid te werken?
 ---
 Samen werken we aan een mooiere en gezondere huid
 ::

@@ -146,6 +146,20 @@ Colors from the old ilviso.nl site, defined in `main.css` (`@theme static`), map
 - Google reviews are copied by hand into `content/reviews.yml` (data collection `reviews`, editable in Studio): no API key, no scraping. Copy text verbatim, never translate, no owner replies. Never add made-up reviews.
 - `<NuxtImg sizes>`: always prefix with a breakpoint (`sm:100vw lg:50vw`). A bare `100vw` maps to a 1px screen in `@nuxt/image` 2.x and gives a 1–2px image.
 
+## Accessibility (WCAG 2.2 AA)
+
+Target is WCAG 2.2 AA (European Accessibility Act / EN 301 549). Keep these in place:
+- Skip link "Naar hoofdinhoud" in `app.vue` → `UMain id="main" tabindex="-1"` in `[...slug].vue`.
+- `html { scroll-padding-top }` in `main.css`: the sticky header never covers anchors or focused elements (2.4.11).
+- Focus rings: solid `outline-primary` (≥3:1), never a transparent `/25` variant.
+- Text colors: headings `text-primary` (viso-700). Brand `viso-600` fails on white for small text and on the `primary-200` highlighter. Rating stars `amber-600`.
+- White text on photos needs the dark fade (image-grid). Measure with a contrast checker when adding light photos.
+- Links with `target="_blank"` say so: `aria-label="… (opent in nieuw tabblad)"` or an `sr-only` span.
+- Hover/scale/translate animations only under `motion-safe:` (or `motion-reduce:transition-none`).
+- `alt` describes what the photo shows (who/what/action), not search terms. Decorative images (hero, image-grid tiles whose link already has a heading) get `alt=""`.
+- Videos with speech need captions (`<track>`); not done yet for `medcos-ipl-shr.mp4`.
+- Contact form: focus moves to the first error on submit; a `role="status"` line announces the mail app opening.
+
 ## Language
 
 **Dutch (`nl`) only.** All content, UI text, meta titles/descriptions and form labels are in Dutch. No i18n module, no multilingual routing.

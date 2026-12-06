@@ -10,7 +10,7 @@ defineProps<{
   <UContainer class="pt-12 lg:pt-16 text-center">
     <component
       :is="tag ?? 'h2'"
-      class="text-4xl sm:text-5xl lg:text-6xl text-primary-600 text-balance"
+      class="text-4xl sm:text-5xl lg:text-6xl text-primary text-balance"
     >
       <!-- Highlighter stroke behind the lower part of the words (replaces the old full-width pill).
            Inline + box-decoration-clone: it hugs the text and repeats on every line when the title wraps, so it works on every screen size. -->

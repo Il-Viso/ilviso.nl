@@ -22,7 +22,7 @@ const reviews = computed(() => {
   >
     <h2
       v-if="title"
-      class="mb-8 text-center text-4xl sm:text-5xl text-primary-600"
+      class="mb-8 text-center text-4xl sm:text-5xl text-primary"
     >
       {{ title }}
     </h2>
@@ -40,7 +40,7 @@ const reviews = computed(() => {
           <span
             v-for="n in 5"
             :key="n"
-            :class="n <= review.rating ? 'text-amber-400' : 'text-neutral-300'"
+            :class="n <= review.rating ? 'text-amber-600' : 'text-neutral-400'"
           >★</span>
         </p>
         <blockquote class="line-clamp-4 text-toned">

@@ -14,7 +14,7 @@ const euro = new Intl.NumberFormat('nl-NL', { style: 'currency', currency: 'EUR'
   <UContainer class="py-8 lg:py-12 max-w-5xl">
     <h2
       v-if="title"
-      class="mb-8 text-center text-4xl sm:text-5xl text-primary-600"
+      class="mb-8 text-center text-4xl sm:text-5xl text-primary"
     >
       {{ title }}
     </h2>

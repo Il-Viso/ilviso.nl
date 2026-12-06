@@ -13,7 +13,7 @@ defineProps<{
   <UContainer class="py-8 lg:py-12">
     <h2
       v-if="title"
-      class="mb-8 text-center text-4xl sm:text-5xl text-primary-600"
+      class="mb-8 text-center text-4xl sm:text-5xl text-primary"
     >
       {{ title }}
     </h2>
@@ -31,7 +31,7 @@ defineProps<{
         >
           <UIcon
             :name="item.icon"
-            class="size-10 text-primary transition-transform group-hover:scale-110"
+            class="size-10 text-primary motion-safe:transition-transform motion-safe:group-hover:scale-110"
           />
           <h3 class="font-medium leading-tight text-highlighted">
             {{ item.title }}

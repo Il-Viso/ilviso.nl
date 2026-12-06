@@ -3,7 +3,7 @@ title: Schoonheidsspecialist Purmerend
 description: Als schoonheidsspecialist in Purmerend laat ik je huid leven! Expert in anti-aging, huidverbetering, ontharing en permanente make-up.
 schemaType: WebPage
 seo:
-  title: "Schoonheidssalon & schoonheidsspecialist Purmerend"
+  title: Schoonheidssalon & schoonheidsspecialist Purmerend
   image: /images/schoonheidsspecialist-purmerend.webp
   keywords:
     - schoonheidsspecialist Purmerend
@@ -27,7 +27,7 @@ usps:
   - icon: i-lucide-heart-handshake
     label: Persoonlijke behandeling op maat
 image: /images/schoonheidsspecialist-purmerend.webp
-title: Stralende huid in één behandeling!
+title: Professionele huidverbetering in Purmerend
 ---
 Bij Il Viso combineer ik medische kennis met geavanceerde technologie voor huidverbetering, huidverjonging en langdurige haarreductie. Zo werken we samen aan een gezonde, stralende huid met blijvend resultaat.
 ::
@@ -79,31 +79,6 @@ items:
 ---
 ::
 
-::icon-tiles
----
-items:
-  - icon: i-lucide-sparkles
-    title: Huidverjonging en anti-aging
-    to: /huidverjonging-en-anti-aging
-  - icon: i-lucide-scan-face
-    title: Huidverbetering
-    to: /huidverbetering
-  - icon: i-lucide-zap
-    title: Permanente ontharing
-    to: /permanente-ontharing
-  - icon: i-lucide-brush
-    title: Permanente make-up
-    to: /alle-behandelingen/permanente-make-up
-  - icon: i-lucide-waves
-    title: HIFU facelifting
-    to: /alle-behandelingen/hifu-facelifting
-  - icon: i-lucide-flower-2
-    title: Klassieke behandelingen
-    to: /alle-behandelingen/beauty-behandelingen
-title: Waar kunnen we je bij helpen?
----
-::
-
 ::step-tiles{title="Zo werkt het"}
 ::
 
@@ -113,11 +88,12 @@ Persoonlijke huidzorg door Brenda Emelli
 
 ::rich-text
 ---
+image: /images/brenda-emelli.jpg
+alt: Brenda Emelli in haar schoonheidssalon in Purmerend
+imagePosition: right
 buttons:
   - label: Meer over Il Viso
     to: /over-il-viso
-alt: Brenda Emelli in haar schoonheidssalon in Purmerend
-image: /images/brenda-emelli.jpg
 ---
 Ik ben Brenda, gediplomeerd schoonheidsspecialiste. In mijn salon in Purmerend neem ik de tijd voor jou en je huid, zodat elke behandeling past bij jouw wensen.
 
@@ -128,4 +104,14 @@ Ik ben Brenda, gediplomeerd schoonheidsspecialiste. In mijn salon in Purmerend n
 ::
 
 ::review-tiles{link="https://maps.app.goo.gl/JDwv4ZHNze9hx5Gx5" title="Wat klanten zeggen"}
+::
+
+::cta-banner
+---
+button:
+  label: Maak een afspraak
+  to: /contact
+title: Klaar om aan je huid te werken?
+---
+Samen werken we aan een mooiere en gezondere huid
 ::

@@ -31,7 +31,7 @@ Altijd fris en verzorgd, op een natuurlijke manier. Permanente make-up verfraait
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over permanente make-up" image="/images/behandelingen/permanente-make-up.jpg" alt="Permanente make-up behandeling"}
+::faq{title="Veelgestelde vragen over permanente make-up" image="/images/behandelingen/permanente-make-up.jpg" alt="Permanente make-up: eyeliner wordt met een fijne naald langs de wimpers aangebracht"}
   :::faq-item{question="Wat is permanente make-up?" open}
   Permanente make-up is een behandeling waarbij pigment onder het huidoppervlak wordt ingebracht. Tot op zekere hoogte is het te vergelijken met een tatoeage, maar bij permanente make-up wordt het pigment minder diep in de huid aangebracht. Permanente make-up dient ter verfraaiing van wenkbrauwen, ogen en lippen.
   :::
@@ -68,7 +68,7 @@ Altijd fris en verzorgd, op een natuurlijke manier. Permanente make-up verfraait
 button:
   label: Maak een afspraak
   to: /contact
-title: Maak een afspraak
+title: Klaar om aan je huid te werken?
 ---
 Samen werken we aan een mooiere en gezondere huid
 ::

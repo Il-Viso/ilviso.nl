@@ -49,7 +49,10 @@ const treatmentsOpen = ref(false)
               :name="item.icon"
               class="size-5 shrink-0"
             />
-            <span class="max-w-60">{{ item.label }}</span>
+            <span class="max-w-60">{{ item.label }}<span
+              v-if="item.to.startsWith('http')"
+              class="sr-only"
+            > (opent in nieuw tabblad)</span></span>
           </ULink>
         </li>
       </ul>
@@ -123,7 +126,7 @@ const treatmentsOpen = ref(false)
             :key="social.to"
             :to="social.to"
             :icon="social.icon"
-            :aria-label="social.label"
+            :aria-label="`${social.label} (opent in nieuw tabblad)`"
             target="_blank"
             size="xl"
             class="rounded-full"

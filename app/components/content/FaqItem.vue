@@ -13,7 +13,7 @@ defineProps<{
     :open="open"
     class="group"
   >
-    <summary class="flex cursor-pointer list-none items-center gap-4 py-6 sm:py-7 [&::-webkit-details-marker]:hidden focus-visible:outline-3 focus-visible:outline-primary/25 rounded-md">
+    <summary class="flex cursor-pointer list-none items-center gap-4 py-6 sm:py-7 [&::-webkit-details-marker]:hidden focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary rounded-md">
       <h3 class="flex-1 text-base sm:text-lg font-semibold text-highlighted">
         {{ question }}
       </h3>

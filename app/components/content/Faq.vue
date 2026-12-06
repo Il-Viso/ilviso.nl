@@ -59,6 +59,7 @@ const whatsapp = computed(() => {
               :to="whatsapp"
               target="_blank"
               label="WhatsApp"
+              aria-label="WhatsApp (opent in nieuw tabblad)"
               icon="i-lucide-message-circle"
               variant="outline"
               class="rounded-full px-6 max-sm:flex-1 max-sm:justify-center"

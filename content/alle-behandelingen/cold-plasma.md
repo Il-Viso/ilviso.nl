@@ -37,7 +37,7 @@ CNC coldPLASMA is een gloednieuwe technologie voor het stimuleren van de regener
 ::video-embed{title="Video over de CNC coldPLASMA behandeling" youtube="dNQEZZHPfng" description="Uitleg van fabrikant CNC over cosmetisch coldPLASMA: wat plasma is en hoe het de huid behandelt (Engelstalig)." uploadDate="2017-09-12" lang="en"}
 ::
 
-::faq{title="Veelgestelde vragen over Cold Plasma" image="/images/behandelingen/cold-plasma.jpg" alt="CNC Skincare coldPLASMA behandeling"}
+::faq{title="Veelgestelde vragen over Cold Plasma" image="/images/behandelingen/cold-plasma.jpg" alt="Het Plasma Solution-apparaat van CNC Skincare met bijbehorende huidverzorging"}
   :::faq-item{question="Wat is plasma?" open}
   De meesten van ons denken dat materie drie toestanden heeft: vast, vloeibaar of gas. Er bestaat echter nog een vierde toestand: plasma. Plasma bevat atomen en moleculen in een "opgewonden staat" en genereert een ultrahoge energiefrequentie, die naar de huid kan worden geleid zonder de huid aan te raken. Omdat die energie met een hogere frequentie trilt dan laserlicht, heeft ze geen interactie met de huid, het bloed of het bindweefsel, zoals bij lasertherapie wel het geval is.
   :::
@@ -86,7 +86,7 @@ CNC coldPLASMA is een gloednieuwe technologie voor het stimuleren van de regener
 button:
   label: Maak een afspraak
   to: /contact
-title: Maak een afspraak
+title: Klaar om aan je huid te werken?
 ---
 Samen werken we aan een mooiere en gezondere huid
 ::

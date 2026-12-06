@@ -32,7 +32,7 @@ Deze peelingbehandeling is een doorbraak op het gebied van anti-aging en leidt t
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over de Carat Professional Peeling" image="/images/behandelingen/carat-professional-peeling.jpg" alt="Carat Professional Peeling behandeling"}
+::faq{title="Veelgestelde vragen over de Carat Professional Peeling" image="/images/behandelingen/carat-professional-peeling.jpg" alt="De Carat Professional Peeling wordt met een kwastje op het gezicht aangebracht"}
   :::faq-item{question="Hoe werkt de Carat Professional Peeling?" open}
   Deze combi-peel zorgt ervoor dat de huid zich in een periode van een week tot 10 dagen volledig vernieuwt. Dode cellagen worden verwijderd en maken plaats voor gezonde nieuwe cellen, die de huid haar helderheid en stevigheid teruggeven. Door die snelle vernieuwing kunnen fijne rimpeltjes, pigmentvlekjes, een grove structuur en zonschade snel verbeteren.
   :::
@@ -70,7 +70,7 @@ Deze peelingbehandeling is een doorbraak op het gebied van anti-aging en leidt t
 button:
   label: Maak een afspraak
   to: /contact
-title: Maak een afspraak
+title: Klaar om aan je huid te werken?
 ---
 Samen werken we aan een mooiere en gezondere huid
 ::

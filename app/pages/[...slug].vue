@@ -66,7 +66,12 @@ if (crumbs.value.length) {
 
 <template>
   <!-- No UContainer here: content components (app/components/content) set their own width, so the hero can go full-bleed -->
-  <UMain>
+  <!-- id + tabindex: target of the skip link in app.vue (focus moves here, no visible ring on the container) -->
+  <UMain
+    id="main"
+    tabindex="-1"
+    class="focus:outline-none"
+  >
     <UContainer
       v-if="crumbs.length"
       class="pt-4"

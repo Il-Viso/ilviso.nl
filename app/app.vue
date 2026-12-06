@@ -44,6 +44,11 @@ if (business.value) {
 <template>
   <UApp :locale="nl">
     <NuxtRouteAnnouncer />
+    <!-- Skip link (WCAG 2.4.1): first Tab stop, visible only on focus, jumps past header and menu -->
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-100 focus:rounded-full focus:bg-default focus:px-6 focus:py-3 focus:font-semibold focus:text-primary focus:shadow-lg focus:outline-2 focus:outline-offset-2 focus:outline-primary"
+    >Naar hoofdinhoud</a>
     <AppHeader />
     <NuxtPage />
     <AppFooter />

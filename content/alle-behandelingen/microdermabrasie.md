@@ -34,7 +34,7 @@ Drie huidverbeterende behandelingen in één: krachtig, veilig en zeer effectief
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over microdermabrasie" image="/images/microdermabrasie.jpg" alt="MedCos MicroSkinPolish behandeling"}
+::faq{title="Veelgestelde vragen over microdermabrasie" image="/images/microdermabrasie.jpg" alt="Microdermabrasie: het handstuk van de MicroSkinPolish glijdt over het voorhoofd"}
   :::faq-item{question="Wat is microdermabrasie?" open}
   Bij microdermabrasie worden met een speciale vacuümtechniek en steriele microkristallen laagjes oude en dode huidcellen weggehaald. Tegelijk wordt de aanmaak van collageen en elastine gestimuleerd. Bij Il Viso is microdermabrasie de eerste stap van de MedCos MicroSkinPolish, een 3-in-1 behandeling voor huidverbetering en huidverjonging.
   :::
@@ -69,7 +69,7 @@ Drie huidverbeterende behandelingen in één: krachtig, veilig en zeer effectief
 button:
   label: Maak een afspraak
   to: /contact
-title: Maak een afspraak
+title: Klaar om aan je huid te werken?
 ---
 Samen werken we aan een mooiere en gezondere huid
 ::

@@ -33,7 +33,7 @@ Il Viso werkt al 20 jaar met de MedCos IPL-methode.
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over IPL huidverjonging" image="/images/behandelingen/medcos-ipl-huidverjonging.jpg" alt="Huidverjonging met MedCos IPL"}
+::faq{title="Veelgestelde vragen over IPL huidverjonging" image="/images/behandelingen/medcos-ipl-huidverjonging.jpg" alt="Cliënte met beschermbril tijdens IPL-huidverjonging van de hals"}
   :::faq-item{question="Wat doet IPL huidverjonging?" open}
   IPL huidverjonging is een behandelkuur met lichtflitsen. De huid absorbeert de lichtpulsen en zet ze om in warmte. Die warmte-energie stimuleert de aanmaak van nieuwe huidcellen, collageen en elastine: de stoffen die je huid stevig en soepel houden en die vanaf je 25e afnemen.
 
@@ -76,7 +76,7 @@ Il Viso werkt al 20 jaar met de MedCos IPL-methode.
 button:
   label: Maak een afspraak
   to: /contact
-title: Maak een afspraak
+title: Klaar om aan je huid te werken?
 ---
 Samen werken we aan een mooiere en gezondere huid
 ::

@@ -32,7 +32,7 @@ Een goed verzorgd uiterlijk straalt gezondheid en vitaliteit uit. Je zit beter i
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over klassieke behandelingen" image="/images/behandelingen/klassieke-behandelingen.jpg" alt="Klassieke schoonheidsbehandeling bij Il Viso"}
+::faq{title="Veelgestelde vragen over klassieke behandelingen" image="/images/behandelingen/klassieke-behandelingen.jpg" alt="Een gezichtsmasker wordt met een spatel verwijderd"}
   :::faq-item{question="Welke klassieke gezichtsbehandelingen zijn er?" open}
   - **Reinigingsbehandeling:** reiniging, dieptereiniging, borstelapparaat, vaposone (waterdamp), verwijderen van onzuiverheden, masker, dagcrème.
   - **Basisbehandeling:** reiniging, epileren, dieptereiniging, borstelapparaat, vaposone (waterdamp), gezichtsmassage, masker, dagcrème.
@@ -68,7 +68,7 @@ Een goed verzorgd uiterlijk straalt gezondheid en vitaliteit uit. Je zit beter i
 button:
   label: Maak een afspraak
   to: /contact
-title: Maak een afspraak
+title: Klaar om aan je huid te werken?
 ---
 Samen werken we aan een mooiere en gezondere huid
 ::

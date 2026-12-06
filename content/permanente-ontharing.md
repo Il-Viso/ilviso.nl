@@ -31,7 +31,7 @@ Ben je klaar met scheren, epileren of harsen? De MedCos IPL-SHR methode maakt de
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over permanente laser ontharing" image="/images/behandelingen/laser-ontharing-behandeling.webp" alt="Laser ontharen Purmerend, definitief ontharen"}
+::faq{title="Veelgestelde vragen over permanente laser ontharing" image="/images/behandelingen/laser-ontharing-behandeling.webp" alt="Cliënte met beschermbril tijdens het ontharen van de oksel"}
   :::faq-item{question="Hoe werkt permanente ontharing met IPL?" open}
   Haar bevat pigment (melanine) dat licht absorbeert en omzet in warmte. Het pigment geleidt die warmte naar de haarwortel, die daardoor wordt vernietigd. Daar kan geen nieuwe haar meer uit groeien. Omdat haar in fasen groeit, zijn meerdere sessies nodig voor een optimaal resultaat.
   :::

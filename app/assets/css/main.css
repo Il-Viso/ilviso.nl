@@ -114,6 +114,11 @@
   --ui-header-height: 4rem;
 }
 
+/* Sticky header (WCAG 2.4.11 focus not obscured): anchor jumps and Tab-scrolling stop below it */
+html {
+  scroll-padding-top: calc(var(--ui-header-height) + 1rem);
+}
+
 /* Desktop header = one 6rem row: logo, menu, phone (app/components/AppHeader.vue) */
 @media (width >= 64rem) {
   :root {

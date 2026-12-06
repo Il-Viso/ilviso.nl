@@ -52,12 +52,12 @@ useSchemaOrg(props.items.map(item => ({
             :sizes="columns === 2 ? 'sm:100vw lg:50vw xl:500px' : 'sm:100vw lg:50vw xl:400px'"
             format="webp"
             loading="lazy"
-            class="w-full transition-transform duration-500 group-hover:scale-105"
+            class="w-full motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-105"
           />
           <!-- Dark fade behind the title: white text stays readable on light photos too -->
           <div
             aria-hidden="true"
-            class="absolute inset-x-0 top-0 h-2/5 bg-linear-to-b from-black/55 to-black/0"
+            class="absolute inset-x-0 top-0 h-1/2 bg-linear-to-b from-black/70 via-black/50 via-60% to-black/0"
           />
           <!-- Text sits on a photo, so white + shadow instead of a theme token -->
           <div

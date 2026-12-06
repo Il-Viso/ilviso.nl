@@ -19,7 +19,7 @@ Huidverbetering
 
 ::rich-text
 ---
-alt: Acné en huidverbetering
+alt: "Illustratie: gave huid naast een huid met acné"
 buttons:
   - label: Afspraak maken
     to: /contact
@@ -68,7 +68,7 @@ Tijdens het persoonlijke consultgesprek ontvangt u een advies over de huidbehand
 button:
   label: Maak een afspraak
   to: /contact
-title: Maak een afspraak
+title: Klaar om aan je huid te werken?
 ---
 Samen werken we aan een mooiere en gezondere huid
 ::

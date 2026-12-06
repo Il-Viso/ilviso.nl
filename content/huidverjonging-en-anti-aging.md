@@ -24,7 +24,7 @@ buttons:
     to: /contact
   - label: Tarieven
     to: /tarieven
-alt: Huidverjonging en anti-aging
+alt: "Behandeling van het gezicht met het IPL-handstuk; de cliënte draagt een beschermbril"
 image: /images/behandelingen/huidverjonging-anti-aging.jpg
 priority: true
 ---
@@ -61,7 +61,7 @@ Huidveroudering is een natuurlijk proces dat al rond uw 25e jaar begint. Door le
 button:
   label: Maak een afspraak
   to: /contact
-title: Maak een afspraak
+title: Klaar om aan je huid te werken?
 ---
 Samen werken we aan een mooiere en gezondere huid
 ::

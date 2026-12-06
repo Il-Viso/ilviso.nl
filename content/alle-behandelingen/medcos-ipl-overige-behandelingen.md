@@ -31,7 +31,7 @@ Heb je last van verwijde bloedvaatjes in het gezicht of op de benen, of van oude
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over couperose en pigmentatie" image="/images/behandelingen/huidverjonging-anti-aging.jpg" alt="Couperose en pigmentatie behandelen met MedCos IPL"}
+::faq{title="Veelgestelde vragen over couperose en pigmentatie" image="/images/behandelingen/huidverjonging-anti-aging.jpg" alt="Behandeling van het gezicht met het IPL-handstuk; de cliënte draagt een beschermbril"}
   :::faq-item{question="Hoe werkt IPL bij couperose en spider naevi?" open}
   Lichtpulsen worden omgezet in warmte-energie, die de verwijde vaatjes selectief vernietigt. Zo verminderen of verdwijnen couperose en spider naevi, in het gezicht en op de benen.
   :::
@@ -70,7 +70,7 @@ items:
 button:
   label: Maak een afspraak
   to: /contact
-title: Maak een afspraak
+title: Klaar om aan je huid te werken?
 ---
 Samen werken we aan een mooiere en gezondere huid
 ::

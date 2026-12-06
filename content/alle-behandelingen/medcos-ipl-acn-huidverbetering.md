@@ -32,7 +32,7 @@ Acné is een huidaandoening waar vrijwel iedereen in de puberteit last van krijg
 ::trust-bar
 ::
 
-::faq{title="Veelgestelde vragen over IPL acnébehandeling" image="/images/behandelingen/acne-behandeling.png" alt="Acné behandeling met MedCos IPL"}
+::faq{title="Veelgestelde vragen over IPL acnébehandeling" image="/images/behandelingen/acne-behandeling.png" alt="Illustratie: gave huid naast een huid met acné"}
   :::faq-item{question="Wat is de oorzaak van acne?" open}
   Acne is een chronisch ontstekingsproces van het haarzakje en de talgklier, dat onder andere door hormonen wordt beïnvloed. Onder invloed van hormonen worden de talgklieren groter en produceren ze meer huidsmeer. De talg wordt ook dikker en kan moeilijker naar de huid worden afgevoerd, waardoor talgklieren verstopt raken. Bacteriën in de talgklier zetten de talg om in vrije vetzuren, die door de wand van de verstopte talgklier dringen en een ontsteking veroorzaken.
   :::
@@ -65,7 +65,7 @@ Acné is een huidaandoening waar vrijwel iedereen in de puberteit last van krijg
 button:
   label: Maak een afspraak
   to: /contact
-title: Maak een afspraak
+title: Klaar om aan je huid te werken?
 ---
 Samen werken we aan een mooiere en gezondere huid
 ::
