@@ -20,11 +20,11 @@ trust:
     label: Persoonlijke behandeling op maat
 visitSteps:
   - title: Intake
-    text: We starten met een intakegesprek en huidanalyse om jouw wensen en huidbehoeften in kaart te brengen.
+    text: We beginnen met een gesprek en kijken samen goed naar je huid. Wat wil jij bereiken?
   - title: Persoonlijk behandelplan
-    text: Je ontvangt een op maat gemaakt plan met passende behandelingen en advies voor thuis.
+    text: Je krijgt een plan dat past bij jouw huid, met tips voor thuis.
   - title: Behandeling & nazorg
-    text: We voeren de behandeling uit en begeleiden je voor het beste en langdurige resultaat.
+    text: Ik behandel je en help je ook daarna, voor een mooi resultaat dat blijft.
 email: info@ilviso.nl
 address:
   streetAddress: Hunzebos 21

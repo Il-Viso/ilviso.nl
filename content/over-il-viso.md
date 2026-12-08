@@ -29,16 +29,18 @@ image: /images/brenda-emelli.jpg
 ---
 ### Gediplomeerd schoonheidsspecialiste in Purmerend
 
-Vanuit mijn Schoonheidssalon Il Viso in Purmerend behandel ik op afspraak en werk volgens het hygiëne eisen protocol van de GGD. Hiernaast ben ik lid van de Algemene Nederlandse Branche Organisatie Schoonheidsverzorging (ANBOS), een brancheorganisatie voor schoonheidsspecialisten in Nederland. Deze organisatie accepteert alleen schoonheidsspecialisten met erkende vakdiploma’s, die aan de hoogste eisen voldoen. Een zekerheid voor u.
+Ik ben Brenda Emelli. Sinds 1990 heb ik mijn eigen salon: Il Viso in Purmerend. Ik werk op afspraak, dus ik heb echt de tijd voor jou.
 
-Persoonlijke aandacht staat bij mij voorop! Ik neem de tijd voor u, zodat ik op basis van uw persoonlijke wensen een afgestemde behandeling kan geven met een mooi resultaat.
+Ik ben lid van de ANBOS, de brancheorganisatie voor schoonheidsspecialisten. De ANBOS laat alleen specialisten toe met een erkend diploma. En ik werk volgens de hygiëne-eisen van de GGD. Zo weet je zeker dat je in goede handen bent.
 
-Gespecialiseerd in huidverbetering en huidverjonging:
+Ik ben gespecialiseerd in huidverbetering en huidverjonging:
 
-- Voor een jongere, gladdere en stralende huid met een frisse teint
-- Met de allernieuwste apparatuur voor een groots en zichtbaar effect
-- Professioneel, hygiënisch en volgens de allerlaatste updates en technieken
-- Non-invasief, pijnloos, snel herstel met mooie resultaten
+- Voor een jongere, gladdere en stralende huid
+- Met de nieuwste apparatuur, voor resultaat dat je ziet
+- Professioneel en hygiënisch
+- Zonder snijden, vrijwel pijnloos en snel hersteld
+
+Twijfel je nog, of vind je het een beetje spannend? Vertel me gewoon wat je dwarszit. Samen kijken we wat bij jou past.
 ::
 
 ::cta-banner
@@ -46,7 +48,7 @@ Gespecialiseerd in huidverbetering en huidverjonging:
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

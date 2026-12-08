@@ -29,7 +29,7 @@ usps:
 image: /images/schoonheidsspecialist-purmerend.webp
 title: Professionele huidverbetering in Purmerend
 ---
-Bij Il Viso combineer ik medische kennis met geavanceerde technologie voor huidverbetering, huidverjonging en langdurige haarreductie. Zo werken we samen aan een gezonde, stralende huid met blijvend resultaat.
+Wil je een gladdere, frissere huid? Of ben je klaar met ongewenste haren? Ik help je met moderne apparatuur en veel persoonlijke aandacht. Voor een resultaat dat je ziet en dat blijft.
 ::
 
 ::page-title
@@ -37,9 +37,9 @@ Specialiste in anti-aging behandelingen
 ::
 
 ::rich-text{lead}
-Je huid weerspiegelt hoe je je voelt. Ze beschermt je, voert afvalstoffen af en helpt je lichaamstemperatuur te regelen. Een gezonde huid draagt dus direct bij aan je welbevinden.
+Je huid laat zien hoe je je voelt. Voel je je goed in je huid, dan straal je dat uit.
 
-Il Viso in Purmerend is gespecialiseerd in anti-aging, huidverbetering, klassieke behandelingen, [permanente laser ontharing](/permanente-ontharing) en [permanente make-up](/alle-behandelingen/permanente-make-up). Met geavanceerde apparatuur en persoonlijke aandacht werken we samen naar het resultaat dat bij jou past.
+Il Viso in Purmerend is gespecialiseerd in anti-aging, huidverbetering, klassieke behandelingen, [permanente laser ontharing](/permanente-ontharing) en [permanente make-up](/alle-behandelingen/permanente-make-up). Vind je het spannend om hulp te vragen voor je huid of haargroei? Dat is heel normaal. Je bent welkom, zonder oordeel.
 ::
 
 ::image-grid
@@ -100,6 +100,7 @@ buttons:
 ---
 Ik ben Brenda, gediplomeerd schoonheidsspecialiste. In mijn salon in Purmerend neem ik de tijd voor jou en je huid, zodat elke behandeling past bij jouw wensen.
 
+- Al sinds 1990 een eigen salon
 - Gediplomeerd en lid van brancheorganisatie ANBOS
 - Werkt volgens het hygiëneprotocol van de GGD
 - Persoonlijke aandacht, behandeling op afspraak
@@ -114,7 +115,7 @@ Ik ben Brenda, gediplomeerd schoonheidsspecialiste. In mijn salon in Purmerend n
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

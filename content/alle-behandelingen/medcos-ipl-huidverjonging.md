@@ -25,7 +25,7 @@ buttons:
     to: /tarieven
 lead: true
 ---
-Vanaf je 25e begint je huid collageen te verliezen, wat resulteert in rimpels en huidverslapping. De MedCos IPL-SHR stimuleert de aanmaak van collageen en elastine, waardoor je huid zichtbaar jonger en vitaler wordt.
+Vanaf je 25e maakt je huid steeds minder collageen aan. Je krijgt fijne lijntjes en je huid wordt slapper. De MedCos IPL-SHR werkt met zachte lichtflitsen. Die zetten je huid aan om weer collageen en elastine te maken. Je huid wordt steviger, gladder en frisser, zonder naalden of snijden. Een behandeling duurt maar 10 tot 15 minuten.
 
 Il Viso werkt al 20 jaar met de MedCos IPL-methode.
 ::
@@ -35,7 +35,7 @@ Il Viso werkt al 20 jaar met de MedCos IPL-methode.
 
 ::faq{title="Veelgestelde vragen over IPL huidverjonging" image="/images/behandelingen/medcos-ipl-huidverjonging.jpg" alt="Cliënte met beschermbril tijdens IPL-huidverjonging van de hals"}
   :::faq-item{question="Wat doet IPL huidverjonging?" open}
-  IPL huidverjonging is een behandelkuur met lichtflitsen. De huid absorbeert de lichtpulsen en zet ze om in warmte. Die warmte-energie stimuleert de aanmaak van nieuwe huidcellen, collageen en elastine: de stoffen die je huid stevig en soepel houden en die vanaf je 25e afnemen.
+  IPL huidverjonging is een kuur met lichtflitsen. Je huid vangt het licht op en maakt er warmte van. Die warmte zorgt voor nieuwe huidcellen, collageen en elastine. Dat zijn de stoffen die je huid stevig en soepel houden.
 
   Het resultaat: poriën worden kleiner, fijne lijntjes vervagen en je huid ziet er frisser, gladder en jeugdiger uit.
   :::
@@ -76,7 +76,7 @@ Il Viso werkt al 20 jaar met de MedCos IPL-methode.
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

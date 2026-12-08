@@ -12,7 +12,7 @@ seo:
     - schoonheidsspecialist Hunzebos
 ---
 
-::page-title{subtitle="Geef uw huid de verzorging die het verdient!" tag="h1"}
+::page-title{subtitle="Bel, mail of stuur een bericht. Ik denk graag met je mee." tag="h1"}
 Maak vandaag nog een afspraak
 ::
 

@@ -26,7 +26,7 @@ buttons:
     to: /tarieven
 lead: true
 ---
-Deze peelingbehandeling is een doorbraak op het gebied van anti-aging en leidt tot een duidelijke verbetering in huidverjonging. Carat Professional Peeling vernieuwt je huid volledig in 10 dagen!
+Wil je minder rimpels, minder vlekjes of een gladdere huid? De Carat Professional Peeling haalt oude, dode huidlaagjes weg. In 7 tot 10 dagen maakt je huid een nieuwe, frisse laag. Het resultaat: een gladdere, strakkere en stralende huid. Ik stem de peeling af op jouw huid, zodat de behandeling veilig is.
 ::
 
 ::trust-bar
@@ -34,7 +34,7 @@ Deze peelingbehandeling is een doorbraak op het gebied van anti-aging en leidt t
 
 ::faq{alt="De Carat Professional Peeling wordt met een kwastje op het gezicht aangebracht" image="/images/behandelingen/carat-professional-peeling.jpg" title="Veelgestelde vragen over de Carat Professional Peeling"}
   :::faq-item{question="Hoe werkt de Carat Professional Peeling?" open}
-  Deze combi-peel zorgt ervoor dat de huid zich in een periode van een week tot 10 dagen volledig vernieuwt. Dode cellagen worden verwijderd en maken plaats voor gezonde nieuwe cellen, die de huid haar helderheid en stevigheid teruggeven. Door die snelle vernieuwing kunnen fijne rimpeltjes, pigmentvlekjes, een grove structuur en zonschade snel verbeteren.
+  De peeling haalt de dode huidcellen weg. Daaronder komen gezonde, nieuwe cellen. Zo vernieuwt je huid zich in een week tot 10 dagen helemaal. Je huid wordt helderder en steviger. Fijne rimpeltjes, pigmentvlekjes, een grove huid en zonschade worden snel minder.
   :::
 
   :::faq-item{question="Voor welke huidproblemen is de peeling geschikt?"}
@@ -51,7 +51,7 @@ Deze peelingbehandeling is een doorbraak op het gebied van anti-aging en leidt t
   :::
 
   :::faq-item{question="Is een peeling veilig?"}
-  Ja. Tijdens de behandeling worden diverse unieke peelingstoffen gebruikt. Daardoor kan de getrainde specialist het peelingproces volledig controleren en de peeling veilig uitvoeren.
+  Ja. De peeling bevat verschillende werkstoffen. Daardoor kan ik precies bepalen hoe sterk de peeling werkt. Zo blijft de behandeling veilig voor jouw huid.
   :::
 
   :::faq-item{question="Wat kost een peeling?"}
@@ -70,7 +70,7 @@ Deze peelingbehandeling is een doorbraak op het gebied van anti-aging en leidt t
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

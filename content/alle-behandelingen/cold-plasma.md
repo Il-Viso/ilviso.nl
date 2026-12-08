@@ -26,9 +26,7 @@ buttons:
     to: /tarieven
 lead: true
 ---
-**CNC Skincare coldPLASMA. Een revolutie in huidverbetering.**
-
-CNC coldPLASMA is een gloednieuwe technologie voor het stimuleren van de regeneratie van de huid. Geef je huid de energie en frisheid terug, voor een snel en effectief resultaat!
+Last van puistjes, rode vaatjes, vlekjes of een vermoeide huid? CNC Skincare coldPLASMA geeft je huid nieuwe energie. Het remt bacteriën en ontstekingen en zet je huid aan tot herstel. Het apparaat raakt je huid daarbij niet aan. Het resultaat zie je snel: een schonere, frissere en gladdere huid.
 ::
 
 ::trust-bar
@@ -39,7 +37,7 @@ CNC coldPLASMA is een gloednieuwe technologie voor het stimuleren van de regener
 
 ::faq{title="Veelgestelde vragen over Cold Plasma" image="/images/behandelingen/cold-plasma.jpg" alt="Het Plasma Solution-apparaat van CNC Skincare met bijbehorende huidverzorging"}
   :::faq-item{question="Wat is plasma?" open}
-  De meesten van ons denken dat materie drie toestanden heeft: vast, vloeibaar of gas. Er bestaat echter nog een vierde toestand: plasma. Plasma bevat atomen en moleculen in een "opgewonden staat" en genereert een ultrahoge energiefrequentie, die naar de huid kan worden geleid zonder de huid aan te raken. Omdat die energie met een hogere frequentie trilt dan laserlicht, heeft ze geen interactie met de huid, het bloed of het bindweefsel, zoals bij lasertherapie wel het geval is.
+  Je kent vast, vloeibaar en gas. Plasma is de vierde vorm: een gas vol energie. Bij een Cold Plasma behandeling gaat die energie naar je huid, zonder dat het apparaat je huid raakt. Anders dan bij een laser gaat de energie niet in je huid, je bloed of je bindweefsel.
   :::
 
   :::faq-item{question="Wat kun je met een Cold Plasma behandeling bereiken?"}
@@ -55,19 +53,19 @@ CNC coldPLASMA is een gloednieuwe technologie voor het stimuleren van de regener
   :::
 
   :::faq-item{question="Helpt Cold Plasma tegen acne?"}
-  Ja. Met plasma-energie wordt de huid diep gereinigd, de talgproductie gereguleerd en worden acnebacteriën bestreden. Het vermindert actieve acne en onzuiverheden, verkleint poriën en stimuleert de huidvernieuwing voor een gladde, egale huid. Plasma pakt zowel actieve acne als acnelittekens aan, zonder medicatie.
+  Ja. Plasma reinigt je huid diep, remt de aanmaak van huidvet (talg) en bestrijdt de acnebacterie. Puistjes en onzuiverheden worden minder, poriën kleiner en je huid wordt gladder. Het helpt bij acné én bij acnélittekens, zonder medicijnen.
   :::
 
   :::faq-item{question="Welke cosmetische behandelingen zijn mogelijk met Cold Plasma?"}
-  - Seborroïsche huid die vatbaar is voor acne: antibacterieel, sterke kiemvermindering, ontstekingsremmend.
-  - Zuurstof in het weefsel: bevordert collageen en elastine en celmigratie.
-  - Verfijning van de huidtextuur: verwijdering van vuildeeltjes en residuen.
-  - Betere opname van actieve ingrediënten.
-  - Snelle resultaten bij mycosen en schimmelinfecties van huid en nagels: kiemdodende werking.
+  - Vette huid die snel puistjes krijgt: remt bacteriën en ontstekingen.
+  - Meer zuurstof in de huid: helpt bij de aanmaak van collageen en elastine.
+  - Een fijnere huid: vuil en resten worden verwijderd.
+  - Je huid neemt crèmes en serums beter op.
+  - Schimmel op huid en nagels: doodt bacteriën en schimmels, met snel resultaat.
   :::
 
   :::faq-item{question="Is Cold Plasma veilig?"}
-  Volgens de huidige stand van het onderzoek is coldPLASMA vrij van bijwerkingen. Plasma wordt al vele jaren succesvol toegepast in de medische wereld, bijvoorbeeld om de genezing van wonden te versnellen en herpesinfecties te verminderen.
+  Ja. Volgens het onderzoek tot nu toe heeft coldPLASMA geen bijwerkingen. Ziekenhuizen en artsen gebruiken plasma al vele jaren, bijvoorbeeld om wonden sneller te laten genezen en herpes te verminderen.
   :::
 
   :::faq-item{question="Wat kost een Cold Plasma behandeling?"}
@@ -86,7 +84,7 @@ CNC coldPLASMA is een gloednieuwe technologie voor het stimuleren van de regener
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

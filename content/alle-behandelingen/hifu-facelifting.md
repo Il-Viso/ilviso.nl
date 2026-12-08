@@ -26,9 +26,9 @@ buttons:
     to: /tarieven
 lead: true
 ---
-HIFU is de natuurlijke facelift zonder snijden en zonder downtime. Gerichte ultrasone energie verstevigt en lift de huid van binnenuit, zonder operatie, naalden of injecties.
+Wil je een strakkere kaaklijn, minder hangende huid of minder rimpels, zonder operatie? HIFU is een natuurlijke facelift zonder snijden, naalden of injecties. Gericht ultrageluid verwarmt de diepe lagen van je huid. Daardoor trekt je huid strakker en maakt ze nieuw collageen aan.
 
-HIFU biedt na de eerste behandeling direct zichtbaar resultaat, afhankelijk van de conditie en herstelcapaciteit van de huid.
+Vaak zie je direct na de eerste behandeling resultaat. Daarna wordt je huid nog steviger. Je kunt meteen weer verder met je dag.
 ::
 
 ::trust-bar
@@ -36,11 +36,11 @@ HIFU biedt na de eerste behandeling direct zichtbaar resultaat, afhankelijk van 
 
 ::faq{alt="Het HIFU-handstuk wordt langs de kaaklijn bewogen" image="/images/behandelingen/hifu-facelifting.jpg" title="Veelgestelde vragen over HIFU"}
   :::faq-item{question="Wat is HIFU?" open}
-  HIFU staat voor High Intensity Focused Ultrasound: gerichte ultrasone energie. De techniek werkt op drie verschillende dieptes in de huid: de epidermis, de dermis en de fibromusculaire huidlaag. Die laatste heet ook wel de SMAS-laag, het onderhuidse bindweefsel dat verantwoordelijk is voor de stevigheid van de huid. Dit is ook de huidlaag waarin de chirurg zou snijden tijdens een facelift.
+  HIFU staat voor High Intensity Focused Ultrasound: gericht ultrageluid. Het werkt op drie diepten in je huid. De diepste laag heet de SMAS-laag. Die houdt je huid stevig. Bij een facelift met een operatie snijdt de chirurg in deze laag. HIFU bereikt hem zonder snijden.
   :::
 
   :::faq-item{question="Hoe werkt een HIFU facelift?"}
-  HIFU verwarmt de diepe SMAS-laag, met als resultaat een onmiddellijke lifting en verstrakking van de huid. Door de geluidsgolven en de warmte neemt de productie van collageen in de huidlagen toe. Daardoor wordt de huid strakker en elastischer, en kan bij goed onderhoud en herhaalbehandelingen op lange termijn een blijvend verstevigend effect ontstaan.
+  HIFU verwarmt de diepe SMAS-laag. Daardoor trekt je huid meteen strakker. De warmte zorgt ook dat je huid meer collageen aanmaakt. Zo wordt je huid strakker en soepeler. Met onderhoud en herhaalbehandelingen blijft je huid ook op lange termijn steviger.
   :::
 
   :::faq-item{question="Voor wie is HIFU geschikt?"}
@@ -86,7 +86,7 @@ HIFU biedt na de eerste behandeling direct zichtbaar resultaat, afhankelijk van 
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

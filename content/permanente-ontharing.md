@@ -25,7 +25,9 @@ buttons:
     to: /tarieven
 lead: true
 ---
-Ben je klaar met scheren, epileren of harsen? De MedCos IPL-SHR methode maakt definitief ontharen eenvoudig en snel. Geschikt voor elk lichaamsdeel en vrijwel pijnloos: de lichtpulsen vernietigen de haarzakjes, zodat haren niet meer terug groeien.
+Ben je klaar met scheren, epileren of harsen? Met de MedCos IPL-SHR onthaar je snel en blijvend, op elk deel van je lichaam. Lichtflitsen maken de haarwortel kapot. Na de kuur is 80 tot 90% van de haren weg, en het is vrijwel pijnloos.
+
+Schaam je je voor haargroei op je gezicht, buik, billen of bikinilijn? Dat is niet nodig, het komt heel veel voor. Ik behandel je discreet en met respect.
 ::
 
 ::trust-bar
@@ -33,19 +35,19 @@ Ben je klaar met scheren, epileren of harsen? De MedCos IPL-SHR methode maakt de
 
 ::faq{alt="Cliënte met beschermbril tijdens het ontharen van de oksel" image="/images/behandelingen/laser-ontharing-behandeling.webp" title="Veelgestelde vragen over permanente laser ontharing"}
   :::faq-item{question="Hoe werkt permanente ontharing met IPL?" open}
-  Haar bevat pigment (melanine) dat licht absorbeert en omzet in warmte. Het pigment geleidt die warmte naar de haarwortel, die daardoor wordt vernietigd. Daar kan geen nieuwe haar meer uit groeien. Omdat haar in fasen groeit, zijn meerdere sessies nodig voor een optimaal resultaat.
+  Een haar bevat kleurstof (pigment). Die vangt het licht op en maakt er warmte van. De warmte gaat naar de haarwortel en maakt die kapot. Daar groeit geen nieuwe haar meer uit. Je haren groeien niet allemaal tegelijk. Daarom heb je meerdere behandelingen nodig.
   :::
 
   :::faq-item{question="Wat zijn de voordelen van laser ontharing?"}
   - Nooit meer scheren of stoppels.
   - Haarreductie tot wel 90% na gemiddeld 8 behandelingen.
   - Geschikt voor elk deel van het lichaam.
-  - Sneller dan traditionele systemen.
+  - Snel klaar: meerdere haren tegelijk.
   - Vrijwel pijnloos.
   :::
 
   :::faq-item{question="Wat is MedCos IPL-SHR?"}
-  De MedCos IPL-SHR is het apparaat waarmee Il Viso ontharingsbehandelingen uitvoert. Het biedt veelzijdige oplossingen voor huid- en ontharingsproblemen: naast ongewenste haargroei ook acné, pigmentatie, couperose en huidveroudering. De behandelmethode is veilig, vrijwel pijnloos en levert indrukwekkende resultaten.
+  De MedCos IPL-SHR is het apparaat waarmee Il Viso onthaart. Het werkt met lichtflitsen. Met hetzelfde apparaat behandelen we ook acné, pigmentvlekken, rode vaatjes (couperose) en huidveroudering. De behandeling is veilig en vrijwel pijnloos.
   :::
 
   :::faq-item{question="Hoeveel behandelingen zijn nodig?"}
@@ -63,7 +65,7 @@ Ben je klaar met scheren, epileren of harsen? De MedCos IPL-SHR methode maakt de
   :::
 
   :::faq-item{question="Kan iedereen behandeld worden met MedCos IPL?"}
-  Ongewenste haargroei kan overal op het lichaam worden behandeld. Ideaal is een lichte huid met donkere haren. Blonde, rode en grijze haren bevatten nauwelijks pigment en zijn daarom vaak niet te behandelen. Mensen met een donker getinte huid (huidtype VI) of een zongebruinde huid kunnen niet worden behandeld, omdat de huid dan te veel pigment bevat.
+  Haren kunnen overal op je lichaam worden behandeld. Het werkt het best bij een lichte huid met donkere haren. Blonde, rode en grijze haren hebben bijna geen kleurstof. Die zijn daarom vaak niet te behandelen. Een heel donkere huid (huidtype VI) of een gebruinde huid kan ook niet: dan zit er te veel kleurstof in de huid. Twijfel je? Ik kijk het graag voor je na.
   :::
 
   :::faq-item{question="Is laser ontharen pijnlijk?"}

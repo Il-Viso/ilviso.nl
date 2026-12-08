@@ -25,7 +25,7 @@ buttons:
     to: /tarieven
 lead: true
 ---
-Steelwratjes (fibromen) zijn onschuldig, maar kunnen ontsierend zijn of irriteren. Bij Il Viso laat je ze verwijderen met elektrocoagulatie, en bij de meeste mensen volstaat één behandeling.
+Kleine, zachte bobbeltjes op je oogleden, hals, oksels of liezen? Dat zijn vaak steelwratjes (fibromen). Ze zijn onschuldig, maar kunnen storen of irriteren. Ze komen heel veel voor, dus je hoeft je niet te schamen. Ik verwijder ze snel en veilig met elektrocoagulatie. Meestal is één behandeling genoeg.
 ::
 
 ::trust-bar
@@ -33,7 +33,7 @@ Steelwratjes (fibromen) zijn onschuldig, maar kunnen ontsierend zijn of irritere
 
 ::faq{alt="Close-up van een ooglid met een kleine huidoneffenheid" image="/images/behandelingen/fibromen-steelwratjes.jpg" title="Veelgestelde vragen over steelwratjes"}
   :::faq-item{question="Wat zijn steelwratjes?" open}
-  Steelwratjes zijn goedaardige bindweefselgezwelletjes die een voorkeur hebben voor het gezicht (de oogleden), de hals, de oksels en de liezen. Ze zien eruit als slappe bobbeltjes op de huid, soms letterlijk op een steeltje. Meestal hebben ze dezelfde kleur als je huid of zijn ze lichtbruin. De medische naam is fibromen.
+  Steelwratjes zijn onschuldige bobbeltjes van bindweefsel. Ze zitten vaak op de oogleden, de hals, de oksels en de liezen. Ze zien eruit als slappe bobbeltjes op de huid, soms letterlijk op een steeltje. Meestal hebben ze dezelfde kleur als je huid of zijn ze lichtbruin. De medische naam is fibromen.
   :::
 
   :::faq-item{question="Zijn steelwratjes echte wratten?"}
@@ -55,7 +55,7 @@ Steelwratjes (fibromen) zijn onschuldig, maar kunnen ontsierend zijn of irritere
   :::
 
   :::faq-item{question="Hoe worden steelwratjes verwijderd?"}
-  Bij Il Viso worden steelwratjes verwijderd met elektrocoagulatie. Bij de meeste mensen volstaat één behandeling. Ben je gevoelig voor steelwratjes, dan kan het nodig zijn de behandeling later te herhalen.
+  Bij Il Viso verwijderen we steelwratjes met elektrocoagulatie: een kleine, gerichte elektrische stroom. Bij de meeste mensen is één behandeling genoeg. Ben je gevoelig voor steelwratjes, dan kan het nodig zijn de behandeling later te herhalen.
   :::
 
   :::faq-item{question="Wat kost het verwijderen van steelwratjes?"}
@@ -74,7 +74,7 @@ Steelwratjes (fibromen) zijn onschuldig, maar kunnen ontsierend zijn of irritere
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

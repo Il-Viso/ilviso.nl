@@ -25,9 +25,14 @@ buttons:
     to: /tarieven
 lead: true
 ---
-Met de MedCos IPL-SHR behandelen we verschillende huidwensen met één apparaat. Het werkt met zachte lichtflitsen die in de huid worden omgezet in warmte. Zo kunnen we ongewenste haren definitief verwijderen, de aanmaak van collageen stimuleren voor een frissere, jongere huid, acné kalmeren en rode vaatjes en pigmentvlekken laten vervagen.
+De MedCos IPL-SHR is één apparaat voor veel huidwensen. Het werkt met zachte lichtflitsen die in je huid warmte worden. Daarmee:
 
-De behandelingen zijn kort, veilig en vrijwel pijnloos: de meeste mensen voelen alleen een licht prikkelend gevoel. Il Viso werkt al 20 jaar met de MedCos IPL-methode en stemt elke behandeling af op jouw huid.
+- haal je ongewenste haren blijvend weg
+- wordt je huid steviger en jonger
+- kalmeert acné
+- vervagen rode vaatjes en pigmentvlekken
+
+Een behandeling is kort, veilig en vrijwel pijnloos. De meeste mensen voelen alleen een lichte prikkeling. Il Viso werkt al 20 jaar met de MedCos IPL-methode en stemt elke behandeling af op jouw huid.
 ::
 
 ::trust-bar
@@ -82,7 +87,7 @@ items:
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

@@ -13,7 +13,7 @@ seo:
     - IPL huidverjonging
 ---
 
-::page-title{subtitle="Een mooie stralende en verbeterde huid" tag="h1"}
+::page-title{subtitle="Minder rimpels, een steviger en frisser gezicht" tag="h1"}
 Huidverjonging
 ::
 
@@ -28,13 +28,13 @@ priority: true
 alt: Behandeling van het gezicht met het IPL-handstuk; de cliënte draagt een beschermbril
 image: /images/behandelingen/huidverjonging-anti-aging.jpg
 ---
-De kern van huidverjonging of anti-aging is het vertragen van het verouderingsproces. Anti-aging is een combinatie van werken aan de gezondheid, welzijn èn het uiterlijk.
+Je huid wordt ouder. Dat is normaal, maar je kunt het wel afremmen. Met anti-aging behandelingen wordt je huid steviger, gladder en frisser. Fijne lijntjes en vlekjes worden minder.
 
-Il Viso biedt diverse anti-aging behandelingen om huidveroudering tegen te gaan. Deze anti-aging behandelingen gaan rimpels tegen en zorgen dat de huid er jonger uitziet.
+## Waarom je huid ouder wordt
 
-## Huidveroudering
+Vanaf je 25e maakt je huid minder collageen aan. Collageen houdt je huid stevig en soepel. Zon, roken en luchtvervuiling maken het sneller erger. Zo ontstaan fijne lijntjes, rimpels, pigmentvlekken en rode vaatjes (couperose).
 
-Huidveroudering is een natuurlijk proces dat al rond uw 25e jaar begint. Door leeftijd en erfelijkheid zal het collageen in uw huid verminderen. Invloeden van buitenaf zoals de zon, luchtvervuiling en roken versnellen dit proces. In de loop der jaren zal uw huid dus minder elasticiteit en stevigheid krijgen waardoor de eerste fijne lijntjes ontstaan. Ook pigmentvlekken, ouderdomsvlekken en verwijde bloedvaatjes (couperose) zijn tekenen van het huidverouderingsproces.
+Welke behandeling past bij jou? Dat bekijken we samen tijdens je eerste bezoek.
 
   :::callout{color="primary"}
   **Behandelingen huidverjonging:**
@@ -61,7 +61,7 @@ Huidveroudering is een natuurlijk proces dat al rond uw 25e jaar begint. Door le
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

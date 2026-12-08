@@ -25,7 +25,7 @@ buttons:
     to: /tarieven
 lead: true
 ---
-Altijd fris en verzorgd, op een natuurlijke manier. Permanente make-up verfraait je wenkbrauwen, ogen en lippen, zodat je je niet elke dag hoeft op te maken. Il Viso werkt al sinds begin jaren '90 met permanente make-up.
+Word elke ochtend wakker met mooie wenkbrauwen, ogen en lippen. Met permanente make-up hoef je je niet meer elke dag op te maken. Fijn als je weinig tijd hebt, veel sport, contactlenzen draagt of last hebt van haarverlies. Vooraf tekenen we alles samen voor, zodat je weet hoe het wordt. Il Viso werkt al sinds begin jaren '90 met permanente make-up.
 ::
 
 ::trust-bar
@@ -33,7 +33,7 @@ Altijd fris en verzorgd, op een natuurlijke manier. Permanente make-up verfraait
 
 ::faq{alt="Permanente make-up: eyeliner wordt met een fijne naald langs de wimpers aangebracht" image="/images/behandelingen/permanente-make-up.jpg" title="Veelgestelde vragen over permanente make-up"}
   :::faq-item{question="Wat is permanente make-up?" open}
-  Permanente make-up is een behandeling waarbij pigment onder het huidoppervlak wordt ingebracht. Tot op zekere hoogte is het te vergelijken met een tatoeage, maar bij permanente make-up wordt het pigment minder diep in de huid aangebracht. Permanente make-up dient ter verfraaiing van wenkbrauwen, ogen en lippen.
+  Bij permanente make-up breng ik kleurstof (pigment) net onder je huid aan. Het lijkt op een tatoeage, maar het pigment gaat minder diep. Zo maak je je wenkbrauwen, ogen en lippen mooier.
   :::
 
   :::faq-item{question="Voor wie is permanente make-up geschikt?"}
@@ -68,7 +68,7 @@ Altijd fris en verzorgd, op een natuurlijke manier. Permanente make-up verfraait
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

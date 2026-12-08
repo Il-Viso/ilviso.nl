@@ -13,7 +13,7 @@ seo:
     - huidverjonging
 ---
 
-::page-title{subtitle="MicroSkinPolish huidverbetering" tag="h1"}
+::page-title{subtitle="3-in-1 behandeling met microdermabrasie" tag="h1"}
 MicroSkinPolish
 ::
 
@@ -26,9 +26,13 @@ buttons:
     to: /tarieven
 lead: true
 ---
-De MedCos MicroSkinPolish bestaat uit drie krachtige, veilige en bewezen behandelmethodieken in één apparaat. Samen vormen ze een complete 3-in-1 behandeling voor huidverbetering en huidverjonging.
+Een doffe huid, vlekjes, kleine littekens of fijne lijntjes? De MedCos MicroSkinPolish doet drie behandelingen in één:
 
-Drie huidverbeterende behandelingen in één: krachtig, veilig en zeer effectief, met overtuigende en snelle resultaten.
+1. **Microdermabrasie:** haalt oude, dode huidcellen weg.
+2. **Low level laser met hyaluronzuur:** vult kleine oneffenheden op.
+3. **Polishing met een serum:** geeft je huid vitaminen en bescherming.
+
+Het resultaat zie je snel: een gladde, frisse en stralende huid.
 ::
 
 ::trust-bar
@@ -36,7 +40,7 @@ Drie huidverbeterende behandelingen in één: krachtig, veilig en zeer effectief
 
 ::faq{alt="Microdermabrasie: het handstuk van de MicroSkinPolish glijdt over het voorhoofd" image="/images/microdermabrasie.jpg" title="Veelgestelde vragen over microdermabrasie"}
   :::faq-item{question="Wat is microdermabrasie?" open}
-  Bij microdermabrasie worden met een speciale vacuümtechniek en steriele microkristallen laagjes oude en dode huidcellen weggehaald. Tegelijk wordt de aanmaak van collageen en elastine gestimuleerd. Bij Il Viso is microdermabrasie de eerste stap van de MedCos MicroSkinPolish, een 3-in-1 behandeling voor huidverbetering en huidverjonging.
+  Bij microdermabrasie worden oude, dode huidcellen weggehaald. Dat gebeurt met heel kleine, steriele kristallen en een zachte zuigkracht. Tegelijk maakt je huid meer collageen en elastine aan. Bij Il Viso is microdermabrasie de eerste stap van de MedCos MicroSkinPolish, een 3-in-1 behandeling voor huidverbetering en huidverjonging.
   :::
 
   :::faq-item{question="Hoe verloopt een MicroSkinPolish-behandeling?"}
@@ -46,7 +50,7 @@ Drie huidverbeterende behandelingen in één: krachtig, veilig en zeer effectief
   :::
 
   :::faq-item{question="Wat is het resultaat van microdermabrasie?"}
-  Na de behandeling voelt je huid egaal aan en is de doorbloeding goed. Er is nieuw collageen aangemaakt en je huidcellen zijn weer actief. Door de drie technieken te combineren zie je snel overtuigende resultaten op het gebied van huidverjonging en huidverbetering.
+  Je huid voelt meteen glad en egaal aan, en is goed doorbloed. Je huid maakt nieuw collageen en je huidcellen zijn weer actief. Doordat de drie technieken samenwerken, zie je snel resultaat.
   :::
 
   :::faq-item{question="Helpt microdermabrasie bij pigmentvlekken en littekens?"}
@@ -69,7 +73,7 @@ Drie huidverbeterende behandelingen in één: krachtig, veilig en zeer effectief
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

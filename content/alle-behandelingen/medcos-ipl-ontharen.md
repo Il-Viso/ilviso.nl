@@ -72,7 +72,7 @@ Hoe werkt definitief ontharen, is het pijnlijk en kan iedereen behandeld worden?
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

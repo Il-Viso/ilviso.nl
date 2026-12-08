@@ -12,7 +12,7 @@ seo:
     - IPL couperose
 ---
 
-::page-title{subtitle="Couperose, spider naevi en pigmentatie" tag="h1"}
+::page-title{subtitle="Rode vaatjes en pigmentvlekken minder zichtbaar" tag="h1"}
 MedCos IPL couperose en pigmentatie
 ::
 
@@ -25,7 +25,7 @@ buttons:
     to: /tarieven
 lead: true
 ---
-Heb je last van verwijde bloedvaatjes in het gezicht of op de benen, of van ouderdoms- en pigmentvlekken? De MedCos IPL-SHR biedt een veilige oplossing om couperose, spider naevi en pigmentvlekken te verminderen of te verwijderen.
+Last van rode vaatjes in je gezicht of op je benen? Of van bruine vlekken door de zon of door ouder worden? De MedCos IPL-SHR maakt couperose, spider naevi (rode 'spinnetjes') en pigmentvlekken veilig minder zichtbaar, of laat ze verdwijnen. Pigmentvlekken zijn vaak al na 1 of 2 korte behandelingen bijna weg.
 ::
 
 ::trust-bar
@@ -33,7 +33,7 @@ Heb je last van verwijde bloedvaatjes in het gezicht of op de benen, of van oude
 
 ::faq{title="Veelgestelde vragen over couperose en pigmentatie" image="/images/behandelingen/huidverjonging-anti-aging.jpg" alt="Behandeling van het gezicht met het IPL-handstuk; de cliënte draagt een beschermbril"}
   :::faq-item{question="Hoe werkt IPL bij couperose en spider naevi?" open}
-  Lichtpulsen worden omgezet in warmte-energie, die de verwijde vaatjes selectief vernietigt. Zo verminderen of verdwijnen couperose en spider naevi, in het gezicht en op de benen.
+  De lichtflitsen worden in je huid warmte. Die warmte pakt alleen de verwijde vaatjes aan. Zo verminderen of verdwijnen couperose en spider naevi, in het gezicht en op de benen.
   :::
 
   :::faq-item{question="Hoeveel behandelingen zijn nodig bij couperose?"}
@@ -41,7 +41,7 @@ Heb je last van verwijde bloedvaatjes in het gezicht of op de benen, of van oude
   :::
 
   :::faq-item{question="Is verkleuring na de behandeling normaal?"}
-  Ja. De behandeling kan tijdelijk tot verkleuring leiden. Dat laat juist zien dat de behandeling effectief is.
+  Ja. Je huid kan na de behandeling tijdelijk verkleuren. Dat is een goed teken: het laat zien dat de behandeling werkt.
   :::
 
   :::faq-item{question="Hoe snel verdwijnen pigmentvlekken met IPL?"}
@@ -70,7 +70,7 @@ items:
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

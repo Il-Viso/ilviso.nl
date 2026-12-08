@@ -26,7 +26,7 @@ buttons:
     to: /tarieven
 lead: true
 ---
-Acné is een huidaandoening waar vrijwel iedereen in de puberteit last van krijgt, maar ook volwassenen kunnen er last van hebben. Meestal zit acne in het gelaat, de hals en de nek; bij uitgebreidere vormen ook op borst, rug en schouders. De MedCos IPL-SHR remt bacteriën en kalmeert de huid, waardoor roodheid en ontstekingen verminderen.
+Last van puistjes of ontstekingen op je gezicht, hals, rug of borst? Acné komt heel veel voor, ook bij volwassenen. Het kan je onzeker maken, maar je hoeft je er niet voor te schamen. De MedCos IPL-SHR werkt met lichtflitsen. Die doden de acnebacterie en kalmeren je huid. Roodheid en ontstekingen worden minder. Een behandeling duurt maar 10 tot 15 minuten.
 ::
 
 ::trust-bar
@@ -34,11 +34,11 @@ Acné is een huidaandoening waar vrijwel iedereen in de puberteit last van krijg
 
 ::faq{alt="Illustratie: gave huid naast een huid met acné" image="/images/behandelingen/acne-behandeling.png" title="Veelgestelde vragen over IPL acnébehandeling"}
   :::faq-item{question="Wat is de oorzaak van acne?" open}
-  Acne is een chronisch ontstekingsproces van het haarzakje en de talgklier, dat onder andere door hormonen wordt beïnvloed. Onder invloed van hormonen worden de talgklieren groter en produceren ze meer huidsmeer. De talg wordt ook dikker en kan moeilijker naar de huid worden afgevoerd, waardoor talgklieren verstopt raken. Bacteriën in de talgklier zetten de talg om in vrije vetzuren, die door de wand van de verstopte talgklier dringen en een ontsteking veroorzaken.
+  Acné is een ontsteking van het haarzakje en de talgklier. Hormonen spelen een grote rol. Door hormonen maakt je huid meer en dikkere talg (huidvet). Die talg raakt vast en de talgklier verstopt. Bacteriën maken van de talg stoffen die de huid irriteren. Zo ontstaat een ontsteking: een puistje.
   :::
 
   :::faq-item{question="Hoe helpt IPL bij acne?"}
-  Het IPL-licht vernietigt de acnebacterie (P. acnes) en helpt de huid te herstellen. De IPL-SHR methode remt bacteriën en kalmeert de huid, waardoor roodheid en ontstekingen verminderen. Dat is belangrijk, want acne is niet alleen storend maar kan ook littekens veroorzaken.
+  Het IPL-licht doodt de acnebacterie (P. acnes) en helpt je huid te herstellen. Je huid wordt rustiger, en roodheid en ontstekingen worden minder. Dat is belangrijk, want acné kan ook littekens geven.
   :::
 
   :::faq-item{question="Hoe verloopt een IPL-behandeling tegen acne?"}
@@ -65,7 +65,7 @@ Acné is een huidaandoening waar vrijwel iedereen in de puberteit last van krijg
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

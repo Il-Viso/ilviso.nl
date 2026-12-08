@@ -13,7 +13,7 @@ seo:
     - schoonheidsbehandeling
 ---
 
-::page-title{subtitle="Schoonheidsbehandelingen om de huid in topconditie te houden" tag="h1"}
+::page-title{subtitle="Een schone, frisse huid en even helemaal ontspannen" tag="h1"}
 Klassieke behandelingen
 ::
 
@@ -26,7 +26,7 @@ buttons:
     to: /tarieven
 lead: true
 ---
-Een goed verzorgd uiterlijk straalt gezondheid en vitaliteit uit. Je zit beter in je vel en dat geeft zelfvertrouwen. Een verzorgd uiterlijk is een persoonlijk visitekaartje in de communicatie met andere mensen.
+Gun jezelf een moment voor je huid. Een klassieke gezichtsbehandeling reinigt je huid diep, laat je ontspannen en geeft je een frisse uitstraling. Je voelt je beter in je vel, en dat zie je. Kies uit een reinigings-, basis-, algehele of liftingbehandeling.
 ::
 
 ::trust-bar
@@ -49,7 +49,7 @@ Een goed verzorgd uiterlijk straalt gezondheid en vitaliteit uit. Je zit beter i
   :::
 
   :::faq-item{question="Waarom een regelmatige schoonheidsbehandeling?"}
-  Een regelmatige, professionele schoonheidsbehandeling is een goede investering voor een mooie huid. Persoonlijke verzorging is geen luxe, maar een noodzaak. De effecten reiken veel verder dan een mooie buitenkant: je voelt je beter en dat straal je uit.
+  Een vaste behandeling houdt je huid schoon, soepel en in goede conditie. Het is ook een moment voor jezelf. Je voelt je beter, en dat straal je uit.
   :::
 
   :::faq-item{question="Wat kost een gezichtsbehandeling?"}
@@ -68,7 +68,7 @@ Een goed verzorgd uiterlijk straalt gezondheid en vitaliteit uit. Je zit beter i
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

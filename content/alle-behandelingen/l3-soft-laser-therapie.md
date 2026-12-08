@@ -25,7 +25,7 @@ buttons:
     to: /tarieven
 lead: true
 ---
-De L3 Soft Laser is de laatste generatie apparatuur voor huidverjonging: liften en verstevigen met zuiver laserlicht, met al na de eerste behandeling een direct zichtbaar resultaat.
+Wil je een steviger gezicht, strakkere ooglijnen of minder wallen? De L3 Soft Laser is een koude laser. Het zachte laserlicht maakt je huidcellen weer actief. Zo wordt je huid steviger en strakker. Al na de eerste behandeling zie je resultaat.
 ::
 
 ::trust-bar
@@ -33,7 +33,7 @@ De L3 Soft Laser is de laatste generatie apparatuur voor huidverjonging: liften 
 
 ::faq{title="Veelgestelde vragen over de L3 Soft Laser" image="/images/behandelingen/l3-soft-laser.jpg" alt="Het gezicht wordt behandeld met de pen van de L3 Soft Laser"}
   :::faq-item{question="Wat is de L3 Soft Laser?" open}
-  De L3 Soft Laser gebruikt zuiver licht met één specifieke golflengte (laser) om de cellen in je huid te stimuleren. Door de laser op de huidcellen te laten inwerken, wordt de stofwisseling van de cel opnieuw geactiveerd. De L3 Laser wordt ook wel 'koude laser' genoemd.
+  De L3 Soft Laser is een 'koude laser'. Hij werkt met zuiver licht van één kleur (golflengte). Dat licht maakt de cellen in je huid weer actief, zodat ze beter werken.
   :::
 
   :::faq-item{question="Wat doet een L3 Soft Laser behandeling?"}
@@ -69,7 +69,7 @@ De L3 Soft Laser is de laatste generatie apparatuur voor huidverjonging: liften 
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

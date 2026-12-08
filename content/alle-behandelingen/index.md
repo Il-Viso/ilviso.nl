@@ -12,7 +12,7 @@ seo:
     - huidbehandeling Purmerend
 ---
 
-::page-title{tag="h1"}
+::page-title{subtitle="Twijfel je welke behandeling bij je past? Ik help je kiezen." tag="h1"}
 Alle behandelingen
 ::
 

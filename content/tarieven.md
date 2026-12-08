@@ -11,7 +11,7 @@ seo:
     - kosten permanente make-up
 ---
 
-::page-title{tag="h1"}
+::page-title{subtitle="Weet je niet welke behandeling je nodig hebt? Bel gerust, ik denk met je mee." tag="h1"}
 Tarieven
 ::
 
@@ -200,7 +200,7 @@ title: Overige behandelingen
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::

@@ -13,7 +13,7 @@ seo:
     - huidanalyse
 ---
 
-::page-title{subtitle="Een mooie stralende en verbeterde huid" tag="h1"}
+::page-title{subtitle="Minder puistjes, vlekjes en roodheid" tag="h1"}
 Huidverbetering
 ::
 
@@ -28,18 +28,18 @@ priority: true
 alt: 'Illustratie: gave huid naast een huid met acné'
 image: /images/behandelingen/acne-behandeling.png
 ---
-Met een huidverbeterende behandeling helpen wij u, ongeacht uw leeftijd, aan een mooie en stralende huid. Il Viso voert een zeer uitgebreid onderzoek van de huid uit, zodat wij u kunnen voorzien van een behandeling die geheel aansluit bij uw huidbehoefte.
+Last van puistjes, rode vaatjes of vlekken? Of voelt je huid dof, droog of vet? Je bent niet de enige, op elke leeftijd. Je hoeft je er niet voor te schamen.
 
-Tijdens het persoonlijke consultgesprek ontvangt u een advies over de huidbehandeling die het best aansluit bij de behoefte van uw huid.
+Eerst kijk ik goed naar je huid. Daarna krijg je advies over de behandeling die het beste bij jou past. Ik help je onder meer bij:
 
 - Acné
-- Acne littekens
+- Acnélittekens
 - Couperose
 - Doffe huid
 - Droge huid
 - Vette huid
 - Ouderdomsvlekken
-- Overbeharing
+- Ongewenste haargroei
 - Pigmentvlekken
 - Zwangerschapsmasker
 
@@ -68,7 +68,7 @@ Tijdens het persoonlijke consultgesprek ontvangt u een advies over de huidbehand
 button:
   label: Maak een afspraak
   to: /contact
-title: Klaar om aan je huid te werken?
+title: Klaar voor een huid waar je blij van wordt?
 ---
-Samen werken we aan een mooiere en gezondere huid
+Maak een afspraak of bel eerst even met je vraag
 ::
